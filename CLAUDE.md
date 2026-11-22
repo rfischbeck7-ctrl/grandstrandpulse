@@ -264,3 +264,7 @@ Read CLAUDE.md first (full project notes). This file is only the state of play a
 - places_search returns ~1,200 tokens of review text per place: never copy ratings or reviews.
 - Airtable free plan: 1,000 API calls/month. Batch updates (up to 50 records per call).
 - Always `git pull --rebase origin main` before `git push origin HEAD:main` (a bot commits data snapshots). Commit messages end with the Co-Authored-By and Claude-Session lines from the session reminder.
+
+## Nov 22: Airtable API limit email
+- Cause: every push triggered a deploy that fetched Airtable (~11 calls). ~150 runs in Nov (100+ pushes, 31 manual) used up the free 1,000 calls/month.
+- Fix: `deploy.yml` now fetches only on the nightly schedule and the manual "Run workflow" button (~330 calls/month). Pushes build from the saved `data/*.airtable.json` snapshots. So an Airtable edit goes live the next night, or via the manual dispatch (costs ~11 calls; use sparingly). MCP/Airtable tool calls from Claude also count toward the same quota.
