@@ -291,3 +291,9 @@ Read CLAUDE.md first (full project notes). This file is only the state of play a
 ## Nov 30: guide fact check (automated + spot checks)
 - All 24 plan pages: every `places` entry is published; no unpublished listing mentioned. Fixed MarshWalk length contradiction (half mile), softened stale "closed when we last checked" marsh-boardwalk lines, added off-season notes to 5 guides.
 - Claims were compared to listing data only in spot checks (via summaries), NOT independently verified against outside sources (distances, history dates, temperatures, storm facts). Ryan's own read-through is still wanted before requesting AdSense review.
+
+## Nov 30: indexing requests (Ryan said yes)
+- The "Discovered - currently not indexed" list (43, data 11/26) is: /map/, /conditions/, /terms/, /editorial-policy/, **all 24 /plan/ guides** (not just the 2 noted above) and 15 listing pages.
+- Requested today (11, then "Quota Exceeded"): /map/, /conditions/, /terms/, /editorial-policy/, and /plan/ first-time-visitor-tips, three-days-with-kids, rainy-weekend, month-by-month, budget-weekend, beach-rules-and-safety, long-weekend-for-two.
+- Still to request (17 guides; golf-weekend hit the quota): golf-weekend, a-day-at-broadway-at-the-beach, a-day-in-conway, a-day-in-georgetown, a-day-in-little-river, a-day-in-murrells-inlet, a-day-in-north-myrtle-beach, a-day-in-pawleys-and-litchfield, a-day-in-surfside-and-garden-city, a-day-on-the-boardwalk, a-history-day, a-thrill-seekers-day, friends-weekend, hurricane-season-basics, nature-lovers-weekend, teens-and-tweens, winter-visit. About 2 more days at ~11 a day. The 15 listing pages are not requested.
+- Live sitemap has 274 URLs and includes the pages checked, so the missing indexing is not a sitemap omission.
