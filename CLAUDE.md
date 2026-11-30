@@ -287,3 +287,7 @@ Read CLAUDE.md first (full project notes). This file is only the state of play a
 - Read the ~50 pages linked from the Publisher Policies and AdSense Program policies (content, behaviour, privacy, requirements, restrictions, ad placement, code modification), Google spam policies headings, EU user consent policy, Better Ads Standards. AdMob/app/video-only pages not applicable.
 - Fixed: privacy page says how to change consent; removed unbacked claims ("A person reads every message", "edited ... by Ryan").
 - Open: policy says no ads on auto-generated content "without manual review or curation" -> Ryan should read through guides/listings before requesting review. US state regulations message not created (optional). Auto ads: leave off until approved. Blocking controls unavailable until approval (redirects to onboarding). Email tips opt-in is Ryan's choice. When ads go live: keep them away from nav/buttons, never click own ads.
+
+## Nov 30: guide fact check (automated + spot checks)
+- All 24 plan pages: every `places` entry is published; no unpublished listing mentioned. Fixed MarshWalk length contradiction (half mile), softened stale "closed when we last checked" marsh-boardwalk lines, added off-season notes to 5 guides.
+- Claims were compared to listing data only in spot checks (via summaries), NOT independently verified against outside sources (distances, history dates, temperatures, storm facts). Ryan's own read-through is still wanted before requesting AdSense review.
