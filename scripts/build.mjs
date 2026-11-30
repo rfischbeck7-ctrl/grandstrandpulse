@@ -239,7 +239,7 @@ ${noindex ? '<meta name="robots" content="noindex,follow">\n' : ""}<link rel="ca
 <link rel="stylesheet" href="${fonts}">
 <link rel="stylesheet" href="/assets/styles.css?v=${cssV}">
 <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "705918fd09ec4c5ea62d8f0913d631a9"}'></script>
-${adsensePub ? `<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-${adsensePub}" crossorigin="anonymous"></script>` : ""}
+${adsensePub && !noindex && !["/add-your-business/", "/contact/", "/privacy/", "/terms/"].includes(canonical) ? `<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-${adsensePub}" crossorigin="anonymous"></script>` : ""}
 ${[].concat(jsonLd || []).map((j) => `<script type="application/ld+json">${JSON.stringify(j).replace(/</g, "\\u003c")}</script>`).join("\n")}
 </head>
 <body${theme ? ` class="themed" style="--band-a:${theme.a};--band-b:${theme.b};--tint:${theme.tint}"` : ""}>
@@ -256,7 +256,7 @@ ${hero ? hero + "</div>" : ""}
 ${body}
 </main>
 <footer class="site-foot">
-  <p>Details come from each business's own website or an official visitor guide, and anything we couldn't confirm is left out. Hours and prices change, so call ahead before you drive over.</p>
+  <p>Hours and prices change, so call ahead before you drive over. <a href="/editorial-policy/">Where our details come from</a>.</p>
   ${config.contactEmail ? `<p>Run one of these places, or spotted something wrong? <a href="mailto:${esc(config.contactEmail)}">Email ${esc(config.contactEmail)}</a>.</p>` : ""}
   <nav class="foot-links" aria-label="More">
     <a href="/saved/">Saved places</a> <a href="/search/">Search everything</a> <a href="/areas/">Browse by area</a> <a href="/guides/">Guides</a> <a href="/plan/">Plan your trip</a> <a href="/map/">Map</a> <a href="/conditions/">Tides &amp; forecast</a> <a href="/add-your-business/">Add or fix a listing</a> <a href="/about/">About</a> <a href="/editorial-policy/">How we research</a> <a href="/contact/">Contact</a> <a href="/privacy/">Privacy</a> <a href="/terms/">Terms</a>
@@ -590,6 +590,7 @@ async function buildExtraPages() {
     "areas/index.html",
     simplePage("Browse by area", "Pick a stretch of the Grand Strand, from North Myrtle Beach to Georgetown, and see everything to do there.", "/areas/",
       `<h1>Browse by area</h1><p>Where are you staying? Pick a stretch of coast and see everything on the Strand near it.</p>
+<p>From north to south, the coast runs from Little River through North Myrtle Beach and Myrtle Beach to Surfside Beach, Murrells Inlet, Pawleys Island and Georgetown. Conway sits inland on the Waccamaw River. Little River and Murrells Inlet are known for their waterfronts and boats, the middle of the Strand holds most of the big attractions, and Georgetown and Conway lean toward history and slower days. Each area page below groups its places by type.</p>
 ${coastline({ linkBase: "/areas/", id: "coast-areas" }).replace(/href="\/areas\/\?area=([a-z0-9-]+)"/g, 'href="/areas/$1/"')}
 <ul class="hub-list">${areaCards}</ul>`)
   );
@@ -625,6 +626,8 @@ ${coastline({ linkBase: "/areas/", id: "coast-areas" }).replace(/href="\/areas\/
     "guides/index.html",
     simplePage("Guides", "Hand-sorted lists for the Grand Strand: rainy-day ideas, free things to do, indoor mini golf, sunsets, on the water, after dark and with the kids.", "/guides/",
       `<h1>Guides</h1><p>Not sure what you're in the mood for? Start with one of these.</p>
+<p>Each guide pulls together places from across our categories that suit one kind of day, so you can compare them side by side instead of hunting through each list. Rainy-day and with-the-kids picks help when plans change quickly. The free list is for keeping costs down, and the sunset, on-the-water and after-dark lists are built around the time of day or the setting.</p>
+<p>A guide is a starting point, not a ranking. Hours change with the season, so open a listing to see what we know and call ahead. For full day-by-day ideas, see <a href="/plan/">Plan your trip</a>.</p>
 <ul class="hub-list">${guideRows.map((g) => `<li><a href="/guides/${g.slug}/"><strong>${esc(g.title)}</strong><span>${g.rows.length} places</span></a></li>`).join("")}</ul>`)
   );
   for (const g of guideRows) {
@@ -670,11 +673,11 @@ ${coastline({ linkBase: "/areas/", id: "coast-areas" }).replace(/href="\/areas\/
     "about/index.html",
     simplePage("About", `About ${config.siteName}, a free guide to things to do on the Grand Strand.`, "/about/",
       `<h1>About ${esc(config.siteName)}</h1>
-<p>${esc(config.siteName)} is a free guide to things to do along the Grand Strand, from North Myrtle Beach down through Murrells Inlet to Georgetown. It covers mini golf, breweries and wineries, nightlife, thrill rides, family and indoor fun, nature, live shows and history.</p>
+<p>${esc(config.siteName)} is a free guide to things to do along the Grand Strand, from North Myrtle Beach down through Murrells Inlet to Georgetown. It covers mini golf, breweries and wineries, nightlife, thrill rides, family and indoor fun, nature, live shows, history, golf courses, fishing piers and charters, and beaches.</p>
 <h2>Who runs this site</h2>
 <p>${esc(config.siteName)} is an independent project run by Ryan. See <a href="/editorial-policy/">how we research and update this guide</a>. It started as a way to keep Grand Strand things to do, from mini golf to museums and boat tours, in one easy place with directions, phone numbers and the practical details people look for before heading out. It isn't owned by or paid for by any of the businesses listed.</p>
 <h2>How listings get here</h2>
-<p>Listing details are taken from the business's own website or an official visitor guide. If we can't confirm that a place is open or what it offers, it stays off the site. Hours, prices and offerings change, so call ahead before you drive over.</p>
+<p>Hours, prices and phone numbers come from the business's own website or, for state parks, the park system. Descriptions are written in our own words, sometimes from other reputable sources such as tourism boards and local news, and are drafted with help from AI tools. <a href="/editorial-policy/">The full method is here</a>. Offerings change, so call ahead before you drive over.</p>
 <h2>Corrections and updates</h2>
 <p>Businesses change hours, prices and phone numbers often. The site rebuilds every night from our listing database, so a correction usually appears the next day. Each listing page shows where its details came from when we have that information. If you find a mistake, email us and we will fix it.</p>
 <h2>No pay to play</h2>
@@ -796,7 +799,9 @@ ${inner}
     "add-your-business/index.html",
     simplePage("Add or fix a listing", `Suggest a Grand Strand business for ${config.siteName}, correct a phone number or address, or send a photo.`, "/add-your-business/",
       `<h1>Add or fix a listing</h1>
-<p>Know a place we're missing, or spot something out of date? Tell us. Listings are free. We add a place once we can confirm the details on its own website or an official guide.</p>
+<p>Know a place we're missing, or spot something out of date? Tell us. Listings are free. We add a place once we can confirm from the business itself or another reputable source that it exists and is operating.</p>
+<h2>What happens next</h2>
+<p>A person reads every message. For a new place, we look for the business's own website or another reliable source, check the address, and write a short description in our own words. For a correction, we compare it with what the business publishes and update the listing, which usually shows on the site by the next day. We may write back with a question if something doesn't match. We list things to do only, so restaurants, hotels and shops are outside what we cover.</p>
 ${mail ? `<p><a class="btn btn-go" href="mailto:${mail}?subject=${encodeURIComponent("Add a listing to " + config.siteName)}&body=${tpl}">Email a new listing</a> <a class="btn" href="mailto:${mail}?subject=${encodeURIComponent("Correction for " + config.siteName)}">Report a correction</a></p>` : ""}
 <h2>What helps</h2>
 <ul><li>The business name, address, phone and website</li><li>What makes it different, in a sentence or two</li><li>A photo you took or have the right to share, which replaces our placeholder artwork</li><li>Whether it's open year-round or seasonal</li></ul>`)
@@ -835,6 +840,7 @@ ${config.placesApiKey ? `<h2>Google ratings</h2>
       simplePage("Map of things to do on the Grand Strand", `Map of ${pts.length} things to do along the Grand Strand, filterable by category, with links to each listing.`, "/map/",
         `<h1>Map of things to do</h1>
 <p>${pts.length} places between Little River and Georgetown. Pins are placed from each street address, so treat them as approximate and use the Get directions button on a listing for navigation. Tap a pin for the name and a link.</p>
+<p>The Grand Strand is long and narrow, so two places that look like they belong to the same trip can be a long drive apart, especially in summer traffic. A good way to plan is to find where you are staying, pick one or two things close to it for easy days, and save the farther ones, such as Little River at the north end or Georgetown at the south, for a day of their own. Use the menu below to show one kind of activity at a time.</p>
 <p><label>Show: <select id="map-cat"><option value="">All categories</option>${categories.filter((c) => c.slug !== "beaches").map((c) => `<option value="${c.slug}">${esc(c.title)}</option>`).join("")}</select></label> <span id="map-count" class="result-count"></span></p>
 <div id="all-map" class="osm-map osm-map-big" role="img" aria-label="Map of all listed places"></div>
 <p class="foot-small">Map data &copy; <a href="https://www.openstreetmap.org/copyright" rel="noopener">OpenStreetMap contributors</a>. Not every place has a pin yet.</p>
@@ -1129,7 +1135,7 @@ async function buildDetail(cat, item) {
     ? `<section class="featured-in"><h2>Featured in our guides</h2><ul class="hub-list">${featuredIn.slice(0, 3).map((p) => `<li><a href="/plan/${p.slug}/"><strong>${esc(p.title)}</strong><span>${esc(p.summary || "")}</span></a></li>`).join("")}</ul></section>`
     : "";
   const visitHtml = item.area
-    ? `<section class="visit"><h2>Planning your visit</h2><p>${esc(item.name)} is in ${esc(areaLabel(item.area))}; our <a href="/areas/${slugify(item.area)}/">${esc(areaLabel(item.area))} guide</a> shows what else is nearby. Parking, traffic and season are worth a look before you go: see <a href="/plan/getting-around/">getting around the Grand Strand</a> and <a href="/plan/when-to-visit/">when to visit</a>.</p></section>`
+    ? `<section class="visit"><p class="foot-small"><a href="/areas/${slugify(item.area)}/">More in ${esc(areaLabel(item.area))}</a> &middot; <a href="/plan/getting-around/">Getting around</a> &middot; <a href="/plan/when-to-visit/">When to visit</a></p></section>`
     : "";
 
   const hero = `
