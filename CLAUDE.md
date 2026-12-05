@@ -69,6 +69,7 @@ Free Grand Strand things-to-do directory at myrtlebeachcompass.com. Airtable is 
 - Unconfirmed Broadway Grand Prix contact email.
 
 ## Working rules
+- **Dec 5, 2026: Ryan gave Claude free rein to run and maintain the site** ("free reign to take care of this website, this project from now on"), including AdSense and Search Console checks. Do without asking: indexing requests, status checks, code fixes, deploys, content improvements, Airtable listing fixes (sourcing rules below still apply), unpublishing a listing whose own site or an official source says it closed for good (note it here). Still ask Ryan: anything that costs money (never Upgrade), passwords/cards, sending any email (drafts OK), permanently deleting anything, and AdSense "Request review" unless he has said yes. A weekly scheduled task `myrtle-beach-compass-weekly-upkeep` (Mondays 9:30 AM) does the routine checks. The older lines below are superseded where they conflict.
 - Sending email, publishing public content, or deleting data needs the user's go-ahead in chat. Ryan has pre-approved publishing the site art and (Nov 6) gave authority to update the website; anything else, ask.
 - The sandbox shell has no general internet access (use WebFetch/WebSearch for research), package installs are blocked, and WebFetch caches ~15 minutes, so verify deploys through the git data snapshots or `gh run`.
 
