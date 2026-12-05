@@ -300,3 +300,9 @@ Read CLAUDE.md first (full project notes). This file is only the state of play a
 - Live sitemap has 274 URLs and includes the pages checked, so the missing indexing is not a sitemap omission.
 - Dec 5 (new mini PC; Ryan signed the built-in browser into Google): requested 10 more, all still "not on Google" before the request: golf-weekend, a-day-at-broadway-at-the-beach, a-day-in-conway, a-day-in-georgetown, a-day-in-little-river, a-day-in-murrells-inlet, a-day-in-north-myrtle-beach, a-day-in-pawleys-and-litchfield, a-day-in-surfside-and-garden-city, a-day-on-the-boardwalk. Quota hit on a-history-day.
 - **Still to request (7):** a-history-day, a-thrill-seekers-day, friends-weekend, hurricane-season-basics, nature-lovers-weekend, teens-and-tweens, winter-visit. One more day.
+
+## Dec 5: accounts signed in on the mini PC
+- Built-in browser signed in to Search Console, AdSense, Google Cloud and Airtable.
+- AdSense: still "Needs attention: Low value content" (Nov 15), ads.txt column "Not found".
+- Google Cloud billing: $0.00 for Dec 1-5, free trial, 71 days left (ends ~Feb 14).
+- Airtable workspace usage (Dec 5): public API calls 176 / 1,000 this month, records 225 / 1,000. 176 in 5 days is ~35/day, more than the nightly fetch alone (~11/day), so connector use counts heavily. Keep Airtable connector calls to a minimum this month (read data/*.json snapshots instead) and recheck usage weekly at https://airtable.com/wspS0a0Z1PqYxdMUm/workspace/billing .
