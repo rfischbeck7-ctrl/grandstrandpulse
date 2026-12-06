@@ -37,12 +37,12 @@
     "Name": "Family Kingdom Amusement Park",
     "Price": "All-day ride wristband $45; military and locals $25; ride credits $1 each (2027 prices)",
     "Price Level": "$$$",
-    "Hours Note": "Closed for the season; the 2026 season has ended. Check the 2027 calendar or call (843) 626-3447.",
+    "Hours Note": "Closed for the season. The 2027 season starts March 19, 2027. Questions: (843) 626-3447.",
     "Good to Know": [
      "Great for kids",
      "Seasonal"
     ],
-    "Details Checked": "2026-11-07",
+    "Details Checked": "2026-12-06",
     "Type": "Amusement park"
    }
   },
@@ -313,18 +313,19 @@
    "id": "recX47FJQ0tQmOmcU",
    "createdTime": "2026-11-06T15:11:18.000Z",
    "fields": {
-    "Hours": "Daily 07:30-18:00",
-    "Website": "https://myrtlebeachjetskirental.com/",
+    "Website": "https://myrtlebeachjetskirentals.com/",
     "Phone": "(843) 999-3095",
     "Address": "4495 Baker St, Little River, SC 29566",
     "Short Description": "A family-run company at Cricket Cove Marina in Little River offering jet ski rentals, guided dolphin sightseeing tours, 2-hour ocean rides and island and waterway tours through the Intracoastal and inlets. Pontoon boats seat up to 15. Beginner rides and guides make it friendly for first-timers and families.",
     "Booking Link": "https://fareharbor.com/embeds/book/myrtlebeachjetskirental/?full-items=yes",
     "Published": true,
+    "Details Source": "https://myrtlebeachjetskirentals.com/",
     "Area": "Little River",
     "Name": "Myrtle Beach Jet Ski Rental",
     "Price": "Jet ski rental from $99; dolphin tour from $199; pontoon boat from $299",
     "Price Level": "$$$",
-    "Details Checked": "2026-11-07",
+    "Hours Note": "In season, rentals run 8 AM–6 PM. The company has wrapped up its 2026 season, so check its website before you go.",
+    "Details Checked": "2026-12-06",
     "Type": "Jet ski"
    }
   },
@@ -408,7 +409,6 @@
    "id": "receEFCpOIm9zLnAK",
    "createdTime": "2026-11-06T20:02:50.000Z",
    "fields": {
-    "Hours": "Daily 09:00-19:00",
     "Website": "https://www.actionwatersportz.com/",
     "Phone": "(843) 280-4100",
     "Address": "1525 13th Ave N, North Myrtle Beach, SC 29582",
@@ -418,11 +418,12 @@
     "Area": "North Myrtle Beach",
     "Name": "Action Water Sportz",
     "Price Level": "$$$",
+    "Hours Note": "Seasonal. We couldn't confirm current hours on the company's own website, so call ahead.",
     "Good to Know": [
      "Reservations recommended",
      "Seasonal"
     ],
-    "Details Checked": "2026-11-07",
+    "Details Checked": "2026-12-06",
     "Type": "Jet ski / boat rides"
    }
   },
@@ -509,16 +510,16 @@
     "Website": "https://myrtlebeachsharktoothadventures.com/",
     "Phone": "(843) 427-4144",
     "Address": "1903 Hwy 17 S, North Myrtle Beach, SC 29582",
-    "Short Description": "Myrtle Beach Shark Tooth Adventures lets you sift through material brought up from the ocean floor in search of shark teeth and fossils. Several trip levels, from Sandbar to Megalodon, are offered in standard and premium versions, with a booking calendar to check availability by date.",
+    "Short Description": "Myrtle Beach Shark Tooth Adventures lets you sift through material brought up from the ocean floor in search of shark teeth and fossils. Buckets come in several sizes, from Sandbar to Megalodon, in standard and premium versions, with a booking calendar to check availability by date.",
     "Booking Link": "https://fareharbor.com/embeds/book/myrtlebeachsharktoothadventures/items/calendar/?full-items=yes&ref=https%3A%2F%2Fmyrtlebeachsharktoothadventures.com&flow=1198416",
     "Published": true,
     "Details Source": "https://myrtlebeachsharktoothadventures.com/",
     "Area": "North Myrtle Beach",
     "Name": "Myrtle Beach Shark Tooth Adventures",
-    "Price": "Sandbar shark trips from $39; bull shark from $75; megalodon from $370",
+    "Price": "Shark-tooth buckets from $39 (Sandbar) and $75 (Bull Shark) up to $370 (Megalodon)",
     "Price Level": "$$",
     "Hours Note": "Book online by date",
-    "Details Checked": "2026-11-07",
+    "Details Checked": "2026-12-06",
     "Type": "Shark tooth hunt"
    }
   },

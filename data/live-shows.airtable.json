@@ -23,7 +23,7 @@
     ],
     "Address": "4002 Deville St, Myrtle Beach, SC 29577",
     "Name": "Grand 14 Cinemas at Market Common",
-    "Short Description": "Grand 14 Cinema is a 14-screen movie theater at 4002 Deville St. in The Market Common, with more than 2,600 leather stadium rocker seats and digital Dolby and DTS sound. Concessions are sold, and the theater runs a Sensory-Friendly Series with adjusted lights and sound, Flashback Cinema classic films and a Discount Tuesday after 6 p.m.",
+    "Short Description": "A 14-screen movie theater at 4002 Deville St. in The Market Common, with more than 2,600 leather stadium rocker seats and digital Dolby and DTS sound. Concessions are sold, and the theater runs a Sensory-Friendly Series with adjusted lights and sound, Flashback Cinema classic films and a Discount Tuesday after 6 p.m.",
     "Area": "Central Myrtle",
     "Published": true,
     "Type": "Movie theater"
@@ -116,7 +116,7 @@
     "Name": "Alabama Theatre",
     "Booking Link": "https://www.alabama-theatre.com/myrtle-beach-shows/schedule",
     "Hours": "Mon-Sat 09:00-20:00\nSun 10:00-18:00",
-    "Short Description": "Open since 1993 at Barefoot Landing. Home of the ICONIC variety show, which combines music, dance and comedy and runs February through October, with The South's Grandest Christmas Show in November and December. On nights the cast is off, guest artists perform country, Motown, pop and comedy.",
+    "Short Description": "Open since 1993 at Barefoot Landing. Home of the Iconic variety show, which combines music, dance and comedy and runs February through October, with The South's Grandest Christmas Show in November and December. On nights the cast is off, guest artists perform country, Motown, pop and comedy.",
     "Area": "North Myrtle Beach",
     "Published": true,
     "Type": "Theater"
@@ -155,7 +155,7 @@
     "Details Checked": "2026-11-07",
     "Address": "335 Main St, Conway, SC 29526",
     "Name": "Theatre of the Republic",
-    "Short Description": "Theatre of the Republic is a nonprofit community theater in downtown Conway, founded in 1969. It stages a season of plays and musicals on Main Street, with a schedule that runs through November 2027, and is a good evening out for anyone staying in the Conway area or driving in from the beach.",
+    "Short Description": "Theatre of the Republic is a nonprofit community theater in downtown Conway, founded in 1969. It stages a season of plays and musicals on Main Street, and is a good evening out for anyone staying in the Conway area or driving in from the beach.",
     "Area": "Conway",
     "Published": true,
     "Type": "Theater"
@@ -261,8 +261,8 @@
      "Reservations recommended",
      "Tickets sold online"
     ],
-    "Price": "Adults $76.95, kids $47.95 (dinner and two rounds of soft drinks included)",
-    "Details Checked": "2026-11-06",
+    "Price": "Adults $76.95, kids $47.95 (dinner and two rounds of non-alcoholic drinks included)",
+    "Details Checked": "2026-12-06",
     "Website": "https://www.medievaltimes.com/myrtle-beach",
     "Address": "2904 Fantasy Way, Myrtle Beach, SC 29579",
     "Name": "Medieval Times",
@@ -302,7 +302,7 @@
     "Address": "8901 N Kings Hwy, Myrtle Beach, SC 29572",
     "Name": "Carolina Opry",
     "Booking Link": "https://thecarolinaopry.com/tickets",
-    "Short Description": "Music, dance and comedy, including Time Warp and a long-running Christmas show. The theater is in its 38th season and also hosts a performing arts concert series with guest acts. Check the calendar for the current lineup.",
+    "Short Description": "Music, dance and comedy, including Time Warp and a long-running Christmas show. The theater also hosts a performing arts concert series with guest acts. Check the calendar for the current lineup.",
     "Area": "Central Myrtle",
     "Published": true,
     "Type": "Theater"
@@ -324,7 +324,7 @@
     "Website": "https://www.cinemark.com/theatres/sc-myrtle-beach/cinemark-myrtle-beach",
     "Address": "2100 Coastal Grand Circle, Myrtle Beach, SC 29577",
     "Name": "Cinemark Myrtle Beach",
-    "Short Description": "The latest movies in recliner loungers, with popcorn and drinks for the grown-ups. A good rainy-day escape at Coastal Grand Mall; check the theater's page before you go to see which premium formats it offers.",
+    "Short Description": "First-run movies in recliner seats at Coastal Grand Mall, a handy option on a rainy day. Check the theater's page to see which premium formats it offers.",
     "Area": "Central Myrtle",
     "Published": true,
     "Type": "Movie theater"

@@ -26,9 +26,9 @@
     "Name": "Tin Roof",
     "Short Description": "A live-music bar and restaurant near the Boardwalk with two floors, multiple bars and a rooftop bar with ocean views. Bands and DJs play, with country acts on weekends, and the menu leans toward hand-breaded tenders and wings. College and NFL football are shown in season, and group party packages are available.",
     "Area": "Central Myrtle",
-    "Details Checked": "2026-11-06",
+    "Details Checked": "2026-12-06",
     "Website": "https://www.tinroofmyrtlebeach.com/",
-    "Hours": "Mon-Thu 16:00-02:00\nFri-Sun 11:00-02:00",
+    "Hours": "Mon-Wed 16:00-00:00\nThu 16:00-02:00\nFri-Sat 11:00-02:00\nSun 11:00-00:00",
     "Phone": "(843) 945-9867",
     "Type": "Live music",
     "Address": "1410 N Ocean Blvd, Myrtle Beach, SC 29577"
@@ -40,7 +40,7 @@
    "fields": {
     "Published": true,
     "Name": "The Pier at Garden City Beach",
-    "Short Description": "The Pier at Garden City extends 668 feet into the Atlantic at 110 S. Waccamaw Dr. The current pier was built in 1991 after Hurricane Hugo destroyed its predecessor; earlier piers were lost to Hurricane Hazel in 1954 and Hugo in 1989. Fishing, a cafe and two bars share the deck, and a bandstand and dance floor in the rain shelter at the end host live music, line dancing and community events.",
+    "Short Description": "The Pier at Garden City extends 668 feet into the Atlantic at 110 S. Waccamaw Dr. Earlier piers here were lost to Hurricane Hazel in 1954 and Hurricane Hugo in 1989, and the current one opened in 1991. Fishing, a cafe and two bars share the deck, and a bandstand and dance floor in the rain shelter at the end host live music, line dancing and community events.",
     "Area": "Surfside",
     "Website": "https://pieratgardencity.com",
     "Type": "Live music",
@@ -213,7 +213,7 @@
    "fields": {
     "Published": true,
     "Name": "Dead Dog Saloon",
-    "Short Description": "The live-music anchor of the MarshWalk in Murrells Inlet, with a covered outdoor patio overlooking the inlet and bands ranging from country to rock, soul and R&B. A longtime local landmark, now under new management, so check the lineup before you go.",
+    "Short Description": "The live-music anchor of the MarshWalk in Murrells Inlet, with a covered outdoor patio overlooking the inlet and bands ranging from country to rock, soul and R&B. A longtime local landmark; check the current lineup before you go.",
     "Area": "Murrells Inlet",
     "Type": "Live music",
     "Address": "4079 US-17 Business, Murrells Inlet, SC 29576"

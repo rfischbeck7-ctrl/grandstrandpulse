@@ -10,7 +10,7 @@
     "Address": "1220 Moser St, Myrtle Beach, SC 29577",
     "Name": "810 Billiards & Bowling",
     "Type": "Bowling",
-    "Short Description": "An all-in-one entertainment center at The Market Common with bowling lanes, billiards, arcade games and an 18-hole mini golf course, plus a kitchen turning out pizza, burgers and shareables. It opened in a former supermarket building around 2018 and hosts leagues and live music, a handy rainy-day pick for groups."
+    "Short Description": "An all-in-one entertainment center at The Market Common with bowling lanes, billiards, arcade games and an 18-hole mini golf course, plus a kitchen turning out pizza, burgers and shareables. It hosts leagues and live music, a handy rainy-day pick for groups."
    }
   },
   {
@@ -24,7 +24,7 @@
     "Website": "https://www.hollywoodwaxentertainment.com/",
     "Name": "Hollywood Wax Museum",
     "Type": "Interactive museum",
-    "Short Description": "Hollywood Wax Museum Myrtle Beach is a wax museum in a 26,000-square-foot building at U.S. 17 Bypass and 21st Avenue N, topped by the Great Ape of Myrtle Beach, a 35-foot statue. Visitors tour the wax figures, and tickets can be bought online to skip the box office line. It is part of the Broadway at the Beach area, near Legends in Concert, the Myrtle Beach Speedway and Pelicans Ballpark."
+    "Short Description": "A wax museum in a 26,000-square-foot building at U.S. 17 Bypass and 21st Avenue North, topped by a 35-foot statue known as the Great Ape of Myrtle Beach. Tickets can be bought online to skip the box office line. It sits in the Broadway at the Beach area, near Legends in Concert and Pelicans Ballpark."
    }
   },
   {
@@ -41,7 +41,7 @@
     "Details Checked": "2026-11-07",
     "Name": "Ripley's Mirror Maze",
     "Type": "Mirror maze",
-    "Short Description": "Ripley's Mirror Maze is a perplexing puzzle of mirrors on Ocean Boulevard near the SkyWheel where visitors try to find their way out. It is a quick, indoor activity that suits families and groups, and sits next to Ripley's other Boardwalk-area attractions."
+    "Short Description": "A maze of mirrors on Ocean Boulevard near the SkyWheel where you try to find your way out. It is a quick indoor stop for families and groups, next to Ripley's other Boardwalk-area attractions."
    }
   },
   {
@@ -117,9 +117,9 @@
     "Address": "4005 Howard Ave, Myrtle Beach, SC 29577",
     "Hours": "Mon-Sat 10:00-18:00\nSun 12:00-18:00",
     "Website": "https://edventure.org/visit/",
-    "Details Checked": "2026-11-06",
+    "Details Checked": "2026-12-06",
     "Name": "EdVenture Myrtle Beach",
-    "Price": "$10; first responders, military and seniors $9; under 2 free",
+    "Price": "$12; first responders, military and seniors $9 (in person, with ID); under 2 free",
     "Good to Know": [
      "Great for kids",
      "Rain or shine"
@@ -183,7 +183,7 @@
      "Great for kids"
     ],
     "Type": "Bowling",
-    "Short Description": "Bowling, augmented-reality bowling, virtual reality, laser tag, axe throwing and arcade games with a bar and restaurant in North Myrtle Beach. Use the website for the exact location and hours."
+    "Short Description": "Bowling, augmented-reality bowling, virtual reality, laser tag, axe throwing and arcade games with a bar and restaurant in North Myrtle Beach. Check the website for the exact location."
    }
   },
   {
@@ -205,7 +205,7 @@
      "Rain or shine"
     ],
     "Type": "Interactive museum",
-    "Short Description": "A large aquarium with a walk-through tunnel and touch tanks. Thousands of animals include sharks, sawfish, reef fish and rays, and a tunnel lets you walk under the sharks. Hands-on experiences, a play area and snacks are on site, which makes it a good stop for families on a rainy day."
+    "Short Description": "A large aquarium with touch tanks and thousands of animals, including sharks, sawfish, reef fish and rays, plus a walk-through tunnel that takes you under the sharks. Hands-on experiences, a play area and snacks are on site, which makes it a good rainy-day stop for families."
    }
   },
   {
@@ -311,14 +311,14 @@
    "fields": {
     "Phone": "(800) 963-8082",
     "Booking Link": "https://blackflagforging.com/booking/",
-    "Details Source": "https://www.visitmyrtlebeach.com/listings/black-flag-forge",
+    "Details Source": "https://blackflagforging.com/",
     "Area": "Central Myrtle",
     "Published": true,
     "Hours Note": "Book ahead on their website",
     "Address": "1116 Celebrity Cir, Unit 310C, Myrtle Beach, SC 29577",
     "Hours": "Sun-Thu 11:00-19:00\nFri-Sat 11:00-21:00",
     "Website": "https://www.blackflagforging.com/",
-    "Details Checked": "2026-11-07",
+    "Details Checked": "2026-12-06",
     "Name": "Black Flag Forge",
     "Type": "Workshop",
     "Short Description": "At Broadway at the Beach, Black Flag Forge is a hands-on blacksmithing experience where expert smiths guide you through making your very own metal piece at the forge. It suits first-timers and works well for groups, couples and teens looking for something different from the usual arcade."
@@ -339,7 +339,7 @@
     "Price": "90-minute Open Jump $22.99; all-day unlimited $29.99; required Sky Socks $5",
     "Price Level": "$$",
     "Type": "Trampoline park",
-    "Short Description": "Sky Zone is an indoor trampoline park with open jump sessions, a Warped Wall, Ninja Warrior course, Battle Beam, Ultimate Dodgeball, aerial silks and the Sky Tower. Pleyo turns the trampolines into a video game, and a toddler-only Little Leapers morning session is offered for children six and under with a parent."
+    "Short Description": "Sky Zone is an indoor trampoline park with open jump sessions, a Warped Wall, Ninja Warrior course, Battle Beam, Ultimate Dodgeball, aerial silks and the Sky Tower. Pleyo turns the trampolines into a video game, and a Little Leapers morning session is offered for children six and under with a parent."
    }
   },
   {

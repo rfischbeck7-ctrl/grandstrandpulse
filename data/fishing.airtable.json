@@ -9,7 +9,7 @@
     "Address": "1306 N Ocean Blvd, Myrtle Beach, SC 29577",
     "Published": true,
     "Name": "Pier 14",
-    "Short Description": "Pier 14 stands at 1306 N Ocean Blvd and is built directly over the Atlantic, a Myrtle Beach landmark for decades. Besides fishing off the pier and ocean views, it has a seafood and steak restaurant and lounge with a bar, and a gift shop. The restaurant does not take reservations.",
+    "Short Description": "Built over the Atlantic at 1306 N Ocean Blvd, Pier 14 has been a Myrtle Beach landmark for decades. Besides fishing off the pier and ocean views, it has a seafood and steak restaurant and lounge with a bar, and a gift shop. The restaurant does not take reservations.",
     "Area": "Central Myrtle",
     "Type": "Fishing pier",
     "Details Checked": "2026-11-06"
@@ -87,9 +87,9 @@
      "Paid parking"
     ],
     "Phone": "(843) 913-6360",
-    "Hours Note": "April-October: 6 AM-1 AM",
+    "Hours Note": "Hours shown are for November through March. April 1 to October 31: 6 AM–1 AM.",
     "Type": "Fishing pier",
-    "Details Checked": "2026-11-06",
+    "Details Checked": "2026-12-06",
     "Price": "Walking the pier free; fishing $14/day ($16 king fishing), kids under 12 $2; rod rental $25/day"
    }
   },
@@ -133,7 +133,7 @@
    "id": "recpZYuBVuPTuIq9y",
    "createdTime": "2026-11-06T20:01:20.000Z",
    "fields": {
-    "Hours": "Sun-Thu 06:00-21:00\nFri-Sat 06:00-22:00",
+    "Hours": "Daily 08:00-17:00",
     "Details Source": "http://www.cherrygrovepier.com/",
     "Website": "http://www.cherrygrovepier.com/",
     "Address": "3500 N Ocean Blvd, North Myrtle Beach, SC 29582",
@@ -146,9 +146,10 @@
      "Great for kids"
     ],
     "Phone": "(843) 249-1625",
+    "Hours Note": "Closed Christmas Day.",
     "Type": "Fishing pier",
-    "Details Checked": "2026-11-06",
-    "Price": "Rod rental $26; check the pier for daily fishing passes"
+    "Details Checked": "2026-12-06",
+    "Price": "Walking pass $3; fishing with your own rod $3 plus $10 per rod; rod rental $26 a day (admission and fishing pass included, $30 deposit); king mackerel pass $30"
    }
   }
  ]

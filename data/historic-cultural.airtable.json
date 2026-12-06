@@ -38,7 +38,7 @@
    "createdTime": "2026-11-06T15:11:21.000Z",
    "fields": {
     "Short Description": "A historic lowcountry rice plantation house open for tours. The circa-1740 house is seen on a guided tour of about 50 minutes that covers the lives of both the owners and the enslaved people who lived and worked there. Tours run on the hour Tuesday through Saturday, and online booking is available. The riverside grounds overlook the North Santee River.",
-    "Hours Note": "House tours on the hour. Tours are for ages 6 and up.",
+    "Hours Note": "House tours on the hour; ages 6 and up. Closed December 20, 2026 through January 4, 2027.",
     "Phone": "(843) 546-7891",
     "Hours": "Tue-Sat 10:00-15:00\nSun-Mon Closed",
     "Price": "House tour from $22; museum from $15",
@@ -47,7 +47,7 @@
     "Good to Know": [
      "Tickets sold online"
     ],
-    "Details Checked": "2026-11-06",
+    "Details Checked": "2026-12-06",
     "Published": true,
     "Area": "Georgetown",
     "Type": "Plantation",
@@ -79,7 +79,7 @@
    "id": "recF5Xe9stmuheJ9l",
    "createdTime": "2026-11-06T20:02:52.000Z",
    "fields": {
-    "Short Description": "The Franklin G. Burroughs-Simeon B. Chapin Art Museum is Myrtle Beach's only art museum, on South Ocean Boulevard across from the beach. Eleven galleries show rotating exhibitions of paintings, textiles, sculpture, photography, video, ceramics and collage. The museum also hosts artist receptions, tours, lectures, and workshops and classes for adults and children.",
+    "Short Description": "The Franklin G. Burroughs-Simeon B. Chapin Art Museum sits on South Ocean Boulevard across from the beach. Eleven galleries show rotating exhibitions of paintings, textiles, sculpture, photography, video, ceramics and collage. The museum also hosts artist receptions, tours, lectures, and workshops and classes for adults and children.",
     "Phone": "(843) 238-2510",
     "Details Source": "https://myrtlebeachartmuseum.org/visit/myrtle-beach/",
     "Good to Know": [
@@ -162,13 +162,13 @@
     "Hours": "Mon-Tue Closed\nWed-Sun 10:00-17:00",
     "Booking Link": "https://www.eventbrite.com/e/serial-killers-the-experience-true-crime-museum-tickets-1983695487603?aff=oddtdtcreator",
     "Price": "General $35; ages 10-12 $20; under 9 free; locals and heroes $30 with ID",
-    "Details Source": "https://www.visitmyrtlebeach.com/listings/serial-killers-the-experience-true-crime-museum",
+    "Details Source": "https://www.serialkillerstheexperience.com",
     "Price Level": "$$",
     "Good to Know": [
      "Tickets sold online",
      "Rain or shine"
     ],
-    "Details Checked": "2026-11-07",
+    "Details Checked": "2026-12-06",
     "Published": true,
     "Area": "Central Myrtle",
     "Type": "Museum",
@@ -266,17 +266,14 @@
    "id": "recsFazFgvMh2PWNO",
    "createdTime": "2026-11-06T20:02:52.000Z",
    "fields": {
-    "Short Description": "A vintage auto museum that celebrates the beauty and craftsmanship of cars from earlier eras, including vintage American cars and trucks and the original Charger Daytona from the movie Joe Dirt. Along with the vehicles, visitors browse car-related memorabilia and pop-culture items, including license plates from around the world.",
-    "Hours Note": "Closed Easter Sunday, Thanksgiving Day and Christmas Day",
+    "Short Description": "A car museum with American cars and trucks from earlier decades, including the original Charger Daytona from the movie Joe Dirt. Visitors also browse car memorabilia and pop-culture items, including license plates from around the world.",
+    "Hours Note": "We couldn't confirm current hours or admission on the museum's own website, so call ahead.",
     "Phone": "(843) 903-4774",
-    "Hours": "Daily 09:30-17:30",
-    "Price": "Adults $22, ages 6-15 $15, groups of 10+ $18 each",
-    "Details Source": "https://www.visitmyrtlebeach.com/listings/wheels-of-yesteryear",
     "Price Level": "$$",
     "Good to Know": [
      "Rain or shine"
     ],
-    "Details Checked": "2026-11-07",
+    "Details Checked": "2026-12-06",
     "Published": true,
     "Area": "Central Myrtle",
     "Type": "Museum",

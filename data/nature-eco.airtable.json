@@ -4,7 +4,7 @@
    "id": "rec1w34kTjm2w51YX",
    "createdTime": "2026-11-06T15:11:20.000Z",
    "fields": {
-    "Short Description": "A beach park since 1935 with a fishing pier, trails and camping. It has a mile of undeveloped beach, a pier for fishing, crabbing and wildlife watching, a nature center open most days, and a campground with hundreds of sites plus a few cabins built by the Civilian Conservation Corps. The nature trail closes from November through January, and pier fishing and camping cost extra.",
+    "Short Description": "A beach park since 1935 with a fishing pier, trails and camping. It has a mile of undeveloped beach, a pier for fishing, crabbing and wildlife watching, a nature center open most days, and a campground with hundreds of sites plus a few cabins built by the Civilian Conservation Corps. The park's trails close from November through January, and pier fishing and camping cost extra.",
     "Name": "Myrtle Beach State Park",
     "Price Level": "$",
     "Area": "Surfside",
@@ -15,12 +15,12 @@
     "Website": "https://southcarolinaparks.com/myrtle-beach",
     "Type": "State park",
     "Phone": "(843) 238-5325",
-    "Hours": "Daily 06:00-22:00",
+    "Hours": "Daily 06:00-20:00",
     "Address": "4401 S Kings Hwy, Myrtle Beach, SC 29575",
     "Details Source": "https://southcarolinaparks.com/myrtle-beach",
-    "Hours Note": "6 AM–8 PM December through February. Parking is limited; arrive before 10 AM or after 2 PM on busy days.",
+    "Hours Note": "Hours shown are for December through February; 6 AM–10 PM March through November. All park trails are closed November through January. Parking is limited; arrive before 10 AM or after 2 PM on busy days.",
     "Price": "$8 adults, $5 SC seniors, $4 ages 6–15, 5 and under free; pier fishing extra",
-    "Details Checked": "2026-11-06",
+    "Details Checked": "2026-12-06",
     "Published": true
    }
   },
@@ -117,7 +117,7 @@
    "id": "rec9PLox8aSI7TXMS",
    "createdTime": "2026-11-07T16:50:49.000Z",
    "fields": {
-    "Short Description": "PonTiki runs daily party boat cruises on the Intracoastal Waterway with music, dancing and drinks included. Public cruises last two hours, private cruises run two to eight hours, and the largest boat holds up to 47 passengers. Outside drinks are not allowed. Guests should be of drinking age.",
+    "Short Description": "PonTiki runs party boat cruises on the Intracoastal Waterway with music and dancing. Public cruises last two hours, private cruises run two to eight hours, and the largest boat holds up to 47 passengers. Outside drinks are not allowed.",
     "Name": "PonTiki Myrtle Beach",
     "Price Level": "$$$",
     "Area": "Little River",
@@ -195,9 +195,9 @@
     "Phone": "(843) 241-4588",
     "Hours": "Mon-Sat 08:00-19:00\nSun Closed",
     "Address": "1603 Highway 17 S, North Myrtle Beach, SC 29582",
-    "Details Source": "https://www.visitmyrtlebeach.com/listings/great-escapes-kayaking-expeditions",
+    "Details Source": "https://www.greatescapeskayak.com/",
     "Price": "Tours $30-$45 per person",
-    "Details Checked": "2026-11-07",
+    "Details Checked": "2026-12-06",
     "Published": true
    }
   },
@@ -221,7 +221,7 @@
    "id": "recL80GqcAc3qEPXZ",
    "createdTime": "2026-11-07T16:59:51.000Z",
    "fields": {
-    "Short Description": "Waites Island is an undeveloped barrier island of more than 1,000 acres at the northern tip of South Carolina, between Cherry Grove and Sunset Beach. There are no roads: visitors arrive by guided horseback ride, kayak or paddleboard through the salt marsh. Bald eagles, ospreys and herons live there, and dolphins and sea turtles are seen in summer.",
+    "Short Description": "Waites Island (also spelled Waties) is an undeveloped barrier island of more than 1,000 acres at the northern tip of South Carolina, between Cherry Grove and Sunset Beach. There are no roads: visitors arrive by guided horseback ride, kayak or paddleboard through the salt marsh. Bald eagles, ospreys and herons live there, and dolphins and sea turtles are seen in summer.",
     "Name": "Waites Island",
     "Price Level": "Free",
     "Area": "North Myrtle Beach",
@@ -304,9 +304,9 @@
     "Phone": "(843) 546-4623",
     "Address": "22 Hobcaw Rd, Georgetown, SC 29440",
     "Details Source": "http://www.hobcawbarony.org/",
-    "Hours Note": "Discovery Center open daytime. Guided tours Mon–Fri at 9:30, 10:30, 1:30 and 2:30, and Saturdays at 10 AM; book ahead.",
+    "Hours Note": "Discovery Center free (donations appreciated). Discover Hobcaw tour (2 hours): Mon–Fri at 10 AM, 11 AM and 2:30 PM. Explore Hobcaw tour (3 hours, seasonal): Saturdays at 10 AM. Reservations required.",
     "Price": "Discovery Center free; Discover Hobcaw tour $30; Explore Hobcaw tour $40",
-    "Details Checked": "2026-11-07",
+    "Details Checked": "2026-12-06",
     "Published": true
    }
   },
@@ -376,8 +376,8 @@
     "Phone": "(843) 361-0789",
     "Address": "4604 Hwy 17 S, North Myrtle Beach, SC 29582",
     "Details Source": "https://www.alligatoradventure.com/",
-    "Price": "Adults $32.99, ages 4-12 $22.99",
-    "Details Checked": "2026-11-07",
+    "Price": "Adults $40.99, ages 4–12 $27.99, seniors 62+ $38.99, 3 and under free (plus tax); military 10% off",
+    "Details Checked": "2026-12-06",
     "Published": true
    }
   },
@@ -417,9 +417,9 @@
     "Hours": "Mon-Tue 09:30-17:00\nWed-Sun 16:00-21:00",
     "Address": "1931 Brookgreen Dr, Murrells Inlet, SC 29576",
     "Details Source": "http://www.brookgreen.org/",
-    "Hours Note": "Daytime gates close at 4:30 PM. No pets.",
+    "Hours Note": "Wednesday to Sunday evenings are the Nights of a Thousand Candles holiday event, with no daytime hours on event dates. Daytime gates close at 4:30 PM. No pets.",
     "Price": "Adults $25, seniors $23, ages 4–12 $14, 3 and under free; tickets good for 7 days",
-    "Details Checked": "2026-11-06",
+    "Details Checked": "2026-12-06",
     "Published": true
    }
   },
@@ -476,7 +476,7 @@
    "id": "rechEWz1cKqEZO8A4",
    "createdTime": "2026-11-07T16:59:19.000Z",
    "fields": {
-    "Short Description": "Vereen Memorial Gardens is an Horry County park on the waterfront in Little River with about three miles of nature trails and boardwalks. It is a quiet, free spot for a walk, bird watching and views over the marsh and waterway. Beach wheelchairs can be reserved through the county.",
+    "Short Description": "Vereen Memorial Gardens is a Horry County park on the waterfront in Little River with about three miles of nature trails and boardwalks. It is a quiet, free spot for a walk, bird watching and views over the marsh and waterway. Beach wheelchairs can be reserved through the county.",
     "Name": "Vereen Memorial Gardens",
     "Price Level": "Free",
     "Area": "Little River",
