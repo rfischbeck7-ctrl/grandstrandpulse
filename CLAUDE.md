@@ -306,3 +306,12 @@ Read CLAUDE.md first (full project notes). This file is only the state of play a
 - AdSense: still "Needs attention: Low value content" (Nov 15), ads.txt column "Not found".
 - Google Cloud billing: $0.00 for Dec 1-5, free trial, 71 days left (ends ~Feb 14).
 - Airtable workspace usage (Dec 5): public API calls 176 / 1,000 this month, records 225 / 1,000. 176 in 5 days is ~35/day, more than the nightly fetch alone (~11/day), so connector use counts heavily. Keep Airtable connector calls to a minimum this month (read data/*.json snapshots instead) and recheck usage weekly at https://airtable.com/wspS0a0Z1PqYxdMUm/workspace/billing .
+
+## Dec 6: Ryan read some guides ("things look good") and asked to double check writing, prices and hours
+- Guides: two full proofreads of all 24. Fixed typos, Hopsewee direction (it is SOUTH of Georgetown), Waties spelling (listing name stays "Waites Island", desc says "also spelled Waties"), insurance advice, pier fees, rainy-day mini golf (now indoor courses), stale or unsupported claims ("only art museum", "under new management", "oldest coaster"), PonTiki is not adults-only (youth tickets).
+- Listings with hours or prices (82): checked against each business's own site (or SC Parks/county). ~20 fixed in Airtable (~18 connector calls). Highlights: Alligator Adventure 2026 prices are on an image sign ($40.99 adult), Cherry Grove Pier 8-5 daily, MB State Park winter 6-8, Mt. Atlanticus closed until Feb 1 2027 (hours cleared), Ripley's Crazy Golf December hours, Tin Roof, Yee-Haw, Black Drum, EdVenture $12, Hobcaw tour times.
+- Seasonal hours: the Hours field holds the CURRENT season (it drives the Open now badge); the other season goes in Hours Note. Recheck in March (state parks, Surfside Pier, Ripley's) when DST/spring hours start.
+- Hours cleared, note says call ahead: Wheels of Yesteryear (own site wouldn't load), Action Water Sportz (bot check), Myrtle Beach Jet Ski Rental (season over; site moved to myrtlebeachjetskirentals.com).
+- Details Source now points to own sites for Black Flag Forge, Serial Killers, Great Escapes (were visitmyrtlebeach.com).
+- Second writing pass over all 211 listing descriptions: ~30 fixed (ad copy, repeats, Myrtle Beach Speedway removed from Hollywood Wax Museum, sister-course names).
+- Not checked: listings that show no hours or price, golf course details, and facts in descriptions beyond the obvious.
