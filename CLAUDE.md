@@ -315,3 +315,8 @@ Read CLAUDE.md first (full project notes). This file is only the state of play a
 - Details Source now points to own sites for Black Flag Forge, Serial Killers, Great Escapes (were visitmyrtlebeach.com).
 - Second writing pass over all 211 listing descriptions: ~30 fixed (ad copy, repeats, Myrtle Beach Speedway removed from Hollywood Wax Museum, sister-course names).
 - Not checked: listings that show no hours or price, golf course details, and facts in descriptions beyond the obvious.
+
+## Dec 6 (morning): AdSense readiness check
+- Built-in browser is signed OUT of Google (Search Console sign-in page); Claude in Chrome not connected. So Search Console, AdSense status and the 7 pending indexing requests (scheduled `finish-indexing-requests`, Dec 6 9 AM, 0 runs yet) could not be done. Ryan needs to sign in to Google in the browser pane (I never enter passwords).
+- Code side verified live: ads.txt 200 with pub-6449115884515319, robots, sitemap (274 URLs), about, contact, privacy, editorial-policy all 200. Local build: 211 listings, 276 pages; page body word counts: 9 under 150 (mostly utility pages plus a few thin listings), 140 at 150-250, 127 over 250.
+- Nothing pushed except this note. "Request review" not clicked.
