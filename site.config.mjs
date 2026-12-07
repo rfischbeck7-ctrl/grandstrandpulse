@@ -71,7 +71,7 @@ export default {
       details: [
         { label: "Theme", field: "Theme" },
         { label: "Setting", field: "Indoor / Outdoor" },
-        { label: "Extras", field: "Amenities", empty: "None listed" },
+        { label: "Extras", field: "Amenities" },
       ],
     },
     {
@@ -106,7 +106,7 @@ export default {
       details: [
         { label: "Type", field: "Type" },
         { label: "Vibe", field: "Vibe" },
-        { label: "Extras", field: "Features", empty: "None listed" },
+        { label: "Extras", field: "Features" },
       ],
     },
     {
