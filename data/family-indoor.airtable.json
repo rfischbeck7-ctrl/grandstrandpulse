@@ -76,10 +76,10 @@
     "Details Source": "https://myrtlebeachpinballmuseum.org/",
     "Area": "Central Myrtle",
     "Published": true,
-    "Hours Note": "Hours change week to week; check the museum's site or call before you go",
+    "Hours Note": "Hours change week to week; check the museum's ticket page or call before you go. Closed Dec 24–26.",
     "Address": "607 27th Ave N, Myrtle Beach, SC 29577",
     "Website": "https://myrtlebeachpinballmuseum.org/",
-    "Details Checked": "2026-11-07",
+    "Details Checked": "2026-12-07",
     "Name": "Myrtle Beach Pinball Museum",
     "Price": "$12 per person per hour; free play",
     "Good to Know": [
@@ -88,7 +88,7 @@
     ],
     "Price Level": "$",
     "Type": "Arcade",
-    "Short Description": "A pinball museum with more than two dozen machines from the 1970s to today, all fully playable on Free Play. Come to look at the machines, then stay to play. Capacity is limited, so advance reservations are required."
+    "Short Description": "More than two dozen pinball and arcade machines, dating from the 1970s on, and every one of them is there to be played. Admission buys you time instead of tokens, so the games are set to free play and nobody has to feed quarters. It's an air-conditioned spot near the convention center, a smart retreat on a hot or soggy afternoon, where parents often find a table they remember and kids discover what came before screens. Capacity is limited, so reserve ahead."
    }
   },
   {
@@ -173,18 +173,19 @@
    "fields": {
     "Booking Link": "https://secure.meriq.com/starsandstrikes/openplay",
     "Details Source": "https://www.starsandstrikes.com/locations/myrtle-beach",
-    "Area": "North Myrtle Beach",
+    "Area": "Central Myrtle",
     "Published": true,
-    "Hours Note": "Holiday hours differ around Thanksgiving.",
+    "Hours Note": "Holiday hours can differ; check the website.",
+    "Address": "600 Coastal Grand Cir, Myrtle Beach, SC 29577",
     "Hours": "Mon-Thu 11:00-00:00\nFri 11:00-01:00\nSat 10:00-01:00\nSun 10:00-00:00",
     "Website": "https://www.starsandstrikes.com/locations/myrtle-beach",
-    "Details Checked": "2026-11-06",
+    "Details Checked": "2026-12-07",
     "Name": "Stars and Strikes",
     "Good to Know": [
      "Great for kids"
     ],
     "Type": "Bowling",
-    "Short Description": "Bowling, augmented-reality bowling, virtual reality, laser tag, axe throwing and arcade games with a bar and restaurant in North Myrtle Beach. Check the website for the exact location."
+    "Short Description": "A big all-weather entertainment center at Coastal Grand Mall with 24 bowling lanes, including SPARK augmented-reality bowling for something different. Beyond the lanes there's laser tag, virtual reality, axe throwing and a 10,000-square-foot arcade where tickets turn into prizes, with food and a bar on site. Bumper bowling is available for little ones and birthday packages are offered, so it handles a mixed-age group well when the weather won't cooperate."
    }
   },
   {

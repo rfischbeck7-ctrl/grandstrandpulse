@@ -117,7 +117,7 @@
    "id": "rec9PLox8aSI7TXMS",
    "createdTime": "2026-11-07T16:50:49.000Z",
    "fields": {
-    "Short Description": "PonTiki runs party boat cruises on the Intracoastal Waterway with music and dancing. Public cruises last two hours, private cruises run two to eight hours, and the largest boat holds up to 47 passengers. Outside drinks are not allowed.",
+    "Short Description": "PonTiki is a floating party on the Intracoastal Waterway out of Little River, with music, dancing and drinks included: beer, wine, seltzers, sodas and water. Leave your own at home, since outside drinks aren't allowed. Public cruises last two hours. Private charters for groups of ten or more run from two to eight hours and suit reunions, bachelorette weekends and work outings, with the largest boat holding up to 47 people. Book ahead for summer weekends.",
     "Name": "PonTiki Myrtle Beach",
     "Price Level": "$$$",
     "Area": "Little River",
@@ -127,9 +127,9 @@
     "Phone": "(843) 491-9549",
     "Address": "4430 Kingsport Rd, Little River, SC 29566",
     "Details Source": "https://pontikimyrtlebeach.com/",
-    "Hours Note": "Seasonal schedule; check the contact page",
+    "Hours Note": "November–March public cruises: Thu–Fri 3–5 PM; Sat–Sun noon–2 PM and 3–5 PM. Book ahead.",
     "Price": "Public 2-hour cruise: adults from $60, ages 6-20 $25, under 5 free",
-    "Details Checked": "2026-11-07",
+    "Details Checked": "2026-12-07",
     "Published": true
    }
   },
