@@ -333,3 +333,5 @@ Read CLAUDE.md first (full project notes). This file is only the state of play a
 - Left: Black Pearl Mini Golf homepage still 404. Nothing unpublished. Request review not clicked (earliest ~Dec 14).
 
 - **Dec 7 ~2:45 PM:** all 7 pending guides requested for indexing ("Indexing requested" for a-history-day, a-thrill-seekers-day, friends-weekend, hurricane-season-basics, nature-lovers-weekend, teens-and-tweens, winter-visit). Nothing left to request. Built-in browser had signed out of Google again overnight until Ryan signed in.
+
+- **Dec 7 ~3 PM, account switch:** phischnetai@gmail.com added by Ryan as Search Console Owner and AdSense Admin; browser pane now signed in as phischnetai (supersedes "use rfischbeck7"). Search Console (updated 12/3): 246 indexed, 46 not (24 discovered, 8 crawled-not-indexed, 10 canonical, 2 redirect, 1 noindex, 1 404). AdSense unchanged: Low value content (Nov 15).
