@@ -815,7 +815,7 @@ ${mail ? `<p><a class="btn btn-go" href="mailto:${mail}?subject=${encodeURICompo
     "privacy/index.html",
     simplePage("Privacy policy", `How ${config.siteName} handles your information.`, "/privacy/",
       `<h1>Privacy policy</h1>
-<p>Last updated ${buildDate}.</p>
+<p>Last updated November 30, 2026.</p>
 <p>${esc(config.siteName)} is a free directory. It has no accounts, no sign-ups and no forms that collect personal information.</p>
 <h2>Advertising</h2>
 <p>We may show ads served by Google AdSense. Google and its partners may use cookies to show ads based on your visits to this and other sites. You can manage ad personalization at <a href="https://adssettings.google.com" rel="noopener">Google Ad Settings</a> or learn more at <a href="https://policies.google.com/technologies/partner-sites" rel="noopener">how Google uses information from sites that use its services</a>.</p>
@@ -880,7 +880,7 @@ ${LEAFLET_TAGS}`)
     "terms/index.html",
     simplePage("Terms of use and disclaimer", `Terms of use and disclaimer for ${config.siteName}: accuracy of listings, links to other sites and trademarks.`, "/terms/",
       `<h1>Terms of use and disclaimer</h1>
-<p>Last updated ${buildDate}.</p>
+<p>Last updated November 16, 2026.</p>
 <p>${esc(config.siteName)} is an independent, free guide to things to do on the Grand Strand. By using the site you agree to the points below.</p>
 <h2>Information may change</h2>
 <p>Hours, prices, phone numbers, tour schedules and even whether a business is open can change without notice, and many places in this area keep seasonal schedules. We take details from each business's own website or an official source and note when we last checked, but we cannot guarantee that anything is current or complete. Please confirm with the business before you travel or buy tickets. <a href="/editorial-policy/">How we research and update this guide</a>.</p>
@@ -1175,7 +1175,7 @@ async function buildDetail(cat, item) {
     ${featuredHtml}
     ${visitHtml}
     ${item.goodToKnow.length ? `<section class="gtk"><h2>Good to know</h2><ul class="gtk-list">${item.goodToKnow.map((g) => `<li>${esc(g)}</li>`).join("")}</ul></section>` : ""}
-    ${item.detailsChecked || item.detailsSource ? `<p class="checked">Hours and prices${item.detailsChecked ? ` checked ${esc(fmtDate(item.detailsChecked))}` : ""}${item.detailsSource ? ` from <a href="${esc(item.detailsSource)}" target="_blank" rel="noopener">${esc(new URL(item.detailsSource).hostname.replace(/^www\./, ""))}</a>` : ""}. They can change, so check before you go.</p>` : ""}
+    ${item.detailsChecked || item.detailsSource ? `<p class="checked">${item.week || item.price ? "Hours and prices" : "Details"}${item.detailsChecked ?` checked ${esc(fmtDate(item.detailsChecked))}` : ""}${item.detailsSource ? ` from <a href="${esc(item.detailsSource)}" target="_blank" rel="noopener">${esc(new URL(item.detailsSource).hostname.replace(/^www\./, ""))}</a>` : ""}. They can change, so check before you go.</p>` : ""}
   </div>
   <aside class="detail-map" aria-label="Where it is on the Grand Strand">
     ${coastline({ highlight: item.area, linkBase: "/areas/", id: "coast-detail" }).replace(/href="\/areas\/\?area=([a-z0-9-]+)"/g, 'href="/areas/$1/"')}
