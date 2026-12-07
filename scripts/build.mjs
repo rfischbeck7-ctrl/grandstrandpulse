@@ -188,6 +188,7 @@ for (const cat of config.categories) {
         priceLevel: x["Price Level"] || "",
         goodToKnow: asList(x["Good to Know"]),
         bookingLink: safeUrl(x["Booking Link"]),
+        affiliateUrl: safeUrl(x["Affiliate URL"]),
         detailsSource: safeUrl(x["Details Source"]),
         detailsChecked: x["Details Checked"] || "",
         raw: x,
@@ -343,7 +344,9 @@ function actionButtons(item, { compact = false } = {}) {
   if (item.directions) out.push(`<a class="btn btn-go" href="${esc(item.directions)}" target="_blank" rel="noopener">Get directions</a>`);
   if (item.phone && !compact) out.push(`<a class="btn" href="${telHref(item.phone)}">Call ${esc(item.phone)}</a>`);
   if (item.website && !compact) out.push(`<a class="btn" href="${esc(item.website)}" target="_blank" rel="noopener">Visit website</a>`);
-  if (item.bookingLink && !compact) out.push(`<a class="btn btn-book" href="${esc(item.bookingLink)}" target="_blank" rel="noopener">Tickets &amp; booking</a>`);
+  // A partner link takes the highlighted button; the business's own booking page stays beside it.
+  if (item.affiliateUrl && !compact) out.push(`<a class="btn btn-book" href="${esc(item.affiliateUrl)}" target="_blank" rel="sponsored nofollow noopener">Check Ticket Availability</a>`);
+  if (item.bookingLink && !compact) out.push(`<a class="btn${item.affiliateUrl ? "" : " btn-book"}" href="${esc(item.bookingLink)}" target="_blank" rel="noopener">${item.affiliateUrl ? "Book direct" : "Tickets &amp; booking"}</a>`);
   if (!compact) out.push(reviewLinks(item));
   return out.length ? `<div class="actions">${out.join("")}</div>` : "";
 }
@@ -465,6 +468,8 @@ const guides = [
   },
 ];
 const allItems = categories.flatMap((c) => c.items.map((i) => ({ c, i })));
+// Partner-link wording on the policy pages only appears once some listing actually has one.
+const hasAffiliate = allItems.some(({ i }) => i.affiliateUrl);
 const itemCards = (rows) =>
   `<ul class="listings">${rows
     .map(
@@ -815,7 +820,7 @@ ${mail ? `<p><a class="btn btn-go" href="mailto:${mail}?subject=${encodeURICompo
     "privacy/index.html",
     simplePage("Privacy policy", `How ${config.siteName} handles your information.`, "/privacy/",
       `<h1>Privacy policy</h1>
-<p>Last updated November 30, 2026.</p>
+<p>Last updated ${hasAffiliate ? "December 7, 2026" : "November 30, 2026"}.</p>
 <p>${esc(config.siteName)} is a free directory. It has no accounts, no sign-ups and no forms that collect personal information.</p>
 <h2>Advertising</h2>
 <p>We may show ads served by Google AdSense. Google and its partners may use cookies to show ads based on your visits to this and other sites. You can manage ad personalization at <a href="https://adssettings.google.com" rel="noopener">Google Ad Settings</a> or learn more at <a href="https://policies.google.com/technologies/partner-sites" rel="noopener">how Google uses information from sites that use its services</a>.</p>
@@ -828,6 +833,8 @@ ${mail ? `<p><a class="btn btn-go" href="mailto:${mail}?subject=${encodeURICompo
 <p>Maps on listing pages and the <a href="/map/">map page</a> use the Leaflet library (loaded from cdnjs) and map tiles from OpenStreetMap. Loading a map sends your IP address and browser details to those services, as any image or script request does. Map pages are the only place this happens, and no map is loaded elsewhere. Tide, water and weather data on the <a href="/conditions/">conditions page</a> is requested from NOAA and the National Weather Service in the same way.</p>
 ${config.placesApiKey ? `<h2>Google ratings</h2>
 <p>Some listing pages show a star rating loaded live from Google when you open the page. That request goes from your browser to Google, which receives your IP address and browser details under its own privacy policy. We do not store or copy Google ratings or reviews.</p>
+` : ""}${hasAffiliate ? `<h2>Partner links</h2>
+<p>Some listing pages have a “Check Ticket Availability” button that goes to a ticket or tour seller. If you book through it we may earn a commission, at no extra cost to you. The seller may use cookies to record that you came from this site, under its own privacy policy.</p>
 ` : ""}<h2>Saved places</h2>
 <p>The heart buttons store your saved places in your own browser (local storage on your device). That list is never sent to us.</p>
 <h2>Email</h2>
@@ -885,7 +892,7 @@ ${LEAFLET_TAGS}`)
 <h2>Information may change</h2>
 <p>Hours, prices, phone numbers, tour schedules and even whether a business is open can change without notice, and many places in this area keep seasonal schedules. We take details from each business's own website or an official source and note when we last checked, but we cannot guarantee that anything is current or complete. Please confirm with the business before you travel or buy tickets. <a href="/editorial-policy/">How we research and update this guide</a>.</p>
 <h2>No endorsement</h2>
-<p>A listing is not an endorsement, recommendation or guarantee of quality, safety or availability. We are not owned by, paid by or affiliated with the businesses listed, and we do not sell placement. Activities such as boating, swimming, zip-lining and driving carry risks. Follow each operator's safety rules, posted beach flags and local guidance.</p>
+<p>A listing is not an endorsement, recommendation or guarantee of quality, safety or availability. We are not owned by, paid by or affiliated with the businesses listed, and we do not sell placement.${hasAffiliate ? " Some listings have a partner link to a ticket or tour seller, which may pay us a commission if you book; it does not affect which places are listed." : ""} Activities such as boating, swimming, zip-lining and driving carry risks. Follow each operator's safety rules, posted beach flags and local guidance.</p>
 <h2>Links to other sites</h2>
 <p>Listings link to business websites, maps and social media pages that we do not control. We are not responsible for their content, availability or privacy practices. Social media links point to profiles the business publishes for itself or to an official page for it.</p>
 <h2>Names, logos and trademarks</h2>
@@ -1152,6 +1159,7 @@ async function buildDetail(cat, item) {
     ${metaLine(item, "detail-meta")}
     ${actionButtons(item)}
     <button type="button" class="btn btn-share" data-share data-title="${esc(item.name)}">Share</button>
+    ${item.affiliateUrl ? `<p class="affiliate-note">“Check Ticket Availability” is a partner link: we may earn a commission if you book through it, at no extra cost to you.</p>` : ""}
   </header>
 </section>`;
   const body = `

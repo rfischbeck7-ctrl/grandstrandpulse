@@ -467,6 +467,7 @@ body.themed .hero-wrap { --band-mid: color-mix(in srgb, var(--band-a) 45%, var(-
 .search-results a span { color: var(--ink-soft); font-size: .9rem; font-style: italic; }
 .search-results p { margin: .35rem 0 0; color: var(--ink-soft); }
 .btn-share { cursor: pointer; }
+.affiliate-note { font-size: .85rem; opacity: .9; margin: .5rem 0 0; flex-basis: 100%; }
 .detail-head { display: flex; flex-wrap: wrap; align-items: center; gap: .75rem 1rem; }
 .detail-head h1, .detail-head .detail-where { flex-basis: 100%; }
 .detail-head .actions { flex: 0 1 auto; }
