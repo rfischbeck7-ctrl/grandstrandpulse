@@ -352,3 +352,4 @@ Read CLAUDE.md first (full project notes). This file is only the state of play a
 - Listing cards with a link show a "Tickets online" tag.
 - **Five combination guides are written but OFF** (`content/combo-guides.mjs`). **When AdSense approves (not before):** set `showComboGuides: true` in `site.config.mjs`, push, and tell Ryan.
 - Other free programs, none signed up for (Ryan must create accounts): Tripster looks best next (sells Myrtle Beach shows; advertised rates vary, about 2-8%). Booking.com / Expedia-Vrbo are options (terms not verified). Amazon Associates closes an application without 3 sales in 180 days. No golf tee-time program found.
+- **Tripster affiliate application submitted Dec 7** (phischnetai@gmail.com), awaiting their review; approval arrives by email. After approval: add Tripster links only where Viator has none (one button per listing), same Affiliate URL field.
