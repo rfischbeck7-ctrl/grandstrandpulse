@@ -356,4 +356,4 @@ Read CLAUDE.md first (full project notes). This file is only the state of play a
 
 ## Dec 7: Softr security incident (handled)
 - Softr emailed that stored integration keys may have been exposed. Its only integration was an Airtable OAuth grant (Nov 5, read and write). Airtable already showed it as no longer able to access data; Ryan approved and Claude deleted the grant Dec 7. Only the site's read-only token and Claude's connector remain.
-- Checked: no listings added/removed since Dec 1, all affiliate links carry our Viator ID, recent Airtable sign-ins looked normal. Not checked field by field. Softr account/old app left as is. Do not reconnect Softr.
+- Checked: no listings added/removed since Dec 1, all affiliate links carry our Viator ID, recent Airtable sign-ins looked normal. Not checked field by field. Ryan then asked to close the Softr account; deleted Dec 7 (old app goes with it).
