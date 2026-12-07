@@ -597,19 +597,24 @@ ${coastline({ linkBase: "/areas/", id: "coast-areas" }).replace(/href="\/areas\/
   for (const a of areaNames) {
     const rows = allItems.filter((r) => r.i.area === a);
     if (!rows.length) continue;
-    const sections = categories
-      .map((c) => {
-        const r = rows.filter((x) => x.c === c);
-        return r.length ? `<h2><a href="/${c.slug}/?area=${slugify(a)}">${esc(c.title)}</a> <small>${r.length}</small></h2>\n${itemCards(r)}` : "";
-      })
-      .join("\n");
+    const present = categories.filter((c) => rows.some((x) => x.c === c));
+    // A small area gets one full grid; headings over one or two cards each look empty.
+    const compact = rows.length <= 15;
+    const sections = compact
+      ? `<p>${present.map((c) => `<a href="/${c.slug}/?area=${slugify(a)}">${esc(c.title)}</a> (${rows.filter((x) => x.c === c).length})`).join(" &middot; ")}</p>\n${itemCards(present.flatMap((c) => rows.filter((x) => x.c === c)))}`
+      : present
+          .map((c) => {
+            const r = rows.filter((x) => x.c === c);
+            return `<h2><a href="/${c.slug}/?area=${slugify(a)}">${esc(c.title)}</a> <small>${r.length}</small></h2>\n${itemCards(r)}`;
+          })
+          .join("\n");
     await write(
       `areas/${slugify(a)}/index.html`,
       layout({
         title: fit(`Things to do in ${areaLabel(a)}${brandSuffix}`, `Things to do in ${areaLabel(a)}`),
         description: `${rows.length} places to go in ${areaLabel(a)}: mini golf, breweries, nightlife, shows, attractions and outdoor spots, with directions and phone numbers.`,
         canonical: `/areas/${slugify(a)}/`,
-        body: `<section class="page-text wide"><p class="crumbs"><a href="/areas/">All areas</a></p><h1>Things to do in ${esc(a)}</h1>${(areaIntros[a] || []).map((t) => `<p>${esc(t)}</p>`).join("")}<p class="result-count">${rows.length} places, grouped by type.</p>\n${sections}</section>`,
+        body: `<section class="page-text wide"><p class="crumbs"><a href="/areas/">All areas</a></p><h1>Things to do in ${esc(a)}</h1>${(areaIntros[a] || []).map((t) => `<p>${esc(t)}</p>`).join("")}<p class="result-count">${rows.length} places${compact ? "" : ", grouped by type"}.</p>\n${sections}</section>`,
         jsonLd: {
           "@context": "https://schema.org",
           "@type": "ItemList",
@@ -923,7 +928,7 @@ async function buildHome() {
 <section class="hero">
   <div class="hero-text">
     <h1>Sixty miles of beach. <em>Here's what to do</em> between swims.</h1>
-    <p>Local, checked listings for the Grand Strand, from Little River down to Georgetown.</p>
+    <p>A local guide to the Grand Strand, from Little River down to Georgetown.</p>
     <a class="btn btn-go" href="#categories">Browse ${total} places</a>
   </div>
   <div class="hero-map"><p class="map-hint">Tap a city to see what's there.</p>
