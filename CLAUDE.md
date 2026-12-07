@@ -331,3 +331,5 @@ Read CLAUDE.md first (full project notes). This file is only the state of play a
 - **Search Console and AdSense not checked:** the built-in browser showed Google sign-in pages for both. No indexing requested (the same 7 guides are still left). Baseline stays Dec 6: 246 indexed / 46 not. Ryan needs to sign in to the browser pane.
 - Link check: 30 flagged of 162, mostly bot blocks. Fixed 5 Website links in Airtable (4 connector calls + 1 schema read); they go live with the next nightly fetch: Horry County Museum and L.W. Paul Farm (old domain's certificate expired; now museum.horrycountysc.gov), Cancun Lagoon, Pedal Pub Conway, Voyager (old pages 404).
 - Left: Black Pearl Mini Golf homepage still 404. Nothing unpublished. Request review not clicked (earliest ~Dec 14).
+
+- **Dec 7 ~2:45 PM:** all 7 pending guides requested for indexing ("Indexing requested" for a-history-day, a-thrill-seekers-day, friends-weekend, hurricane-season-basics, nature-lovers-weekend, teens-and-tweens, winter-visit). Nothing left to request. Built-in browser had signed out of Google again overnight until Ryan signed in.
