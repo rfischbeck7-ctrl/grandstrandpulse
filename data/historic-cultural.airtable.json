@@ -126,7 +126,7 @@
     "Type": "Museum",
     "Address": "805 Main St, Conway, SC 29526",
     "Name": "Horry County Museum",
-    "Website": "https://horrycountymuseum.org/"
+    "Website": "https://museum.horrycountysc.gov/"
    }
   },
   {
@@ -181,13 +181,14 @@
    "id": "recYB8IUvv1leCKol",
    "createdTime": "2026-11-06T20:02:52.000Z",
    "fields": {
-    "Short Description": "A museum and education center telling the story of the 1932 school that served the area's Black students for more than two decades, rebuilt in 2006 with help from former students.",
+    "Short Description": "From 1932 to 1953, a four-room wooden schoolhouse educated Myrtle Beach's Black children during segregation. The building you visit today is a reconstruction, opened in June 2006 as a museum and education center with help from former students, who have also volunteered there. Inside are artifacts from the school's era and a reference library on African American history. It is a small, thoughtful stop that adds real context to a beach trip, for adults and older children alike.",
+    "Hours Note": "The city lists Monday, Wednesday and Friday, 10 AM to noon. Call to confirm before you go.",
     "Phone": "(843) 918-4905",
-    "Details Source": "https://www.visitmyrtlebeach.com/listings/myrtle-beach-colored-school-museum-education-center",
+    "Details Source": "https://www.cityofmyrtlebeach.com/i_want_to/find/historic_myrtle_beach_colored_school_museum_and_education_center.php",
     "Good to Know": [
      "Free parking"
     ],
-    "Details Checked": "2026-11-06",
+    "Details Checked": "2026-12-07",
     "Published": true,
     "Area": "Central Myrtle",
     "Type": "Museum",
@@ -234,7 +235,7 @@
     "Short Description": "Run by the Horry County Museum, this working farm shows daily life on a Horry County farm family's land between 1900 and 1955. Seasonal demonstrations include a blacksmith shop, gristmill, farm animals, tobacco raising and cane syrup making. Free guided tours of about an hour are offered on Saturday mornings.",
     "Hours Note": "Guided tours Saturdays at 10:00 (staff permitting, not on holidays or farm event days); call ahead",
     "Phone": "(843) 915-5321",
-    "Details Source": "https://www.horrycountymuseum.org/farm/",
+    "Details Source": "https://museum.horrycountysc.gov/farm",
     "Price Level": "Free",
     "Details Checked": "2026-11-07",
     "Published": true,
@@ -242,7 +243,7 @@
     "Type": "Historic site",
     "Address": "2279 Harris Short Cut Rd, Conway, SC 29526",
     "Name": "L.W. Paul Living History Farm",
-    "Website": "https://www.horrycountymuseum.org/farm/"
+    "Website": "https://museum.horrycountysc.gov/farm"
    }
   },
   {

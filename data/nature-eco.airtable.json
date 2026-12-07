@@ -264,11 +264,13 @@
     "Name": "Socastee Recreation Park",
     "Price Level": "Free",
     "Area": "Central Myrtle",
+    "Website": "https://www.horrycountysc.gov/departments/parksandrecreation/parks/",
     "Type": "Nature reserve",
     "Address": "7485 Butler Rd, Myrtle Beach, SC 29588",
     "Details Source": "https://www.horrycountysc.gov/departments/parksandrecreation/parks/",
     "Hours Note": "County parks are open dawn to dusk",
-    "Details Checked": "2026-11-07",
+    "Price": "Free",
+    "Details Checked": "2026-12-07",
     "Published": true
    }
   },
@@ -466,7 +468,7 @@
     "Short Description": "Dolphin-watching cruises from the marina at 13th Avenue North in North Myrtle Beach, run by the Voyager fishing fleet. The trip lasts about two and a half hours, with a snack bar on board and room for a small personal cooler. Book ahead, since popular trips can sell out.",
     "Name": "Voyager Dolphin Cruises",
     "Area": "North Myrtle Beach",
-    "Website": "https://www.supervoyagerdeepseafishing.com/dolphin-trips/",
+    "Website": "https://supervoyagerdeepseafishing.com/",
     "Type": "Dolphin tour",
     "Address": "1525 13th Ave N, North Myrtle Beach, SC 29582",
     "Published": true

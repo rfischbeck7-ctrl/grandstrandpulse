@@ -32,16 +32,17 @@
    "createdTime": "2026-11-07T16:50:50.000Z",
    "fields": {
     "Booking Link": "https://www.ripleys.com/tickets/myrtle-beach",
-    "Details Source": "https://www.ripleys.com/attractions/ripleys-mirror-maze-myrtle-beach",
+    "Details Source": "https://www.ripleys.com/attractions/ripleys-mirror-maze-myrtle-beach/hours",
     "Area": "Central Myrtle",
     "Published": true,
-    "Hours Note": "Check the Ripley's hours page",
+    "Hours Note": "December hours. Ripley's posts hours date by date, so check before you go. Last ticket sold at closing time.",
     "Address": "913 N Ocean Blvd, Myrtle Beach, SC 29577",
+    "Hours": "Sun-Thu 10:00-20:00\nFri-Sat 10:00-21:00",
     "Website": "https://www.ripleys.com/attractions/ripleys-mirror-maze-myrtle-beach",
-    "Details Checked": "2026-11-07",
+    "Details Checked": "2026-12-07",
     "Name": "Ripley's Mirror Maze",
     "Type": "Mirror maze",
-    "Short Description": "A maze of mirrors on Ocean Boulevard near the SkyWheel where you try to find your way out. It is a quick indoor stop for families and groups, next to Ripley's other Boardwalk-area attractions."
+    "Short Description": "A walk-through maze of mirrors on North Ocean Boulevard near the SkyWheel, where every corridor looks like the way out until you meet your own reflection. It's indoors and short enough to slot between the beach and dinner. Ripley's runs several attractions on the same stretch, including the Believe It or Not! museum, Haunted Adventure and Crazy Golf, so it is easy to pair the maze with one of the others."
    }
   },
   {
@@ -444,12 +445,14 @@
    "fields": {
     "Phone": "(843) 916-0888",
     "Booking Link": "https://www.ripleys.com/tickets/myrtle-beach",
-    "Details Source": "https://www.ripleys.com/attractions/ripleys-believe-it-or-not-myrtle-beach/contact-us",
+    "Details Source": "https://www.ripleys.com/attractions/ripleys-believe-it-or-not-myrtle-beach/hours",
     "Area": "Central Myrtle",
     "Published": true,
+    "Hours Note": "December hours. Ripley's posts hours date by date, so check before you go. Last ticket sold at closing time.",
     "Address": "901 N Ocean Blvd, Myrtle Beach, SC 29577",
+    "Hours": "Sun-Thu 10:00-20:00\nFri-Sat 10:00-21:00",
     "Website": "https://www.ripleys.com/attractions/ripleys-believe-it-or-not-myrtle-beach",
-    "Details Checked": "2026-11-06",
+    "Details Checked": "2026-12-07",
     "Name": "Ripley's Believe It or Not!",
     "Good to Know": [
      "Great for kids",
@@ -459,7 +462,7 @@
     ],
     "Price Level": "$$",
     "Type": "Interactive museum",
-    "Short Description": "An oceanfront odditorium on North Ocean Boulevard with hundreds of unbelievable-but-true artifacts, along with interactive games and the stories behind the exhibits. It is an easy indoor stop for families on a rainy or hot day."
+    "Short Description": "Ripley's odditorium on North Ocean Boulevard is a museum of things that sound made up and aren't: hundreds of unusual artifacts, the stories behind them and interactive games along the way. You move at your own pace, so it suits both the people who read every sign and the kids who want to press every button. It's indoors for rainy or scorching days, with Ripley's Mirror Maze, Haunted Adventure and Crazy Golf on the same stretch."
    }
   },
   {

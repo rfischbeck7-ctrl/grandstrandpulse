@@ -277,10 +277,13 @@
    "createdTime": "2026-11-07T16:28:14.000Z",
    "fields": {
     "Phone": "(854) 333-5084",
-    "Details Checked": "2026-11-07",
+    "Details Source": "https://www.bbtheatres.com/our-theatres/x085j-bandb-conway-12/",
+    "Hours Note": "Showtimes change daily. On Friday and Saturday from 8 PM, anyone under 18 needs a parent or guardian 21 or older with them.",
+    "Details Checked": "2026-12-07",
+    "Website": "https://www.bbtheatres.com/our-theatres/x085j-bandb-conway-12/",
     "Address": "220 Rivertown Blvd, Conway, SC 29526",
     "Name": "B&B Theatres Conway 12",
-    "Short Description": "B&B Theatres Conway 12 is a twelve-screen movie theater at Rivertown in Conway with recliner seating and party rooms. It is an easy rainy-day option for families and groups staying inland.",
+    "Short Description": "A twelve-screen movie house at Rivertown in Conway, with heated recliners, a premium Grand Screen auditorium and the Marquee Bar & Grille for food and drinks. Party rooms make it an option for birthdays, and it is a handy rainy-day plan if you're staying inland or passing through Conway. Pairing a matinee with a walk along Conway's riverfront makes a relaxed half day away from the beach crowds.",
     "Area": "Conway",
     "Published": true,
     "Type": "Movie theater"
@@ -302,7 +305,7 @@
     "Address": "8901 N Kings Hwy, Myrtle Beach, SC 29572",
     "Name": "Carolina Opry",
     "Booking Link": "https://thecarolinaopry.com/tickets",
-    "Short Description": "Music, dance and comedy, including Time Warp and a long-running Christmas show. The theater also hosts a performing arts concert series with guest acts. Check the calendar for the current lineup.",
+    "Short Description": "The Carolina Opry bills itself as Myrtle Beach's first live theater, and it remains one of the best-known stages on the Grand Strand. The lineup includes the namesake variety show of music, dance and comedy, the decades-hopping Time Warp, and a Christmas production that takes over for the holidays. Guest concerts fill out the calendar, and groups can book together. What's playing depends on the date, so check the schedule before building an evening around one show.",
     "Area": "Central Myrtle",
     "Published": true,
     "Type": "Theater"
@@ -324,7 +327,7 @@
     "Website": "https://www.cinemark.com/theatres/sc-myrtle-beach/cinemark-myrtle-beach",
     "Address": "2100 Coastal Grand Circle, Myrtle Beach, SC 29577",
     "Name": "Cinemark Myrtle Beach",
-    "Short Description": "First-run movies in recliner seats at Coastal Grand Mall, a handy option on a rainy day. Check the theater's page to see which premium formats it offers.",
+    "Short Description": "A 14-screen Cinemark at Coastal Grand Mall, showing current releases from Luxury Lounger recliners. The mall setting is the useful part: you can grab a bite or browse before the movie, and the whole outing stays out of the rain and the afternoon heat. Keep it in mind for the day a storm cancels beach plans, or when the group needs a couple of quiet hours after a morning in the sun.",
     "Area": "Central Myrtle",
     "Published": true,
     "Type": "Movie theater"
