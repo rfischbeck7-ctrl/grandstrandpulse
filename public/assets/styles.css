@@ -334,6 +334,7 @@ body.themed .hero-wrap { --band-mid: color-mix(in srgb, var(--band-a) 45%, var(-
   background: var(--band-a, var(--ink)); color: var(--white);
 }
 .listing-name { font-size: 1.3rem; margin-top: .25rem; }
+.listing-tickets { justify-self: start; margin: 0; padding: .1rem .6rem; border-radius: 999px; background: #fff0ee; color: #a8362b; font-size: .78rem; font-weight: 700; }
 .listing-name a { text-decoration: none; }
 .listing-name a:hover { text-decoration: underline; text-decoration-color: var(--sun); text-decoration-thickness: 3px; }
 .listing-sub { font-style: italic; color: var(--ink-soft); }

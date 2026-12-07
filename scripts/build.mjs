@@ -4,6 +4,7 @@ import fs from "node:fs/promises";
 import path from "node:path";
 import { readFileSync, readdirSync } from "node:fs";
 import config from "../site.config.mjs";
+import comboGuides from "../content/combo-guides.mjs";
 import { artSvg } from "./art.mjs";
 import { tileSvg } from "./tile.mjs";
 import { parseHours, weekRows, openingSpec } from "./hours.mjs";
@@ -468,8 +469,11 @@ const guides = [
   },
 ];
 const allItems = categories.flatMap((c) => c.items.map((i) => ({ c, i })));
+// Held combination guides: off until config.showComboGuides is true, and never with fewer than 4 places.
+if (config.showComboGuides) guides.push(...comboGuides.filter((g) => allItems.filter((r) => g.test(r.c, r.i)).length >= 4));
 // Partner-link wording on the policy pages only appears once some listing actually has one.
 const hasAffiliate = allItems.some(({ i }) => i.affiliateUrl);
+const ticketTag = (item) => (item.affiliateUrl ? `<p class="listing-tickets">Tickets online</p>` : "");
 const itemCards = (rows) =>
   `<ul class="listings">${rows
     .map(
@@ -478,6 +482,7 @@ const itemCards = (rows) =>
   <div class="listing-body">
     <p class="listing-area">${esc(i.area)}</p>
     <h3 class="listing-name"><a href="/${c.slug}/${i.slug}/">${esc(i.name)}</a></h3>
+    ${ticketTag(i)}
     <p class="listing-sub">${esc(c.title)}${i.subtitle ? ` · ${esc(i.subtitle)}` : ""}</p>
     <p class="listing-desc">${esc(i.description)}</p>
   </div>
@@ -667,7 +672,7 @@ ${coastline({ linkBase: "/areas/", id: "coast-areas" }).replace(/href="\/areas\/
         title: fit(`${g.title} in Myrtle Beach, SC${brandSuffix}`, `${g.title} in Myrtle Beach, SC`),
         description: g.intro.slice(0, 155),
         canonical: `/guides/${g.slug}/`,
-        body: `<section class="page-text wide">${guideMore[g.slug] ? `<p>${esc(guideMore[g.slug])}</p>` : ""}<p class="result-count">${g.rows.length} places</p>\n${itemCards(g.rows)}</section>`,
+        body: `<section class="page-text wide">${guideMore[g.slug] || g.more ? `<p>${esc(guideMore[g.slug] || g.more)}</p>` : ""}<p class="result-count">${g.rows.length} places</p>\n${itemCards(g.rows)}</section>`,
         jsonLd: {
           "@context": "https://schema.org",
           "@type": "ItemList",
@@ -1021,6 +1026,7 @@ async function buildCategory(cat) {
     <p class="listing-area">${esc(item.area)}</p>
     ${metaLine(item, "listing-meta")}
     <h2 class="listing-name"><a href="/${cat.slug}/${item.slug}/">${esc(item.name)}</a></h2>
+    ${ticketTag(item)}
     ${item.subtitle ? `<p class="listing-sub">${esc(item.subtitle)}</p>` : ""}
     <p class="listing-desc">${esc(item.description)}</p>
     ${tagList(cat, item)}

@@ -19,6 +19,8 @@ export default {
   // Google AdSense publisher ID, like "pub-1234567890123456" (also accepts "ca-pub-...").
   // Adds the AdSense script to every page and creates /ads.txt. Leave empty to turn ads off.
   adsensePublisherId: "ca-pub-6449115884515319",
+  // Hand-written combination guides (content/combo-guides.mjs). Keep false until AdSense approves.
+  showComboGuides: false,
   // Shown in the footer for corrections. Leave empty to hide.
   contactEmail: "contact@myrtlebeachcompass.com",
 
