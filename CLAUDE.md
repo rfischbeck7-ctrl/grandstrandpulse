@@ -325,3 +325,9 @@ Read CLAUDE.md first (full project notes). This file is only the state of play a
 - AdSense > Sites (Dec 6): still "Needs attention: Low value content", ads.txt "Not found", last updated Nov 15. Request review NOT clicked.
 - Accounts: keep everything on rfischbeck7@gmail.com (AdSense publisher account can't be moved). Chrome picking the wrong profile is a Chrome issue, not an account one.
 - **Dec 6: Ryan authorized Claude to click AdSense "Request review" when Claude judges the site ready** (supersedes "never click"). Ready = new pages indexed, no thin pages, details accurate, ~2+ weeks since last big change (earliest ~Dec 14). Photos on hold until a denial. Report the click to Ryan.
+
+## Weekly upkeep 2026-12-07
+- Deploys: last 7 runs all succeeded. Live home, /map/, /conditions/, /ads.txt (right publisher line), sitemap (274 URLs) and two sample pages all 200.
+- **Search Console and AdSense not checked:** the built-in browser showed Google sign-in pages for both. No indexing requested (the same 7 guides are still left). Baseline stays Dec 6: 246 indexed / 46 not. Ryan needs to sign in to the browser pane.
+- Link check: 30 flagged of 162, mostly bot blocks. Fixed 5 Website links in Airtable (4 connector calls + 1 schema read); they go live with the next nightly fetch: Horry County Museum and L.W. Paul Farm (old domain's certificate expired; now museum.horrycountysc.gov), Cancun Lagoon, Pedal Pub Conway, Voyager (old pages 404).
+- Left: Black Pearl Mini Golf homepage still 404. Nothing unpublished. Request review not clicked (earliest ~Dec 14).
