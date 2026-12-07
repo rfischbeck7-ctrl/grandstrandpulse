@@ -353,3 +353,7 @@ Read CLAUDE.md first (full project notes). This file is only the state of play a
 - **Five combination guides are written but OFF** (`content/combo-guides.mjs`). **When AdSense approves (not before):** set `showComboGuides: true` in `site.config.mjs`, push, and tell Ryan.
 - Other free programs, none signed up for (Ryan must create accounts): Tripster looks best next (sells Myrtle Beach shows; advertised rates vary, about 2-8%). Booking.com / Expedia-Vrbo are options (terms not verified). Amazon Associates closes an application without 3 sales in 180 days. No golf tee-time program found.
 - **Tripster affiliate application submitted Dec 7** (phischnetai@gmail.com), awaiting their review; approval arrives by email. After approval: add Tripster links only where Viator has none (one button per listing), same Affiliate URL field.
+
+## Dec 7: Softr security incident (handled)
+- Softr emailed that stored integration keys may have been exposed. Its only integration was an Airtable OAuth grant (Nov 5, read and write). Airtable already showed it as no longer able to access data; Ryan approved and Claude deleted the grant Dec 7. Only the site's read-only token and Claude's connector remain.
+- Checked: no listings added/removed since Dec 1, all affiliate links carry our Viator ID, recent Airtable sign-ins looked normal. Not checked field by field. Softr account/old app left as is. Do not reconnect Softr.
