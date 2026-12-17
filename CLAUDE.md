@@ -369,3 +369,8 @@ Read CLAUDE.md first (full project notes). This file is only the state of play a
 - Requested indexing (no quota message): Captain Hook's, Waites Island, Apache Pier, Dead Dog Saloon, Fat Harold's, Señor Frog's, Coastal Scuba, Crazy Sister Marina. Left: Oceanfront Helicopters and ~2 listings not shown in the list. Method gotcha: reload the Pages report before each inspection (the search box loses focus after a request); click coordinates are in the 800x600 frame.
 - AdSense: was "Needs attention: Low value content", ads.txt "Not found" (live file correct). **Clicked "Request review" Dec 14 (authorized Dec 6)**; status now "Getting ready", Google says a few days to 2-4 weeks. No extra terms or details asked. The page shows an odd "Request time: 15 Nov 2026" (stale display). If denied, record the reason, tell Ryan, and do not re-request without a real change.
 - Date-specific text refresh not due until Jan 1, 2027 (list in the Dec 7 section). Link check and Airtable usage not rerun.
+
+## Dec 17 status check
+- AdSense: "Getting ready", ads.txt now Authorized (page dated Dec 14). Search Console (updated 12/13): 272 indexed, 20 not.
+- Tripster approved: welcome/activation mail Dec 8 in phischnetai Gmail **Trash** (Gmail purges Trash after 30 days). Susan Frese (susan@tripster.com) asks for a quick call; not answered. Tripster links not added yet.
+- The Gmail connector reads rfischbeck7, so check phischnetai mail in the built-in browser.
