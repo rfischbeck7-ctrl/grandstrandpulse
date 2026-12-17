@@ -379,3 +379,8 @@ Read CLAUDE.md first (full project notes). This file is only the state of play a
 - Link format: `https://www.tripster.com/detail/<slug>?aid=RDA1114392`, made in admin.tripster.com > Create Links (affiliate login; Ryan signs in). Tripster's page says 5% commission.
 - Live: Carolina Opry, Le Grand Cirque, Pirates Voyage, Medieval Times, Myrtle Waves, Family Kingdom, SkyWheel, Ripley's Aquarium, Ripley's Believe It or Not!, Jungle Safari Golf (new Affiliate URL field on Mini Golf, `fld9Np4kpePvEg88u`).
 - Spring recheck: the Carolina Opry/Riga etc. Viator list above now only needs Riga Tony's, Ripley's Haunted Adventure, WonderWorks, Hawaiian Rumble, Jack Axe, Broadway Grand Prix, Alabama Theatre (no Tripster match found).
+
+## Dec 17: domains and email
+- grandstrandpulse.com is retired: Ryan is letting it expire (Nov 5, 2027); auto-renew shows off in Porkbun. The repo keeps the old name.
+- contact@myrtlebeachcompass.com forwards (Porkbun, free) to rfischbeck7@gmail.com, not phischnetai. No "send as contact@" set up.
+- Sent Susan (Tripster) a no-call reply from phischnetai on Dec 17.
