@@ -385,3 +385,4 @@ Read CLAUDE.md first (full project notes). This file is only the state of play a
 - contact@myrtlebeachcompass.com forwards (Porkbun, free) to rfischbeck7@gmail.com, not phischnetai. No "send as contact@" set up.
 - Sent Susan (Tripster) a no-call reply from phischnetai on Dec 17.
 - Dec 17 (later): added contact@ forward to phischnetai@gmail.com. The old rfischbeck7 forward is still there until Ryan deletes it in Chrome (the built-in browser cancels the confirm box). Delivery not yet tested.
+- Dec 17: old rfischbeck7 forward deleted and confirmed; contact@ now goes only to phischnetai. Delivery not yet tested.
