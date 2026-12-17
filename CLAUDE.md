@@ -384,3 +384,4 @@ Read CLAUDE.md first (full project notes). This file is only the state of play a
 - grandstrandpulse.com is retired: Ryan is letting it expire (Nov 5, 2027); auto-renew shows off in Porkbun. The repo keeps the old name.
 - contact@myrtlebeachcompass.com forwards (Porkbun, free) to rfischbeck7@gmail.com, not phischnetai. No "send as contact@" set up.
 - Sent Susan (Tripster) a no-call reply from phischnetai on Dec 17.
+- Dec 17 (later): added contact@ forward to phischnetai@gmail.com. The old rfischbeck7 forward is still there until Ryan deletes it in Chrome (the built-in browser cancels the confirm box). Delivery not yet tested.
