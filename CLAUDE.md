@@ -387,3 +387,10 @@ Read CLAUDE.md first (full project notes). This file is only the state of play a
 - Dec 17 (later): added contact@ forward to phischnetai@gmail.com. The old rfischbeck7 forward is still there until Ryan deletes it in Chrome (the built-in browser cancels the confirm box). Delivery not yet tested.
 - Dec 17: old rfischbeck7 forward deleted and confirmed; contact@ now goes only to phischnetai. Delivery not yet tested.
 - Dec 17: delivery tested: Ryan emailed contact@ and it arrived in phischnetai at 12:25.
+
+## Weekly upkeep 2026-12-21
+- Deploys: last 7 runs succeeded (nightly ran through Dec 20). Live home, /map/, /conditions/, /ads.txt (correct publisher line), sitemap (274 URLs) and two listing pages all 200. No code changes.
+- **Search Console, AdSense and Gmail not checked:** the built-in browser is signed out of Google. Ryan needs to sign in (phischnetai) in the browser pane. No indexing requested; baseline stays Dec 17: 272 indexed / 20 not.
+- AdSense review was requested Dec 14; result unknown from here (no AdSense or Tripster mail in rfischbeck7 in the last 8 days). Not re-requested. If approved, set `showComboGuides: true`.
+- Link check: 23 flagged of 168, mostly bot blocks (403/429). Black Pearl still 404; Little River Fleet, Red Dragon Cove, Wheels of Yesteryear, Riddles errored as before. Nothing changed or unpublished.
+- Date-specific text refresh is due on the first run on or after Jan 1, 2027.
