@@ -519,3 +519,16 @@ body.themed .hero-wrap { --band-mid: color-mix(in srgb, var(--band-a) 45%, var(-
 .osm-map-big { height: min(70vh, 34rem); margin-top: .5rem; }
 .leaflet-popup-content a { color: var(--ink); }
 .g-rating { font-size: .95rem; margin: 0; }
+
+/* ---------- price comparison tables ---------- */
+.compare { width: 100%; border-collapse: collapse; background: var(--white); border: 1px solid var(--line); }
+.compare th, .compare td { text-align: left; vertical-align: top; padding: .6rem .7rem; border-top: 1px solid var(--line); font-size: .95rem; }
+.compare th[scope="row"] { width: 32%; }
+.compare th span { display: block; font-weight: 400; font-size: .85rem; color: var(--ink-soft); }
+.compare td:last-child { white-space: nowrap; color: var(--ink-soft); font-size: .85rem; }
+@media (max-width: 520px) {
+  .compare thead { position: absolute; left: -9999px; }
+  .compare tr { display: block; border-top: 1px solid var(--line); padding: .5rem 0; }
+  .compare th[scope="row"], .compare td { display: block; width: auto; border: 0; padding: .15rem .7rem; white-space: normal; }
+  .compare td:last-child::before { content: "Checked "; }
+}
