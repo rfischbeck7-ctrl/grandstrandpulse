@@ -400,3 +400,4 @@ Read CLAUDE.md first (full project notes). This file is only the state of play a
 - Requested indexing for all 5 discovered pages (no quota message): topgolf-myrtle-beach, oceanfront-helicopters, pavilion-nostalgia-park, seakart-adventure-sc, shark-wake-park. The 404 is /mini-golf/hawaiian-village-mini-golf/ (last crawl Nov 17); left as is.
 - AdSense: **"Getting ready"**, ads.txt Authorized (page dated Dec 14). Review still pending.
 - phischnetai mail: no AdSense result and no new Tripster mail since Dec 8. The Dec 7-8 AdSense/Tripster/Viator mail is in Trash and Gmail will purge it about 30 days after it was trashed.
+- The 20 not-indexed, checked one by one Dec 21: 10 `?area=` filter URLs (canonical, correct), /search/ and /saved/ (noindex, intended), 2 http redirects, 1 old 404, and 5 real pages (requested; all in the sitemap). Only those 5 can be indexed. One-time task `mbc-indexing-followup` set for Dec 22 10 AM.
