@@ -394,3 +394,9 @@ Read CLAUDE.md first (full project notes). This file is only the state of play a
 - AdSense review was requested Dec 14; result unknown from here (no AdSense or Tripster mail in rfischbeck7 in the last 8 days). Not re-requested. If approved, set `showComboGuides: true`.
 - Link check: 23 flagged of 168, mostly bot blocks (403/429). Black Pearl still 404; Little River Fleet, Red Dragon Cove, Wheels of Yesteryear, Riddles errored as before. Nothing changed or unpublished.
 - Date-specific text refresh is due on the first run on or after Jan 1, 2027.
+
+## Weekly upkeep 2026-12-21 (later, Ryan signed in; supersedes the "not checked" line above)
+- Search Console (updated 12/17): **272 indexed, 20 not** (10 alternate canonical, 2 noindex, 2 redirect, 1 404, 5 discovered-not-indexed, 0 crawled-not-indexed).
+- Requested indexing for all 5 discovered pages (no quota message): topgolf-myrtle-beach, oceanfront-helicopters, pavilion-nostalgia-park, seakart-adventure-sc, shark-wake-park. The 404 is /mini-golf/hawaiian-village-mini-golf/ (last crawl Nov 17); left as is.
+- AdSense: **"Getting ready"**, ads.txt Authorized (page dated Dec 14). Review still pending.
+- phischnetai mail: no AdSense result and no new Tripster mail since Dec 8. The Dec 7-8 AdSense/Tripster/Viator mail is in Trash and Gmail will purge it about 30 days after it was trashed.
