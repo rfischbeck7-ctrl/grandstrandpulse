@@ -401,3 +401,9 @@ Read CLAUDE.md first (full project notes). This file is only the state of play a
 - AdSense: **"Getting ready"**, ads.txt Authorized (page dated Dec 14). Review still pending.
 - phischnetai mail: no AdSense result and no new Tripster mail since Dec 8. The Dec 7-8 AdSense/Tripster/Viator mail is in Trash and Gmail will purge it about 30 days after it was trashed.
 - The 20 not-indexed, checked one by one Dec 21: 10 `?area=` filter URLs (canonical, correct), /search/ and /saved/ (noindex, intended), 2 http redirects, 1 old 404, and 5 real pages (requested; all in the sitemap). Only those 5 can be indexed. One-time task `mbc-indexing-followup` set for Dec 22 10 AM.
+
+## Dec 21: price comparison pages and sharing
+- New `/compare/` pages (scripts/compare.mjs): mini-golf-prices, rain-or-shine-prices, water-tour-prices, attraction-prices; built from listing Price fields. Water list is picked by name in `WATER`: add new operators there.
+- **Dec 22 follow-up: also request indexing for /compare/ and its 4 pages.**
+- IndexNow (Bing and others): key file in public/<32-hex>.txt; all 279 URLs sent Dec 21 (HTTP 200). Resend changed URLs after big updates.
+- Share kit in `../share-kit/` (POSTS.md, 6 Pinterest images). **Nothing posted yet**: Facebook and Pinterest are signed out in the built-in browser. Ryan signs in (or creates Pinterest); post the POSTS.md text, follow each group's rules.
