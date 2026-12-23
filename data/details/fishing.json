@@ -22,5 +22,6 @@
 "Cherry Grove Pier": {"stats": [["First built", "1950s"], ["Owned by the Prince family since", "1965"]], "sections": [
 {"h": "A pier with a record", "p": ["It is known for the largest tiger shark ever landed from shore in the United States. The owners came to it next door first: the Prince family built a motel on the neighboring lot in 1963 and bought the pier two years later."]},
 {"h": "If you arrive empty handed", "p": ["The tackle and gift shop sells bait and gear and rents rods, so you do not need to travel with equipment. Out at the end, a casual restaurant serves burgers, salads, seafood baskets and drinks for those who would sooner watch than fish."]}],
-"source": "https://cherrygrovepier.com/", "checked": "2026-12-23"}
+"source": "https://cherrygrovepier.com/", "checked": "2026-12-23"},
+"Pier 14": {"stats": [["Also on site", "Restaurant, lounge and gift shop"]], "sections": [{"h": "Fishing without a boat", "p": ["Beginners are welcome, and the pier is a low-effort way to get a child's first line into the ocean. Ask at the counter what it costs, what you can rent and whether the pier's license covers you before you cast."]}, {"h": "Winter visits", "p": ["Opening days shrink a great deal in the colder months, sometimes to a few holiday dates. The pier's website offers a live look, which is a handy way to judge the weather before driving over."]}]}
 }

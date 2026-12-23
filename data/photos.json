@@ -342,5 +342,29 @@
   "h": 800,
   "credit": "Photo: dbking / Flickr, CC BY 2.0",
   "page": "https://www.flickr.com/photos/bootbearwdc/15528969981/"
+ },
+ "Rice Museum": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Old_Market_Building_-_Rice_Museum.jpg",
+  "w": 960,
+  "h": 1280,
+  "credit": "Photo: Upstateherd / Wikimedia Commons, CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Old_Market_Building_-_Rice_Museum.jpg",
+  "caption": "The old Market Building and its clock tower, home of the museum"
+ },
+ "Horry County Museum": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/Burroughs_School.jpg/960px-Burroughs_School.jpg",
+  "w": 960,
+  "h": 720,
+  "credit": "Photo: Upstateherd / Wikimedia Commons, CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Burroughs_School.jpg",
+  "caption": "The former Burroughs School on Main Street, now the museum"
+ },
+ "Waites Island": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/0/02/Salt_marsh_at_Waties_Island.jpg",
+  "w": 960,
+  "h": 720,
+  "credit": "Photo: Rlthomps / Wikimedia Commons, CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Salt_marsh_at_Waties_Island.jpg",
+  "caption": "Salt marsh at Waites Island"
  }
 }
