@@ -461,7 +461,7 @@ const areaIntros = {
     "It sits next to North Myrtle Beach, so many visitors pair a morning on the water here with an afternoon on the beach.",
   ],
   "Conway": [
-    "Conway is the Horry County seat, about a 20-minute drive inland from the beaches, with a small historic downtown beside the Waccamaw River. It is a calmer alternative to the oceanfront, with local theater, a river park and a county museum.",
+    "Conway is the Horry County seat, about half an hour inland from the beaches, with a small historic downtown beside the Waccamaw River. It is a calmer alternative to the oceanfront, with local theater, a river park and a county museum.",
     "The Horry County Museum and its L.W. Paul Living History Farm cover local history, Theatre of the Republic stages plays on Main Street, and a modern movie theater is close by. Most visitors combine Conway with a beach day.",
   ],
   "Georgetown": [
@@ -673,6 +673,23 @@ async function buildExtraPages() {
 ${coastline({ linkBase: "/areas/", id: "coast-areas" }).replace(/href="\/areas\/\?area=([a-z0-9-]+)"/g, 'href="/areas/$1/"')}
 <ul class="hub-list">${areaCards}</ul>`)
   );
+  // Local notes for an area (content/areas/<slug>.json) plus quick picks worked out from its listings.
+  const areaExtra = (a, rows) => {
+    let notes = [];
+    try {
+      notes = JSON.parse(readFileSync(new URL(`../content/areas/${slugify(a)}.json`, import.meta.url), "utf8")).sections || [];
+    } catch (e) {
+      notes = [];
+    }
+    const links = (list) => list.slice(0, 8).map((r) => `<a href="/${r.c.slug}/${r.i.slug}/">${esc(r.i.name)}</a>`).join(", ");
+    const free = rows.filter((r) => r.c.slug === "beaches" || r.i.priceLevel === "Free");
+    const indoor = rows.filter((r) => ["family-indoor", "historic-cultural", "live-shows", "breweries-wineries"].includes(r.c.slug) && !/pier|walk|farm|tour|plantation|vineyard/i.test(r.i.name));
+    const late = rows.filter((r) => (r.i.week?.[5] || []).some(([, close]) => close >= 21 * 60));
+    const picks = [["Free to visit", free], ["Indoors when it rains", indoor], ["Open past 9 pm on Fridays", late]].filter(([, list]) => list.length);
+    const names = new Set(rows.map((r) => r.i.name));
+    const plans = planPages.filter((p) => (p.places || []).filter((n) => names.has(n)).length >= 3).slice(0, 5);
+    return `${notes.map((n) => `<h2>${esc(n.h)}</h2>${n.p.map((t) => `<p>${esc(t)}</p>`).join("")}`).join("")}${picks.length ? `<h2>Quick picks</h2><dl class="quick-picks">${picks.map(([label, list]) => `<dt>${label}</dt><dd>${links(list)}</dd>`).join("")}</dl>` : ""}${plans.length ? `<p>Day plans that pass through: ${plans.map((p) => `<a href="/plan/${p.slug}/">${esc(p.title)}</a>`).join(", ")}.</p>` : ""}`;
+  };
   for (const a of areaNames) {
     const rows = allItems.filter((r) => r.i.area === a);
     if (!rows.length) continue;
@@ -693,7 +710,7 @@ ${coastline({ linkBase: "/areas/", id: "coast-areas" }).replace(/href="\/areas\/
         title: fit(`Things to do in ${areaLabel(a)}${brandSuffix}`, `Things to do in ${areaLabel(a)}`),
         description: `${rows.length} places to go in ${areaLabel(a)}: mini golf, breweries, nightlife, shows, attractions and outdoor spots, with directions and phone numbers.`,
         canonical: `/areas/${slugify(a)}/`,
-        body: `<section class="page-text wide"><p class="crumbs"><a href="/areas/">All areas</a></p><h1>Things to do in ${esc(a)}</h1>${(areaIntros[a] || []).map((t) => `<p>${esc(t)}</p>`).join("")}${sceneStrip(`area:${a}`)}<p class="result-count">${rows.length} places${compact ? "" : ", grouped by type"}.</p>\n${sections}</section>`,
+        body: `<section class="page-text wide"><p class="crumbs"><a href="/areas/">All areas</a></p><h1>Things to do in ${esc(a)}</h1>${(areaIntros[a] || []).map((t) => `<p>${esc(t)}</p>`).join("")}${sceneStrip(`area:${a}`)}${areaExtra(a, rows)}<h2>Everything in ${esc(areaLabel(a))}</h2><p class="result-count">${rows.length} places${compact ? "" : ", grouped by type"}.</p>\n${sections}</section>`,
         jsonLd: {
           "@context": "https://schema.org",
           "@type": "ItemList",
@@ -714,6 +731,16 @@ ${coastline({ linkBase: "/areas/", id: "coast-areas" }).replace(/href="\/areas\/
 <p>A guide is a starting point, not a ranking. Hours change with the season, so open a listing to see what we know and call ahead. For full day-by-day ideas, see <a href="/plan/">Plan your trip</a>.</p>
 <ul class="hub-list">${guideRows.map((g) => `<li><a href="/guides/${g.slug}/"><strong>${esc(g.title)}</strong><span>${g.rows.length} places</span></a></li>`).join("")}</ul>`)
   );
+  // Extra advice for a guide (content/guides/<slug>.json).
+  const guideNotes = (slug) => {
+    try {
+      return JSON.parse(readFileSync(new URL(`../content/guides/${slug}.json`, import.meta.url), "utf8")).sections
+        .map((n) => `<h2>${esc(n.h)}</h2>${n.p.map((t) => `<p>${esc(t)}</p>`).join("")}`)
+        .join("");
+    } catch (e) {
+      return "";
+    }
+  };
   for (const g of guideRows) {
     const counts = {};
     g.rows.forEach((r) => (counts[r.c.slug] = (counts[r.c.slug] || 0) + 1));
@@ -741,7 +768,7 @@ ${coastline({ linkBase: "/areas/", id: "coast-areas" }).replace(/href="\/areas\/
         title: fit(`${g.title} in Myrtle Beach, SC${brandSuffix}`, `${g.title} in Myrtle Beach, SC`),
         description: g.intro.slice(0, 155),
         canonical: `/guides/${g.slug}/`,
-        body: `<section class="page-text wide">${guideMore[g.slug] || g.more ? `<p>${esc(guideMore[g.slug] || g.more)}</p>` : ""}${sceneStrip(`guide:${g.slug}`)}<p class="result-count">${g.rows.length} places</p>\n${itemCards(g.rows)}</section>`,
+        body: `<section class="page-text wide">${guideMore[g.slug] || g.more ? `<p>${esc(guideMore[g.slug] || g.more)}</p>` : ""}${sceneStrip(`guide:${g.slug}`)}${guideNotes(g.slug)}<h2>The places</h2><p class="result-count">${g.rows.length} places</p>\n${itemCards(g.rows)}</section>`,
         jsonLd: {
           "@context": "https://schema.org",
           "@type": "ItemList",
@@ -758,6 +785,19 @@ ${coastline({ linkBase: "/areas/", id: "coast-areas" }).replace(/href="\/areas\/
     simplePage("About", `About ${config.siteName}, a free guide to things to do on the Grand Strand.`, "/about/",
       `<h1>About ${esc(config.siteName)}</h1>
 <p>${esc(config.siteName)} is a free guide to things to do along the Grand Strand, from North Myrtle Beach down through Murrells Inlet to Georgetown. It covers mini golf, breweries and wineries, nightlife, thrill rides, family and indoor fun, nature, live shows, history, golf courses, fishing piers and charters, and beaches.</p>
+<h2>What you can do here</h2>
+<ul>
+<li><a href="/plan-my-day/">Plan my day</a> builds a morning, afternoon and evening around where you are staying and what is open that weekday.</li>
+<li><a href="/day-cost/">What a day costs</a> adds up admission for your own group, using each child's age.</li>
+<li><a href="/events/">What's coming up</a> lists holiday lights, festivals, races and opening days, with a link to each organizer.</li>
+<li><a href="/compare/">Price comparisons</a> put mini golf, rainy-day, water tour and attraction prices side by side.</li>
+<li><a href="/map/">The map</a> shows where places sit, and <a href="/conditions/">conditions</a> shows tides and the forecast.</li>
+<li><a href="/areas/">Area pages</a> and <a href="/guides/">guides</a> sort the same places by where you are or what kind of day you want.</li>
+</ul>
+<h2>What we leave out</h2>
+<p>We don't copy or store customer reviews, we don't sell a better position in a list, and we don't write as though we have tried something when we have only read about it. Where a business posts no price or hours, the page leaves them blank instead of guessing. Restaurants and shops aren't covered.</p>
+<h2>Photos</h2>
+<p>Photos come from free-to-use collections such as Wikimedia Commons and Flickr, or from the businesses themselves, and each one is credited. Where we have no photo, a listing shows an illustration. If you own one of these places and want your own pictures used, send them our way.</p>
 <h2>Who runs this site</h2>
 <p>${esc(config.siteName)} is an independent project run by Ryan. See <a href="/editorial-policy/">how we research and update this guide</a>. It started as a way to keep Grand Strand things to do, from mini golf to museums and boat tours, in one easy place with directions, phone numbers and the practical details people look for before heading out. It isn't owned by or paid for by any of the businesses listed.</p>
 <h2>How listings get here</h2>
@@ -912,7 +952,7 @@ ${config.placesApiKey ? `<h2>Google ratings</h2>
 ` : ""}<h2>Saved places</h2>
 <p>The heart buttons store your saved places in your own browser (local storage on your device). That list is never sent to us.</p>
 <h2>Photos</h2>
-<p>A few photos load from Wikimedia Commons under open licences, so your browser asks Wikimedia for the image. Each one is credited on its page.</p>
+<p>Some photos load from Wikimedia Commons or Flickr under open licences, so your browser asks that service for the image and it receives your IP address and browser details. Each photo is credited on its page.</p>
 <h2>Email</h2>
 <p>${mail ? `If you email <a href="mailto:${mail}">${mail}</a>, we use your message and address only to reply and to update listings.` : "If you email us, we use your message and address only to reply and to update listings."}</p>
 <h2>Children</h2>

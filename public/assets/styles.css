@@ -592,3 +592,6 @@ body.themed .hero-wrap { --band-mid: color-mix(in srgb, var(--band-a) 45%, var(-
 .event dt { font-weight: 700; }
 .event dd { margin: 0; }
 .event-links { font-size: .9rem; margin-bottom: 0; }
+
+.quick-picks dt { font-weight: 800; margin-top: .7rem; }
+.quick-picks dd { margin: .15rem 0 0; }
