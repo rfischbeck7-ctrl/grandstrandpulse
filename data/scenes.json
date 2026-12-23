@@ -1,0 +1,484 @@
+{
+ "home": [
+  {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Myrtle_Beach-2011-08-08-013_%286061266459%29.jpg/960px-Myrtle_Beach-2011-08-08-013_%286061266459%29.jpg",
+   "w": 960,
+   "h": 539,
+   "credit": "Photo: Perry Quan from Oakville, Canada / Wikimedia Commons, CC BY-SA 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Myrtle_Beach-2011-08-08-013_%286061266459%29.jpg",
+   "caption": "The Myrtle Beach shoreline seen from a pier"
+  },
+  {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/SkyWheel_Myrtle_Beach_in_August_2022.jpg/960px-SkyWheel_Myrtle_Beach_in_August_2022.jpg",
+   "w": 960,
+   "h": 720,
+   "credit": "Photo: DiscoA340 / Wikimedia Commons, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:SkyWheel_Myrtle_Beach_in_August_2022.jpg",
+   "caption": "The SkyWheel seen from the sand"
+  },
+  {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Cherry_Grove_Pier.jpg/960px-Cherry_Grove_Pier.jpg",
+   "w": 960,
+   "h": 720,
+   "credit": "Photo: Melikamp / Wikimedia Commons, CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Cherry_Grove_Pier.jpg",
+   "caption": "Cherry Grove Pier and the north end beach"
+  },
+  {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Brookgreen_Gardens_Oak_Alley1.jpg/960px-Brookgreen_Gardens_Oak_Alley1.jpg",
+   "w": 960,
+   "h": 656,
+   "credit": "Photo: unknown author / Wikimedia Commons, CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Brookgreen_Gardens_Oak_Alley1.jpg",
+   "caption": "Live oaks along the walk at Brookgreen Gardens"
+  }
+ ],
+ "cat:thrill-action": [
+  {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/SkyWheel_Myrtle_Beach_in_August_2022.jpg/960px-SkyWheel_Myrtle_Beach_in_August_2022.jpg",
+   "w": 960,
+   "h": 720,
+   "credit": "Photo: DiscoA340 / Wikimedia Commons, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:SkyWheel_Myrtle_Beach_in_August_2022.jpg",
+   "caption": "The SkyWheel seen from the sand"
+  },
+  {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Family_Kingdom_Amusement_Park_3.jpg/960px-Family_Kingdom_Amusement_Park_3.jpg",
+   "w": 960,
+   "h": 640,
+   "credit": "Photo: Fk714 / Wikimedia Commons, CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Family_Kingdom_Amusement_Park_3.jpg",
+   "caption": "Rides at Family Kingdom after dark"
+  }
+ ],
+ "cat:family-indoor": [
+  {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Sharks_at_Ripley%27s_Aquarium_of_Myrtle_Beach.jpg/960px-Sharks_at_Ripley%27s_Aquarium_of_Myrtle_Beach.jpg",
+   "w": 960,
+   "h": 865,
+   "credit": "Photo: DiscoA340 / Wikimedia Commons, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Sharks_at_Ripley%27s_Aquarium_of_Myrtle_Beach.jpg",
+   "caption": "Sharks overhead at Ripley's Aquarium"
+  },
+  {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Hollywood_Wax_Museum_-_Myrtle_Beach_SC.jpg/960px-Hollywood_Wax_Museum_-_Myrtle_Beach_SC.jpg",
+   "w": 960,
+   "h": 651,
+   "credit": "Photo: Momwriter / Wikimedia Commons, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Hollywood_Wax_Museum_-_Myrtle_Beach_SC.jpg",
+   "caption": "The wax museum's storefront"
+  }
+ ],
+ "cat:nature-eco": [
+  {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Waccamaw_River_in_Brookgreen_Gardens.jpg/960px-Waccamaw_River_in_Brookgreen_Gardens.jpg",
+   "w": 960,
+   "h": 720,
+   "credit": "Photo: DiscoA340 / Wikimedia Commons, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Waccamaw_River_in_Brookgreen_Gardens.jpg",
+   "caption": "The Waccamaw River at Brookgreen Gardens"
+  },
+  {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Houses_by_the_marsh_-_panoramio.jpg/960px-Houses_by_the_marsh_-_panoramio.jpg",
+   "w": 960,
+   "h": 640,
+   "credit": "Photo: Thomson M / Wikimedia Commons, CC BY 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Houses_by_the_marsh_-_panoramio.jpg",
+   "caption": "Marsh grass and tidal creek in Murrells Inlet"
+  },
+  {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Sea_oats_at_Myrtle_Beach%2C_SC_IMG_4499.JPG/960px-Sea_oats_at_Myrtle_Beach%2C_SC_IMG_4499.JPG",
+   "w": 960,
+   "h": 720,
+   "credit": "Photo: Billy Hathorn / Wikimedia Commons, CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Sea_oats_at_Myrtle_Beach%2C_SC_IMG_4499.JPG",
+   "caption": "Sea oats holding the dunes"
+  }
+ ],
+ "cat:live-shows": [
+  {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/The_Alabama_Theatre.jpg/960px-The_Alabama_Theatre.jpg",
+   "w": 960,
+   "h": 720,
+   "credit": "Photo: Video81 / Wikimedia Commons, CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:The_Alabama_Theatre.jpg",
+   "caption": "The Alabama Theatre sign at Barefoot Landing"
+  },
+  {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Myrtle_Beach_Pelicans_Panoramic_-_panoramio.jpg/960px-Myrtle_Beach_Pelicans_Panoramic_-_panoramio.jpg",
+   "w": 960,
+   "h": 211,
+   "credit": "Photo: Baseball Panoramic / Wikimedia Commons, CC BY 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Myrtle_Beach_Pelicans_Panoramic_-_panoramio.jpg",
+   "caption": "A Pelicans game under the lights"
+  }
+ ],
+ "cat:fishing": [
+  {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Cherry_Grove_Pier.jpg/960px-Cherry_Grove_Pier.jpg",
+   "w": 960,
+   "h": 720,
+   "credit": "Photo: Melikamp / Wikimedia Commons, CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Cherry_Grove_Pier.jpg",
+   "caption": "Cherry Grove Pier and the north end beach"
+  },
+  {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Myrtle_Beach_Apache_Pier_%28189125365%29.jpeg/960px-Myrtle_Beach_Apache_Pier_%28189125365%29.jpeg",
+   "w": 960,
+   "h": 640,
+   "credit": "Photo: William Redmond / Wikimedia Commons, CC BY 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Myrtle_Beach_Apache_Pier_%28189125365%29.jpeg",
+   "caption": "Apache Pier lit up at dusk"
+  },
+  {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Murrells_inlet2473.JPG/960px-Murrells_inlet2473.JPG",
+   "w": 960,
+   "h": 607,
+   "credit": "Photo: Pollinator / Wikimedia Commons, CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Murrells_inlet2473.JPG",
+   "caption": "Boats tied up in Murrells Inlet"
+  }
+ ],
+ "cat:golf": [
+  {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Myrtlewood.JPG/960px-Myrtlewood.JPG",
+   "w": 960,
+   "h": 720,
+   "credit": "Photo: Sk5893 / Wikimedia Commons, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Myrtlewood.JPG",
+   "caption": "Fairways seen from above at Myrtlewood"
+  },
+  {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/The_Wizard_Golf_Club_No_17.jpg/960px-The_Wizard_Golf_Club_No_17.jpg",
+   "w": 960,
+   "h": 446,
+   "credit": "Photo: Bernard Gagnon / Wikimedia Commons, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:The_Wizard_Golf_Club_No_17.jpg",
+   "caption": "Water guarding the 17th hole at The Wizard"
+  },
+  {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Myrtle_Beach_National_-_West_Course_No_3.jpg/960px-Myrtle_Beach_National_-_West_Course_No_3.jpg",
+   "w": 960,
+   "h": 1442,
+   "credit": "Photo: Bernard Gagnon / Wikimedia Commons, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Myrtle_Beach_National_-_West_Course_No_3.jpg",
+   "caption": "A yardage marker at Myrtle Beach National's West Course"
+  }
+ ],
+ "cat:beaches": [
+  {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Myrtle_Beach-2011-08-08-013_%286061266459%29.jpg/960px-Myrtle_Beach-2011-08-08-013_%286061266459%29.jpg",
+   "w": 960,
+   "h": 539,
+   "credit": "Photo: Perry Quan from Oakville, Canada / Wikimedia Commons, CC BY-SA 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Myrtle_Beach-2011-08-08-013_%286061266459%29.jpg",
+   "caption": "The Myrtle Beach shoreline seen from a pier"
+  },
+  {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Myrtle_Beach%2C_SC%2C_photographed_from_9th_floor_of_hotel_IMG_4501.JPG/960px-Myrtle_Beach%2C_SC%2C_photographed_from_9th_floor_of_hotel_IMG_4501.JPG",
+   "w": 960,
+   "h": 720,
+   "credit": "Photo: Billy Hathorn / Wikimedia Commons, CC BY 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Myrtle_Beach%2C_SC%2C_photographed_from_9th_floor_of_hotel_IMG_4501.JPG",
+   "caption": "An open stretch of beach at low tide"
+  },
+  {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/North_Myrtle_Beach%2C_SC.jpg/960px-North_Myrtle_Beach%2C_SC.jpg",
+   "w": 960,
+   "h": 640,
+   "credit": "Photo: JefferyGoldman / Wikimedia Commons, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:North_Myrtle_Beach%2C_SC.jpg",
+   "caption": "Beach umbrellas in a row in North Myrtle Beach"
+  },
+  {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Surfside_beach_in_2026.jpg/960px-Surfside_beach_in_2026.jpg",
+   "w": 960,
+   "h": 255,
+   "credit": "Photo: WXchaser / Wikimedia Commons, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Surfside_beach_in_2026.jpg",
+   "caption": "Wide sand at Surfside Beach"
+  }
+ ],
+ "cat:historic-cultural": [
+  {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Kaminski_House_-_panoramio.jpg/960px-Kaminski_House_-_panoramio.jpg",
+   "w": 960,
+   "h": 640,
+   "credit": "Photo: Thomson M / Wikimedia Commons, CC BY 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Kaminski_House_-_panoramio.jpg",
+   "caption": "The Kaminski House in Georgetown"
+  },
+  {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Old_Horry_County_Courthouse.jpg/960px-Old_Horry_County_Courthouse.jpg",
+   "w": 960,
+   "h": 720,
+   "credit": "Photo: Upstateherd / Wikimedia Commons, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Old_Horry_County_Courthouse.jpg",
+   "caption": "The old Horry County Courthouse in Conway"
+  },
+  {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Front_Street_-_panoramio_%281%29.jpg/960px-Front_Street_-_panoramio_%281%29.jpg",
+   "w": 960,
+   "h": 640,
+   "credit": "Photo: Thomson M / Wikimedia Commons, CC BY 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Front_Street_-_panoramio_%281%29.jpg",
+   "caption": "Front Street in Georgetown"
+  }
+ ],
+ "area:North Myrtle Beach": [
+  {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/North_Myrtle_Beach%2C_SC.jpg/960px-North_Myrtle_Beach%2C_SC.jpg",
+   "w": 960,
+   "h": 640,
+   "credit": "Photo: JefferyGoldman / Wikimedia Commons, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:North_Myrtle_Beach%2C_SC.jpg",
+   "caption": "Beach umbrellas in a row in North Myrtle Beach"
+  },
+  {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Cherrygrovepier.jpg/960px-Cherrygrovepier.jpg",
+   "w": 960,
+   "h": 720,
+   "credit": "Photo: Festiva76 (talk) / Wikimedia Commons, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Cherrygrovepier.jpg",
+   "caption": "Cherry Grove seen from the water"
+  },
+  {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Cherry_Grove_Pier.jpg/960px-Cherry_Grove_Pier.jpg",
+   "w": 960,
+   "h": 720,
+   "credit": "Photo: Melikamp / Wikimedia Commons, CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Cherry_Grove_Pier.jpg",
+   "caption": "Cherry Grove Pier and the north end beach"
+  }
+ ],
+ "area:Central Myrtle": [
+  {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/SkyWheel_Myrtle_Beach_in_August_2022.jpg/960px-SkyWheel_Myrtle_Beach_in_August_2022.jpg",
+   "w": 960,
+   "h": 720,
+   "credit": "Photo: DiscoA340 / Wikimedia Commons, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:SkyWheel_Myrtle_Beach_in_August_2022.jpg",
+   "caption": "The SkyWheel seen from the sand"
+  },
+  {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Myrtle_Beach-2011-08-08-013_%286061266459%29.jpg/960px-Myrtle_Beach-2011-08-08-013_%286061266459%29.jpg",
+   "w": 960,
+   "h": 539,
+   "credit": "Photo: Perry Quan from Oakville, Canada / Wikimedia Commons, CC BY-SA 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Myrtle_Beach-2011-08-08-013_%286061266459%29.jpg",
+   "caption": "The Myrtle Beach shoreline seen from a pier"
+  },
+  {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Myrtle_Beach%2C_South_Carolina%2C_USA_100420-F-8430J-049.JPG/960px-Myrtle_Beach%2C_South_Carolina%2C_USA_100420-F-8430J-049.JPG",
+   "w": 960,
+   "h": 686,
+   "credit": "Photo: U.S. Air Force photo/Airman 1st Class Amber E. N. Jacobs / Wikimedia Commons, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Myrtle_Beach%2C_South_Carolina%2C_USA_100420-F-8430J-049.JPG",
+   "caption": "A summer crowd on the sand by a pier"
+  }
+ ],
+ "area:Conway": [
+  {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Historic_downtown%2C_Conway%2C_South_Carolina_%2818_November_2006%29.jpg/960px-Historic_downtown%2C_Conway%2C_South_Carolina_%2818_November_2006%29.jpg",
+   "w": 960,
+   "h": 607,
+   "credit": "Photo: Pollinator at English Wikipedia / Wikimedia Commons, CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Historic_downtown%2C_Conway%2C_South_Carolina_%2818_November_2006%29.jpg",
+   "caption": "Main Street in historic downtown Conway"
+  },
+  {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Old_Horry_County_Courthouse.jpg/960px-Old_Horry_County_Courthouse.jpg",
+   "w": 960,
+   "h": 720,
+   "credit": "Photo: Upstateherd / Wikimedia Commons, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Old_Horry_County_Courthouse.jpg",
+   "caption": "The old Horry County Courthouse in Conway"
+  },
+  {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Conway_Marina.jpg/960px-Conway_Marina.jpg",
+   "w": 960,
+   "h": 960,
+   "credit": "Photo: Carson True / Wikimedia Commons, CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:Conway_Marina.jpg",
+   "caption": "The riverfront in Conway"
+  }
+ ],
+ "area:Surfside": [
+  {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Surfside_Beach_Shoreline.jpg/960px-Surfside_Beach_Shoreline.jpg",
+   "w": 960,
+   "h": 720,
+   "credit": "Photo: BullDawg2021 / Wikimedia Commons, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Surfside_Beach_Shoreline.jpg",
+   "caption": "Oceanfront houses in Surfside Beach"
+  },
+  {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Surfside_beach_in_2026.jpg/960px-Surfside_beach_in_2026.jpg",
+   "w": 960,
+   "h": 255,
+   "credit": "Photo: WXchaser / Wikimedia Commons, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Surfside_beach_in_2026.jpg",
+   "caption": "Wide sand at Surfside Beach"
+  }
+ ],
+ "area:Murrells Inlet": [
+  {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Murrells_inlet2473.JPG/960px-Murrells_inlet2473.JPG",
+   "w": 960,
+   "h": 607,
+   "credit": "Photo: Pollinator / Wikimedia Commons, CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Murrells_inlet2473.JPG",
+   "caption": "Boats tied up in Murrells Inlet"
+  },
+  {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Houses_by_the_marsh_-_panoramio.jpg/960px-Houses_by_the_marsh_-_panoramio.jpg",
+   "w": 960,
+   "h": 640,
+   "credit": "Photo: Thomson M / Wikimedia Commons, CC BY 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Houses_by_the_marsh_-_panoramio.jpg",
+   "caption": "Marsh grass and tidal creek in Murrells Inlet"
+  },
+  {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Boardwalk_-_panoramio_%281%29.jpg/960px-Boardwalk_-_panoramio_%281%29.jpg",
+   "w": 960,
+   "h": 720,
+   "credit": "Photo: Dallas Epperson / Wikimedia Commons, CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Boardwalk_-_panoramio_%281%29.jpg",
+   "caption": "A boardwalk over the marsh near Murrells Inlet"
+  }
+ ],
+ "area:Georgetown": [
+  {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Harbor_at_Georgetown%2C_SC_IMG_4512.JPG/960px-Harbor_at_Georgetown%2C_SC_IMG_4512.JPG",
+   "w": 960,
+   "h": 720,
+   "credit": "Photo: Billy Hathorn / Wikimedia Commons, CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Harbor_at_Georgetown%2C_SC_IMG_4512.JPG",
+   "caption": "Boats on the Georgetown harbor"
+  },
+  {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Harborwalk_in_Georgetown%2C_SC_IMG_4513.JPG/960px-Harborwalk_in_Georgetown%2C_SC_IMG_4513.JPG",
+   "w": 960,
+   "h": 720,
+   "credit": "Photo: Billy Hathorn / Wikimedia Commons, CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Harborwalk_in_Georgetown%2C_SC_IMG_4513.JPG",
+   "caption": "The Harborwalk in downtown Georgetown"
+  },
+  {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Front_Street_-_panoramio_%281%29.jpg/960px-Front_Street_-_panoramio_%281%29.jpg",
+   "w": 960,
+   "h": 640,
+   "credit": "Photo: Thomson M / Wikimedia Commons, CC BY 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Front_Street_-_panoramio_%281%29.jpg",
+   "caption": "Front Street in Georgetown"
+  }
+ ],
+ "plan:three-days-with-kids": [
+  {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Sharks_at_Ripley%27s_Aquarium_of_Myrtle_Beach.jpg/960px-Sharks_at_Ripley%27s_Aquarium_of_Myrtle_Beach.jpg",
+   "w": 960,
+   "h": 865,
+   "credit": "Photo: DiscoA340 / Wikimedia Commons, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Sharks_at_Ripley%27s_Aquarium_of_Myrtle_Beach.jpg",
+   "caption": "Sharks overhead at Ripley's Aquarium"
+  },
+  {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Family_Kingdom_Amusement_Park_3.jpg/960px-Family_Kingdom_Amusement_Park_3.jpg",
+   "w": 960,
+   "h": 640,
+   "credit": "Photo: Fk714 / Wikimedia Commons, CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Family_Kingdom_Amusement_Park_3.jpg",
+   "caption": "Rides at Family Kingdom after dark"
+  }
+ ],
+ "plan:long-weekend-for-two": [
+  {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Brookgreen_Gardens_Oak_Alley1.jpg/960px-Brookgreen_Gardens_Oak_Alley1.jpg",
+   "w": 960,
+   "h": 656,
+   "credit": "Photo: unknown author / Wikimedia Commons, CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Brookgreen_Gardens_Oak_Alley1.jpg",
+   "caption": "Live oaks along the walk at Brookgreen Gardens"
+  },
+  {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Myrtle_Beach_Sunrise1.jpg/960px-Myrtle_Beach_Sunrise1.jpg",
+   "w": 960,
+   "h": 720,
+   "credit": "Photo: No machine-readable author provided. Moofpocket assumed (bas / Wikimedia Commons, CC BY 2.5",
+   "page": "https://commons.wikimedia.org/wiki/File:Myrtle_Beach_Sunrise1.jpg",
+   "caption": "Sunrise through the sea oats"
+  }
+ ],
+ "plan:rainy-weekend": [
+  {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Hollywood_Wax_Museum_-_Myrtle_Beach_SC.jpg/960px-Hollywood_Wax_Museum_-_Myrtle_Beach_SC.jpg",
+   "w": 960,
+   "h": 651,
+   "credit": "Photo: Momwriter / Wikimedia Commons, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Hollywood_Wax_Museum_-_Myrtle_Beach_SC.jpg",
+   "caption": "The wax museum's storefront"
+  },
+  {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Sharks_at_Ripley%27s_Aquarium_of_Myrtle_Beach.jpg/960px-Sharks_at_Ripley%27s_Aquarium_of_Myrtle_Beach.jpg",
+   "w": 960,
+   "h": 865,
+   "credit": "Photo: DiscoA340 / Wikimedia Commons, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Sharks_at_Ripley%27s_Aquarium_of_Myrtle_Beach.jpg",
+   "caption": "Sharks overhead at Ripley's Aquarium"
+  }
+ ],
+ "plan:friends-weekend": [
+  {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/SkyWheel_Myrtle_Beach_in_August_2022.jpg/960px-SkyWheel_Myrtle_Beach_in_August_2022.jpg",
+   "w": 960,
+   "h": 720,
+   "credit": "Photo: DiscoA340 / Wikimedia Commons, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:SkyWheel_Myrtle_Beach_in_August_2022.jpg",
+   "caption": "The SkyWheel seen from the sand"
+  },
+  {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Myrtle_Beach_Apache_Pier_%28189125365%29.jpeg/960px-Myrtle_Beach_Apache_Pier_%28189125365%29.jpeg",
+   "w": 960,
+   "h": 640,
+   "credit": "Photo: William Redmond / Wikimedia Commons, CC BY 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Myrtle_Beach_Apache_Pier_%28189125365%29.jpeg",
+   "caption": "Apache Pier lit up at dusk"
+  }
+ ],
+ "plan:golf-weekend": [
+  {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/The_Wizard_Golf_Club_No_17.jpg/960px-The_Wizard_Golf_Club_No_17.jpg",
+   "w": 960,
+   "h": 446,
+   "credit": "Photo: Bernard Gagnon / Wikimedia Commons, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:The_Wizard_Golf_Club_No_17.jpg",
+   "caption": "Water guarding the 17th hole at The Wizard"
+  },
+  {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Myrtle_Beach_National_-_West_Course_No_3.jpg/960px-Myrtle_Beach_National_-_West_Course_No_3.jpg",
+   "w": 960,
+   "h": 1442,
+   "credit": "Photo: Bernard Gagnon / Wikimedia Commons, CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Myrtle_Beach_National_-_West_Course_No_3.jpg",
+   "caption": "A yardage marker at Myrtle Beach National's West Course"
+  }
+ ],
+ "plan:month-by-month": [
+  {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Myrtle_Beach%2C_South_Carolina%2C_USA_100420-F-8430J-049.JPG/960px-Myrtle_Beach%2C_South_Carolina%2C_USA_100420-F-8430J-049.JPG",
+   "w": 960,
+   "h": 686,
+   "credit": "Photo: U.S. Air Force photo/Airman 1st Class Amber E. N. Jacobs / Wikimedia Commons, Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Myrtle_Beach%2C_South_Carolina%2C_USA_100420-F-8430J-049.JPG",
+   "caption": "A summer crowd on the sand by a pier"
+  },
+  {
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Myrtle_Beach_Sunrise1.jpg/960px-Myrtle_Beach_Sunrise1.jpg",
+   "w": 960,
+   "h": 720,
+   "credit": "Photo: No machine-readable author provided. Moofpocket assumed (bas / Wikimedia Commons, CC BY 2.5",
+   "page": "https://commons.wikimedia.org/wiki/File:Myrtle_Beach_Sunrise1.jpg",
+   "caption": "Sunrise through the sea oats"
+  }
+ ]
+}

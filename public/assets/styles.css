@@ -544,3 +544,10 @@ body.themed .hero-wrap { --band-mid: color-mix(in srgb, var(--band-a) 45%, var(-
 .plan-card p { margin: .4rem 0; }
 .plan-name { font-family: var(--display); font-size: 1.35rem; font-weight: 800; line-height: 1.15; }
 .plan-meta { color: var(--ink-soft); }
+
+/* Scene photos */
+.scenes{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px;max-width:1100px;margin:28px auto;padding:0 18px}
+.scenes figure{margin:0}
+.scenes img{width:100%;height:190px;object-fit:cover;border-radius:12px;display:block}
+.scenes figcaption{font-size:.82rem;line-height:1.35;margin-top:6px}
+.scenes figcaption a{display:block;font-size:.72rem;opacity:.75}

@@ -13,8 +13,8 @@ Sites must "provide substantial unique value, establish a consistent presence on
 
 ## Work list (tick as done; a number in brackets is the target date)
 ### A. Pictures [Jan 3]
-- [ ] Openly licensed photos for listings (Wikimedia Commons + Openverse), `data/photos.json`
-- [ ] Real Grand Strand photos on home, category, area, guide and plan pages
+- [ ] Openly licensed photos for listings, `data/photos.json` (23 done Dec 23; Openverse was rate limited, try again for more)
+- [x] Real Grand Strand photos on home, category, area and plan pages (`data/scenes.json`, Dec 23)
 - [ ] A locator map drawn for every listing with no photo (unique picture per page)
 - [ ] Ryan's own photos (ask); business photos with written permission (needs Ryan's OK to email)
 ### B. Pages must differ and have substance [Jan 10]

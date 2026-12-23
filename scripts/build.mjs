@@ -56,6 +56,25 @@ const sharedPhotos = (() => {
     return {};
   }
 })();
+// Extra area photos shown on the home, category, area and planning pages (data/scenes.json), each credited.
+const scenes = (() => {
+  try {
+    return JSON.parse(readFileSync(new URL("../data/scenes.json", import.meta.url), "utf8"));
+  } catch {
+    return {};
+  }
+})();
+const sceneStrip = (key) => {
+  const list = scenes[key] || [];
+  return list.length
+    ? `<section class="scenes" aria-label="Photos">${list
+        .map(
+          (p) =>
+            `<figure><img src="${esc(p.src)}" alt="${esc(p.caption)}" width="${p.w}" height="${p.h}" loading="lazy"><figcaption>${esc(p.caption)} <a href="${esc(p.page)}" rel="noopener">${esc(p.credit)}</a></figcaption></figure>`
+        )
+        .join("")}</section>`
+    : "";
+};
 const milesBetween = (a, b) => {
   const R = 3958.8, rad = (d) => (d * Math.PI) / 180;
   const dLat = rad(b.lat - a.lat), dLon = rad(b.lon - a.lon);
@@ -182,7 +201,7 @@ for (const cat of config.categories) {
         directions:
           "https://www.google.com/maps/dir/?api=1&destination=" +
           encodeURIComponent(x[f.address] ? `${x[f.name]}, ${x[f.address]}` : `${x[f.name]}, ${x[f.area] || "Myrtle Beach"}, SC`),
-        photo: photo?.localPath ? { src: photo.localPath, w: photo.width, h: photo.height } : sharedPhotos[x[f.name]] ? { src: sharedPhotos[x[f.name]].src } : null,
+        photo: photo?.localPath ? { src: photo.localPath, w: photo.width, h: photo.height } : sharedPhotos[x[f.name]] ? { src: sharedPhotos[x[f.name]].src, w: sharedPhotos[x[f.name]].w, h: sharedPhotos[x[f.name]].h } : null,
         photoCredit: x[f.photoCredit] || sharedPhotos[x[f.name]]?.credit || "",
         photoPage: photo?.localPath ? "" : sharedPhotos[x[f.name]]?.page || "",
         // Visitor details (same field names in every table).
@@ -643,7 +662,7 @@ ${coastline({ linkBase: "/areas/", id: "coast-areas" }).replace(/href="\/areas\/
         title: fit(`Things to do in ${areaLabel(a)}${brandSuffix}`, `Things to do in ${areaLabel(a)}`),
         description: `${rows.length} places to go in ${areaLabel(a)}: mini golf, breweries, nightlife, shows, attractions and outdoor spots, with directions and phone numbers.`,
         canonical: `/areas/${slugify(a)}/`,
-        body: `<section class="page-text wide"><p class="crumbs"><a href="/areas/">All areas</a></p><h1>Things to do in ${esc(a)}</h1>${(areaIntros[a] || []).map((t) => `<p>${esc(t)}</p>`).join("")}<p class="result-count">${rows.length} places${compact ? "" : ", grouped by type"}.</p>\n${sections}</section>`,
+        body: `<section class="page-text wide"><p class="crumbs"><a href="/areas/">All areas</a></p><h1>Things to do in ${esc(a)}</h1>${(areaIntros[a] || []).map((t) => `<p>${esc(t)}</p>`).join("")}${sceneStrip(`area:${a}`)}<p class="result-count">${rows.length} places${compact ? "" : ", grouped by type"}.</p>\n${sections}</section>`,
         jsonLd: {
           "@context": "https://schema.org",
           "@type": "ItemList",
@@ -691,7 +710,7 @@ ${coastline({ linkBase: "/areas/", id: "coast-areas" }).replace(/href="\/areas\/
         title: fit(`${g.title} in Myrtle Beach, SC${brandSuffix}`, `${g.title} in Myrtle Beach, SC`),
         description: g.intro.slice(0, 155),
         canonical: `/guides/${g.slug}/`,
-        body: `<section class="page-text wide">${guideMore[g.slug] || g.more ? `<p>${esc(guideMore[g.slug] || g.more)}</p>` : ""}<p class="result-count">${g.rows.length} places</p>\n${itemCards(g.rows)}</section>`,
+        body: `<section class="page-text wide">${guideMore[g.slug] || g.more ? `<p>${esc(guideMore[g.slug] || g.more)}</p>` : ""}${sceneStrip(`guide:${g.slug}`)}<p class="result-count">${g.rows.length} places</p>\n${itemCards(g.rows)}</section>`,
         jsonLd: {
           "@context": "https://schema.org",
           "@type": "ItemList",
@@ -753,7 +772,7 @@ ${sectionsHtml(p.sections, p._used)}${placesHtml(p.places)}${relatedPlanHtml(p)}
         theme: (rows[0] && rows[0].c.theme) || null,
         body: `<section class="page-text">
 ${inner}
-</section>`,
+</section>${sceneStrip(`plan:${p.slug}`)}`,
       })
     );
   }
@@ -1034,6 +1053,7 @@ async function buildHome() {
   <h2 id="cat-grid-title">Pick your kind of fun</h2>
   <ul class="cat-grid">${cards}</ul>
 </section>
+${sceneStrip("home")}
 <section class="home-plan home-intro">
   <h2>A local guide to the Grand Strand</h2>
   <p>The Grand Strand is about sixty miles of beach in South Carolina, from Little River in the north to Georgetown in the south, with Myrtle Beach in the middle. This guide gathers ${total} things to do in ${categories.length} categories, from mini golf, golf and boat tours to museums, state parks, live shows and craft breweries. Each page gives directions, hours and prices when the business publishes them, and a short description written for this site.</p>
@@ -1138,7 +1158,7 @@ ${list}
       title: fit(`${cat.title} in Myrtle Beach, SC${brandSuffix}`, `${cat.title} in Myrtle Beach, SC`, cat.title),
       description: trimDesc(`${plural(cat.items.length, cat.noun)} along the Grand Strand: ${(cat.blurb || "").replace(/\.$/, "").replace(/^./, (ch) => ch.toLowerCase())}. Directions, phone numbers and details.`, 158),
       canonical: `/${cat.slug}/`,
-      body: body + categoryEssayHtml(cat.slug),
+      body: body + sceneStrip(`cat:${cat.slug}`) + categoryEssayHtml(cat.slug),
       hero,
       heroClass: "hero-cat",
       theme: cat.theme,
