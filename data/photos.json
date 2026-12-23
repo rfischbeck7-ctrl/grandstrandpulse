@@ -366,5 +366,29 @@
   "credit": "Photo: Rlthomps / Wikimedia Commons, CC BY-SA 3.0",
   "page": "https://commons.wikimedia.org/wiki/File:Salt_marsh_at_Waties_Island.jpg",
   "caption": "Salt marsh at Waites Island"
+ },
+ "Hawaiian Rumble Golf": {
+  "src": "https://live.staticflickr.com/3017/2462994032_93007d28f3_b.jpg",
+  "w": 768,
+  "h": 1024,
+  "credit": "Photo: Andrew Kuchling / Flickr, CC BY-SA 2.0",
+  "page": "https://www.flickr.com/photos/akuchling/2462994032/",
+  "caption": "The course sign, 2008"
+ },
+ "Mt. Atlanticus Minotaur Goff": {
+  "src": "https://live.staticflickr.com/5302/5589159989_b2c46c6c39_b.jpg",
+  "w": 1024,
+  "h": 768,
+  "credit": "Photo: Mollyjo Gladwell / Flickr, CC BY 2.0",
+  "page": "https://www.flickr.com/photos/mojoglad/5589159989/",
+  "caption": "Looking out over the course, 2011"
+ },
+ "Dunes Golf & Beach Club": {
+  "src": "https://live.staticflickr.com/7019/6725697885_ea18377ff6_b.jpg",
+  "w": 1024,
+  "h": 644,
+  "credit": "Image: Boston Public Library / Flickr, CC BY 2.0",
+  "page": "https://www.flickr.com/photos/boston_public_library/6725697885/",
+  "caption": "A vintage postcard of the club"
  }
 }
