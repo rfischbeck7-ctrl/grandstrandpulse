@@ -424,3 +424,10 @@ Read CLAUDE.md first (full project notes). This file is only the state of play a
 - **Do not click "Request review" before Jan 18, 2027.** Before clicking: Google has recrawled, Search Console shows the planner and new details indexed, traffic has grown. Then judge readiness (Ryan authorized the click Dec 6).
 - Time-limited details to refresh in early January 2027: Christmas show prices (Carolina Opry), holiday hours (Topgolf, Conway Glass, La Belle Amie), golf winter green fees (Barefoot: change Jan 3 and Feb 9).
 - Photos: `data/photos.json` (listing name -> Wikimedia Commons image, credit, file page), used when Airtable has no photo. 3 so far (2 state parks, Atalaya). Wikimedia search was too busy; more can be tried later. Verify each image by eye.
+
+## Dec 23 (evening): AdSense push, part 2 (see ADSENSE_PLAN.md)
+- New pages: `/events/` (`data/events.json`, `scripts/events.mjs`; an event disappears after its end date) and `/day-cost/` (`data/costs.json`, `scripts/costs.mjs`, `public/assets/cost.js`; each entry is dropped if the listing's Price text no longer equals its `was` value, so update both together).
+- Hand-written text: `content/areas/<area>.json`, `content/guides/<slug>.json`, `data/details/<category>.json`. Real photos: `data/photos.json`, photo strips `data/scenes.json`.
+- Photo request emails: 60 sent from phischnetai on Dec 23 (list in `..\share-kit\photo-emails.json`); 2 bounced. Replies arrive in phischnetai Gmail. No follow-up emails were promised or should be sent.
+- Phone layout: `.page-text` children need `width:100%` / `min(230px,100%)` columns (area pages overflowed 399px before). Check new pages in the browser pane's mobile size.
+- Finding Wikimedia photos: from a commons.wikimedia.org tab, run fetch against `/w/api.php?action=query&generator=search&gsrnamespace=6` (works when the plain API is rate limited); view every picture before using it.
