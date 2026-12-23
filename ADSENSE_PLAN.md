@@ -13,7 +13,7 @@ Sites must "provide substantial unique value, establish a consistent presence on
 
 ## Work list (tick as done; a number in brackets is the target date)
 ### A. Pictures [Jan 3]
-- [ ] Openly licensed photos for listings, `data/photos.json` (50 done Dec 23 from Flickr and Wikimedia; what is left is mostly private businesses with nothing openly licensed)
+- [ ] Openly licensed photos for listings, `data/photos.json` (53 done Dec 23 from Flickr and Wikimedia; what is left is mostly private businesses with nothing openly licensed)
 - [x] Real Grand Strand photos on home, category, area and plan pages (`data/scenes.json`, Dec 23)
 - [x] Own map per listing: already there (OpenStreetMap pin on every listing with coordinates)
 - [ ] Ryan's own photos (ask). Business photo requests SENT Dec 23: 60 emails from phischnetai, 2 bounced (Broadway Grand Prix, Pier at Garden City). Replies land in phischnetai Gmail; add their photos (credit the business) when they arrive
@@ -43,8 +43,10 @@ No one can guarantee approval. The site is about two months old with 6 Google cl
 - Dec 23 (second batch): 23 listing photos + photo strips on home/category/area/plan pages; every category has its own listing layout and compare table; golf write-ups.
 
 - Dec 23 (third batch): events, cost calculator, area notes, guide advice, deeper About/hub/price pages, phone overflow fixed, 3 more photos, 8 more write-ups, Airtable refresh, indexing requested for plan-my-day, events, day-cost, about, golf, historic-cultural, 3 area pages and Conway (10 = daily limit).
+- Dec 23 (fourth batch): 19 more write-ups (135 of 153 Google-visible listings now have one), 6 more photos, a parasail picture on thrill rides. Checked at phone width.
 
 ## Next runs
+- The write-up categories in the scheduled task are finished as far as readable sources allow: skip that order and do this list.
 - Check phischnetai Gmail for photo replies; add the pictures.
 - Request indexing for more changed pages (about 10 a day): remaining areas, guides, compare pages, category pages.
 - Refresh time-limited text in early January (Christmas events, holiday hours, winter golf fees, light show dates).

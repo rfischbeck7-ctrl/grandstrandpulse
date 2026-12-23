@@ -431,3 +431,11 @@ Read CLAUDE.md first (full project notes). This file is only the state of play a
 - Photo request emails: 60 sent from phischnetai on Dec 23 (list in `..\share-kit\photo-emails.json`); 2 bounced. Replies arrive in phischnetai Gmail. No follow-up emails were promised or should be sent.
 - Phone layout: `.page-text` children need `width:100%` / `min(230px,100%)` columns (area pages overflowed 399px before). Check new pages in the browser pane's mobile size.
 - Finding Wikimedia photos: from a commons.wikimedia.org tab, run fetch against `/w/api.php?action=query&generator=search&gsrnamespace=6` (works when the plain API is rate limited); view every picture before using it.
+
+## Handoff, Dec 23 2026 (afternoon): where the AdSense work stands
+- Read `ADSENSE_PLAN.md` ("Next runs") for what is left. Everything built today is pushed and live. Do not click "Request review" before Jan 18.
+- Ryan's standing order: fix everything AdSense failed on, finish by Jan 18; 2x usage until Jan 3.
+- Waiting on Ryan: Susan Frese (susan@tripster.com) wrote on Dec 23 asking for the site link so she can check the Tripster links track. Sending a reply needs Ryan's yes (draft: a short thank-you with https://myrtlebeachcompass.com, from phischnetai). Her white-label site offer: not accepted or answered.
+- Photo emails: no real replies yet on Dec 23, only auto-replies (Moorland Course back Dec 29, Sky Zone Dec 28) and 2 bounces.
+- Sources that could not be read today (leave alone): Surfside Pier page (bot check), Riddles Escape Room, reddragoncove.com, Fat Harold's, Wheels of Yesteryear.
+- Flickr photos: from a flickr.com tab, fetch `/search/?text=...&license=4,5,8,9,10,11,12` and view each picture; check it is the Myrtle Beach one (Hawaiian Rumble and PopStroke results from other cities turned up).
