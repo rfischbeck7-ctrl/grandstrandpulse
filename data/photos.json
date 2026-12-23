@@ -1,0 +1,17 @@
+{
+ "Myrtle Beach State Park": {
+  "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Myrtle_Beach_state_park_pier.jpg?width=960",
+  "credit": "Photo: Colette Eshleman / Wikimedia Commons, CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Myrtle_Beach_state_park_pier.jpg"
+ },
+ "Huntington Beach State Park": {
+  "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Driftwood_at_the_Huntington_Beach_State_Park_beach_1.jpg?width=960",
+  "credit": "Photo: DogsRNice / Wikimedia Commons, CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Driftwood_at_the_Huntington_Beach_State_Park_beach_1.jpg"
+ },
+ "Atalaya Castle": {
+  "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Atalaya_castle_-_Huntington_Beach_state_park.jpg?width=960",
+  "credit": "Photo: Colette Eshleman / Wikimedia Commons, CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Atalaya_castle_-_Huntington_Beach_state_park.jpg"
+ }
+}

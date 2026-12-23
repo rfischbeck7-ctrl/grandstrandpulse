@@ -48,6 +48,14 @@ const geo = (() => {
     return {};
   }
 })();
+// Openly licensed photos (data/photos.json, by listing name), used when Airtable has none. Always shown with credit.
+const sharedPhotos = (() => {
+  try {
+    return JSON.parse(readFileSync(new URL("../data/photos.json", import.meta.url), "utf8"));
+  } catch {
+    return {};
+  }
+})();
 const milesBetween = (a, b) => {
   const R = 3958.8, rad = (d) => (d * Math.PI) / 180;
   const dLat = rad(b.lat - a.lat), dLon = rad(b.lon - a.lon);
@@ -174,8 +182,9 @@ for (const cat of config.categories) {
         directions:
           "https://www.google.com/maps/dir/?api=1&destination=" +
           encodeURIComponent(x[f.address] ? `${x[f.name]}, ${x[f.address]}` : `${x[f.name]}, ${x[f.area] || "Myrtle Beach"}, SC`),
-        photo: photo?.localPath ? { src: photo.localPath, w: photo.width, h: photo.height } : null,
-        photoCredit: x[f.photoCredit] || "",
+        photo: photo?.localPath ? { src: photo.localPath, w: photo.width, h: photo.height } : sharedPhotos[x[f.name]] ? { src: sharedPhotos[x[f.name]].src } : null,
+        photoCredit: x[f.photoCredit] || sharedPhotos[x[f.name]]?.credit || "",
+        photoPage: photo?.localPath ? "" : sharedPhotos[x[f.name]]?.page || "",
         // Visitor details (same field names in every table).
         week: (() => {
           try {
@@ -852,6 +861,8 @@ ${config.placesApiKey ? `<h2>Google ratings</h2>
 <p>Some listing pages have a “Check Ticket Availability” button that goes to a ticket or tour seller. If you book through it we may earn a commission, at no extra cost to you. The seller may use cookies to record that you came from this site, under its own privacy policy.</p>
 ` : ""}<h2>Saved places</h2>
 <p>The heart buttons store your saved places in your own browser (local storage on your device). That list is never sent to us.</p>
+<h2>Photos</h2>
+<p>A few photos load from Wikimedia Commons under open licences, so your browser asks Wikimedia for the image. Each one is credited on its page.</p>
 <h2>Email</h2>
 <p>${mail ? `If you email <a href="mailto:${mail}">${mail}</a>, we use your message and address only to reply and to update listings.` : "If you email us, we use your message and address only to reply and to update listings."}</p>
 <h2>Children</h2>
@@ -1228,7 +1239,7 @@ async function buildDetail(cat, item) {
 <article class="detail">
   <figure class="detail-media" data-area="${esc(item.area)}">
     ${photoOrPlate(item, "hero", cat)}
-    ${item.photo && item.photoCredit ? `<figcaption>${esc(item.photoCredit)}</figcaption>` : ""}
+    ${item.photo && item.photoCredit ? `<figcaption>${item.photoPage ? `<a href="${esc(item.photoPage)}" rel="noopener">${esc(item.photoCredit)}</a>` : esc(item.photoCredit)}</figcaption>` : ""}
   </figure>
   <div class="detail-body">
     <p class="detail-desc">${esc(item.description)}</p>
@@ -1276,7 +1287,7 @@ async function buildDetail(cat, item) {
     const same = [item.website, ...Object.values(social)].filter(Boolean);
     if (same.length) ld.sameAs = same.length === 1 ? same[0] : same;
   }
-  if (item.photo) ld.image = `${origin}${item.photo.src}`;
+  if (item.photo) ld.image = item.photo.src.startsWith("http") ? item.photo.src : `${origin}${item.photo.src}`;
   if (item.week) ld.openingHoursSpecification = openingSpec(item.week);
   if (item.priceLevel && item.priceLevel !== "Free") ld.priceRange = item.priceLevel;
   if (item.priceLevel === "Free") ld.isAccessibleForFree = true;

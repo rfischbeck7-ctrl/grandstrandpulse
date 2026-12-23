@@ -423,3 +423,4 @@ Read CLAUDE.md first (full project notes). This file is only the state of play a
 - New `/plan-my-day/` planner (public/assets/plan.js, data from plan-data.json, built in scripts/build.mjs).
 - **Do not click "Request review" before Jan 18, 2027.** Before clicking: Google has recrawled, Search Console shows the planner and new details indexed, traffic has grown. Then judge readiness (Ryan authorized the click Dec 6).
 - Time-limited details to refresh in early January 2027: Christmas show prices (Carolina Opry), holiday hours (Topgolf, Conway Glass, La Belle Amie), golf winter green fees (Barefoot: change Jan 3 and Feb 9).
+- Photos: `data/photos.json` (listing name -> Wikimedia Commons image, credit, file page), used when Airtable has no photo. 3 so far (2 state parks, Atalaya). Wikimedia search was too busy; more can be tried later. Verify each image by eye.
