@@ -657,11 +657,20 @@ async function buildExtraPages() {
     })
   );
   // area hubs
+  const areaBlurbs = {
+    "North Myrtle Beach": "Beach towns with shag clubs, golf and a fishing pier",
+    "Central Myrtle": "The Boardwalk, Broadway at the Beach and most big attractions",
+    "Surfside": "A smaller family beach town with a pier of its own",
+    "Murrells Inlet": "Marsh walk, boat trips and gardens close by",
+    "Little River": "A working waterfront with charter boats and dolphin trips",
+    "Conway": "A river town inland, with theater and local history",
+    "Georgetown": "A historic port with museums and a riverfront walk",
+  };
   const areaCards = areaNames
     .map((a) => {
       const rows = allItems.filter((r) => r.i.area === a);
       return rows.length
-        ? `<li><a href="/areas/${slugify(a)}/"><strong>${esc(a)}</strong><span>${rows.length} places</span></a></li>`
+        ? `<li><a href="/areas/${slugify(a)}/"><strong>${esc(a)}</strong><span>${areaBlurbs[a] ? `${esc(areaBlurbs[a])} &middot; ` : ""}${rows.length} places</span></a></li>`
         : "";
     })
     .join("");
@@ -723,13 +732,24 @@ ${coastline({ linkBase: "/areas/", id: "coast-areas" }).replace(/href="\/areas\/
 
   // guides
   const guideRows = guides.map((g) => ({ ...g, rows: allItems.filter((r) => g.test(r.c, r.i)) })).filter((g) => g.rows.length);
+  const guideBlurbs = {
+    "rainy-day": "Indoor picks for a wet day",
+    "on-the-water": "Cruises, kayaks and waterfront stops",
+    "free-things-to-do": "Places that cost nothing to get into",
+    "indoor-mini-golf": "Courses under a roof",
+    "sunset-and-views": "Where to watch the light change",
+    "after-dark": "Evenings out, from mini golf to live music",
+    "with-kids": "Outings that suit a family",
+  };
   await write(
     "guides/index.html",
     simplePage("Guides", "Hand-sorted lists for the Grand Strand: rainy-day ideas, free things to do, indoor mini golf, sunsets, on the water, after dark and with the kids.", "/guides/",
       `<h1>Guides</h1><p>Not sure what you're in the mood for? Start with one of these.</p>
 <p>Each guide pulls together places from across our categories that suit one kind of day, so you can compare them side by side instead of hunting through each list. Rainy-day and with-the-kids picks help when plans change quickly. The free list is for keeping costs down, and the sunset, on-the-water and after-dark lists are built around the time of day or the setting.</p>
 <p>A guide is a starting point, not a ranking. Hours change with the season, so open a listing to see what we know and call ahead. For full day-by-day ideas, see <a href="/plan/">Plan your trip</a>.</p>
-<ul class="hub-list">${guideRows.map((g) => `<li><a href="/guides/${g.slug}/"><strong>${esc(g.title)}</strong><span>${g.rows.length} places</span></a></li>`).join("")}</ul>`)
+<ul class="hub-list">${guideRows.map((g) => `<li><a href="/guides/${g.slug}/"><strong>${esc(g.title)}</strong><span>${guideBlurbs[g.slug] ? `${esc(guideBlurbs[g.slug])} &middot; ` : ""}${g.rows.length} places</span></a></li>`).join("")}</ul>
+<h2>Using a guide with the other tools</h2>
+<p>Once a guide has given you a few names, <a href="/plan-my-day/">Plan my day</a> can arrange a morning, afternoon and evening near where you are staying, and the <a href="/map/">map</a> shows how far apart they are. Check <a href="/events/">what's coming up</a> in case a festival or holiday show falls in your week.</p>`)
   );
   // Extra advice for a guide (content/guides/<slug>.json).
   const guideNotes = (slug) => {

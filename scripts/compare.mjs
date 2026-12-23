@@ -13,6 +13,7 @@ const WATER = [
 export const comparePages = [
   {
     slug: "mini-golf-prices",
+    tips: [["Reading a mini golf price", ["Check whether the figure buys one round, two rounds or unlimited play until closing. The difference matters more than a dollar or two between courses.", "Ask what age counts as a child, whether the youngest play free, and what happens to your ticket if a storm closes the course partway round."]]],
     title: "Myrtle Beach mini golf prices",
     summary: "What a round costs, course by course",
     description: "Mini golf prices in Myrtle Beach side by side, taken from each course's own website, with the date each one was checked.",
@@ -22,6 +23,7 @@ export const comparePages = [
   },
   {
     slug: "rain-or-shine-prices",
+    tips: [["Before a wet-day outing", ["Some places charge by the hour, some by the game and some once at the door, so compare the time you get, not only the number.", "Trampoline and play venues may require their own grip socks or a signed waiver for children. Signing online ahead of time saves a queue when everyone else has had the same idea."]]],
     title: "Rainy day activities and what they cost",
     summary: "Indoor and rain-or-shine places with prices",
     description: "Indoor and rain-or-shine things to do on the Grand Strand with prices side by side, from each business's own website.",
@@ -30,6 +32,7 @@ export const comparePages = [
   },
   {
     slug: "water-tour-prices",
+    tips: [["Questions to ask a boat or rental operator", ["Is the price for one person, one machine or one boat, and how many may ride? Is there a fuel charge or deposit on top?", "Find out the minimum age to ride and to drive, any weight limit, and whether you get your money back or a new date if weather cancels the trip."]]],
     title: "Dolphin tour, kayak and watersports prices",
     summary: "Time on the water, compared",
     description: "Prices for dolphin cruises, kayak tours, parasailing and jet skis around Myrtle Beach, from each operator's own website.",
@@ -38,6 +41,7 @@ export const comparePages = [
   },
   {
     slug: "attraction-prices",
+    tips: [["Spending less at the big attractions", ["Look for combination tickets if two places you want are run by the same company, and ask about military, senior and resident rates at the window.", "A ticket bought online for a set time is often the simplest way to skip the line. For your own group total, use our day-cost calculator."]]],
     title: "Grand Strand attraction prices",
     summary: "Free, under $15, and up",
     description: "Admission and ticket prices for Grand Strand attractions, parks, museums and shows, grouped from free to higher priced.",
@@ -90,7 +94,7 @@ export async function buildCompare({ categories, areas, write, layout, esc, fmtD
 <h1>${esc(p.title)}</h1>
 <p>${esc(p.intro)}</p>
 <p>${priced.length} places below, each with a price from the business's own website (or South Carolina State Parks) and the date we checked it. Call before you drive over.</p>
-${body}${missing}`)
+${body}${missing}${(p.tips || []).map(([h, ps]) => `<h2>${esc(h)}</h2>${ps.map((t) => `<p>${esc(t)}</p>`).join("")}`).join("")}`)
     );
     built.push(p);
   }
@@ -99,7 +103,11 @@ ${body}${missing}`)
     page("Compare prices", "Side by side prices for mini golf, rainy day activities, water tours and attractions on the Grand Strand.", "/compare/",
       `<h1>Compare prices</h1>
 <p>Prices side by side, so you can budget a day without opening a dozen websites.</p>
-<ul class="hub-list">${built.map((p) => `<li><a href="/compare/${p.slug}/"><strong>${esc(p.title)}</strong><span>${esc(p.summary)}</span></a></li>`).join("")}</ul>`)
+<ul class="hub-list">${built.map((p) => `<li><a href="/compare/${p.slug}/"><strong>${esc(p.title)}</strong><span>${esc(p.summary)}</span></a></li>`).join("")}</ul>
+<h2>Which page to use</h2>
+<p>Use these tables to see which places charge less for the same kind of outing. When you already know where you want to go and need the total for your party, the <a href="/day-cost/">day-cost calculator</a> works it out from each person's age.</p>
+<h2>How the prices get here</h2>
+<p>Each figure was read from the business's own website, or from South Carolina State Parks, and carries the date of that check. A place with no posted price is left out instead of estimated. Taxes, booking fees and parking are often extra, and prices move with the season, so confirm before you pay.</p>`)
   );
   return ["/compare/", ...built.map((p) => `/compare/${p.slug}/`)];
 }
