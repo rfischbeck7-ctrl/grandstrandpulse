@@ -546,7 +546,7 @@ body.themed .hero-wrap { --band-mid: color-mix(in srgb, var(--band-a) 45%, var(-
 .plan-meta { color: var(--ink-soft); }
 
 /* Scene photos */
-.scenes{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px;max-width:1100px;margin:28px auto;padding:0 18px}
+.scenes{display:grid;width:100%;box-sizing:border-box;grid-template-columns:repeat(auto-fit,minmax(min(230px,100%),1fr));gap:14px;max-width:1100px;margin:28px auto;padding:0 18px}
 .scenes figure{margin:0}
 .scenes img{width:100%;height:190px;object-fit:cover;border-radius:12px;display:block}
 .scenes figcaption{font-size:.82rem;line-height:1.35;margin-top:6px}
@@ -595,3 +595,7 @@ body.themed .hero-wrap { --band-mid: color-mix(in srgb, var(--band-a) 45%, var(-
 
 .quick-picks dt { font-weight: 800; margin-top: .7rem; }
 .quick-picks dd { margin: .15rem 0 0; }
+.page-text .scenes { margin: .5rem 0; padding: 0; }
+.compare.sums td:last-child { white-space: normal; }
+.compare.sums td:last-child::before { content: none; }
+.compare.sums td:nth-child(2) { font-weight: 800; white-space: nowrap; }

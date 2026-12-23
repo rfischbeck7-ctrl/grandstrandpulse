@@ -59,7 +59,7 @@ export async function buildDayCost({ allItems, write, layout, esc, areaLabel, si
       : "";
   }).join("");
 
-  const table = `<table class="compare"><thead><tr><th scope="col">Place</th><th scope="col">Family of four</th><th scope="col">What the number covers</th></tr></thead><tbody>${sample
+  const table = `<table class="compare sums"><thead><tr><th scope="col">Place</th><th scope="col">Family of four</th><th scope="col">What the number covers</th></tr></thead><tbody>${sample
     .map((r) => `<tr><th scope="row"><a href="${r.url}">${esc(r.name)}</a><span>${esc(r.area)}</span></th><td>${money(r.total)}</td><td>${esc(r.note || "Admission for each person.")}</td></tr>`)
     .join("")}</tbody></table>`;
 
