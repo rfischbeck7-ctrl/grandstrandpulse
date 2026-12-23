@@ -75,6 +75,34 @@ const sceneStrip = (key) => {
         .join("")}</section>`
     : "";
 };
+// Longer, per-listing write-ups from the business's own site (data/details/<category>.json, keyed by listing name):
+// { "stats": [["Par","72"]], "sections": [{"h":"...","p":["..."],"list":["..."]}], "source": "https://...", "checked": "YYYY-MM-DD" }
+const detailCache = {};
+const detailsFor = (cat, name) => {
+  if (!(cat in detailCache)) {
+    try {
+      detailCache[cat] = JSON.parse(readFileSync(new URL(`../data/details/${cat}.json`, import.meta.url), "utf8"));
+    } catch (e) {
+      if (e.code !== "ENOENT") throw e;
+      detailCache[cat] = {};
+    }
+  }
+  return detailCache[cat][name] || null;
+};
+// Each category gets its own page shape, so a golf course does not read like a museum.
+const DETAIL_SHAPE = {
+  "golf": { facts: "The scorecard", compare: "Other courses near here", order: ["stats", "story", "facts", "hours", "gtk"], look: "tiles" },
+  "mini-golf": { facts: "The course at a glance", compare: "Other mini golf near here", order: ["facts", "hours", "story", "stats", "gtk"], look: "chips" },
+  "live-shows": { facts: "Show details", compare: "Other shows and screens near here", order: ["story", "stats", "facts", "hours", "gtk"], look: "lined" },
+  "historic-cultural": { facts: "Visitor details", compare: "More history near here", order: ["story", "gtk", "facts", "hours", "stats"], look: "lined" },
+  "nature-eco": { facts: "Trip details", compare: "Other ways to get outside near here", order: ["story", "gtk", "stats", "facts", "hours"], look: "lined" },
+  "beaches": { facts: "Beach basics", compare: "Other beaches", order: ["gtk", "story", "facts", "hours", "stats"], look: "chips" },
+  "fishing": { facts: "Before you cast", compare: "Other fishing near here", order: ["stats", "facts", "hours", "story", "gtk"], look: "tiles" },
+  "thrill-action": { facts: "Ride and booking details", compare: "Other thrills near here", order: ["stats", "story", "gtk", "facts", "hours"], look: "tiles" },
+  "family-indoor": { facts: "Good for", compare: "Other indoor fun near here", order: ["hours", "story", "facts", "stats", "gtk"], look: "chips" },
+  "breweries-wineries": { facts: "On tap and on site", compare: "Other pours near here", order: ["facts", "story", "hours", "stats", "gtk"], look: "chips" },
+  "nightlife": { facts: "What the night is like", compare: "Other nights out near here", order: ["hours", "facts", "story", "stats", "gtk"], look: "chips" },
+};
 const milesBetween = (a, b) => {
   const R = 3958.8, rad = (d) => (d * Math.PI) / 180;
   const dLat = rad(b.lat - a.lat), dLon = rad(b.lon - a.lon);
@@ -1197,30 +1225,35 @@ async function buildDetail(cat, item) {
       return shown ? `<div><dt>${esc(d.label)}</dt><dd>${shown}</dd></div>` : "";
     })
     .join("");
-  const nearby = cat.items.filter((i) => i.area === item.area && i.id !== item.id).slice(0, 4);
-  const nearbyHtml = nearby.length
-    ? `<section class="nearby">
-  <h2>More ${esc(cat.title.toLowerCase())} in ${esc(item.area)}</h2>
-  <ul>${nearby.map((n) => `<li><a href="/${cat.slug}/${n.slug}/">${esc(n.name)}</a>${n.subtitle ? `<span>${esc(n.subtitle)}</span>` : ""}</li>`).join("")}</ul>
-</section>`
-    : "";
-
   const introFirst = ([].concat(areaIntros[item.area] || [""])[0]).split(/(?<=\.)\s/)[0] || "";
   const hashN = [...item.name].reduce((h, c) => (h * 31 + c.charCodeAt(0)) >>> 0, 7);
   const others = allItems.filter((r) => r.c.slug !== cat.slug && r.i.area === item.area);
   const around = others.length ? Array.from({ length: Math.min(4, others.length) }, (_, k) => others[(hashN + k * 7) % others.length]).filter((r, k, a) => a.findIndex((q) => q.i.id === r.i.id) === k) : [];
   const here = geo[item.name];
+  const shape = DETAIL_SHAPE[cat.slug] || { facts: "Details", compare: "Similar places near here", order: ["story", "stats", "facts", "hours", "gtk"], look: "lined" };
+  const rivals = cat.items
+    .filter((i) => i.id !== item.id && i.name !== item.name)
+    .map((i) => ({ i, d: here && geo[i.name] ? milesBetween(here, geo[i.name]) : i.area === item.area ? 50 : 999 }))
+    .filter((x) => x.d < 999)
+    .sort((a, b) => a.d - b.d)
+    .slice(0, 4);
+  const cell = (i) => `<td>${esc(i.price || priceWords[i.priceLevel] || "Not posted")}</td>`;
+  const compareHtml = rivals.length >= 2
+    ? `<section class="rivals"><h2>${esc(shape.compare)}</h2><div class="rivals-scroll"><table><thead><tr><th scope="col">Place</th><th scope="col">How far</th><th scope="col">Posted price</th></tr></thead><tbody>${rivals
+        .map(({ i, d }) => `<tr><th scope="row"><a href="/${cat.slug}/${i.slug}/">${esc(i.name)}</a></th><td>${d < 50 ? (d < 0.1 ? "next door" : `${d.toFixed(1)} mi`) : esc(i.area)}</td>${cell(i)}</tr>`)
+        .join("")}</tbody></table></div><p class="foot-small">Distances are straight lines from address data &copy; <a href="https://www.openstreetmap.org/copyright" rel="noopener">OpenStreetMap contributors</a>.</p></section>`
+    : "";
   const close = here
     ? allItems
         .filter((r) => r.i.id !== item.id && r.i.name !== item.name && geo[r.i.name])
         .map((r) => ({ r, d: milesBetween(here, geo[r.i.name]) }))
-        .filter((x) => x.d > 0.02 && x.d <= 6)
+        .filter((x) => x.r.c.slug !== cat.slug && x.d > 0.02 && x.d <= 6)
         .sort((a, b) => a.d - b.d)
         .filter((x, k, arr) => arr.findIndex((y) => y.r.i.name === x.r.i.name) === k)
         .slice(0, 5)
     : [];
   const closeHtml = close.length >= 3
-    ? `<section class="nearby"><h2>Close by</h2><ul>${close.map(({ r, d }) => `<li><a href="/${r.c.slug}/${r.i.slug}/">${esc(r.i.name)}</a><span>${d < 0.1 ? "steps away" : d.toFixed(1) + " mi"} &middot; ${esc(r.i.subtitle || r.c.title)}</span></li>`).join("")}</ul><p class="foot-small">Straight-line distances from address data &copy; <a href="https://www.openstreetmap.org/copyright" rel="noopener">OpenStreetMap contributors</a>. Driving time is longer; check directions.</p></section>`
+    ? `<section class="nearby"><h2>Walk or drive next</h2><ul>${close.map(({ r, d }) => `<li><a href="/${r.c.slug}/${r.i.slug}/">${esc(r.i.name)}</a><span>${d < 0.1 ? "steps away" : d.toFixed(1) + " mi"} &middot; ${esc(r.i.subtitle || r.c.title)}</span></li>`).join("")}</ul><p class="foot-small">Straight-line distances from address data &copy; <a href="https://www.openstreetmap.org/copyright" rel="noopener">OpenStreetMap contributors</a>. Driving time is longer; check directions.</p></section>`
     : "";
   const aroundHtml = closeHtml || (around.length
     ? `<section class="nearby"><h2>Also in ${esc(areaLabel(item.area))}</h2><ul>${around.map((r) => `<li><a href="/${r.c.slug}/${r.i.slug}/">${esc(r.i.name)}</a><span>${esc(r.i.subtitle || r.c.title)}</span></li>`).join("")}</ul><p class="foot-small"><a href="/areas/${slugify(item.area)}/">All of ${esc(areaLabel(item.area))}</a></p></section>`
@@ -1239,9 +1272,16 @@ async function buildDetail(cat, item) {
   const featuredHtml = featuredIn.length
     ? `<section class="featured-in"><h2>Featured in our guides</h2><ul class="hub-list">${featuredIn.slice(0, 3).map((p) => `<li><a href="/plan/${p.slug}/"><strong>${esc(p.title)}</strong><span>${esc(p.summary || "")}</span></a></li>`).join("")}</ul></section>`
     : "";
-  const visitHtml = item.area
-    ? `<section class="visit"><p class="foot-small"><a href="/areas/${slugify(item.area)}/">More in ${esc(areaLabel(item.area))}</a> &middot; <a href="/plan/getting-around/">Getting around</a> &middot; <a href="/plan/when-to-visit/">When to visit</a></p></section>`
-    : "";
+  const extra = detailsFor(cat.slug, item.name);
+  const factRows = `${item.address ? `<div><dt>Address</dt><dd>${esc(item.address)}</dd></div>` : ""}${item.phone ? `<div><dt>Phone</dt><dd><a href="${telHref(item.phone)}">${esc(item.phone)}</a></dd></div>` : ""}${item.price || item.priceLevel ? `<div><dt>Price</dt><dd>${esc(item.price || priceWords[item.priceLevel] || "")}${item.price && item.priceLevel ? ` <span class="price-level">${esc(item.priceLevel)}</span>` : ""}</dd></div>` : ""}${facts}`;
+  const blocks = {
+    stats: extra?.stats?.length ? `<dl class="stat-tiles">${extra.stats.map(([k, v]) => `<div><dt>${esc(k)}</dt><dd>${esc(v)}</dd></div>`).join("")}</dl>` : "",
+    story: (extra?.sections || []).map((x) => `<section class="story"><h2>${esc(x.h)}</h2>${(x.p || []).map((t) => `<p>${esc(t)}</p>`).join("")}${x.list ? `<ul>${x.list.map((t) => `<li>${esc(t)}</li>`).join("")}</ul>` : ""}</section>`).join("") +
+      (extra?.source ? `<p class="foot-small">Written from <a href="${esc(extra.source)}" target="_blank" rel="noopener">${esc(new URL(extra.source).hostname.replace(/^www\./, ""))}</a>${extra.checked ? `, read ${esc(fmtDate(extra.checked))}` : ""}.</p>` : ""),
+    facts: factRows ? `<section class="fact-block"><h2>${esc(shape.facts)}</h2><dl class="facts facts-${shape.look}">${factRows}</dl></section>` : "",
+    hours: hoursBlock,
+    gtk: item.goodToKnow.length ? `<section class="gtk"><h2>Good to know</h2><ul class="gtk-list">${item.goodToKnow.map((g) => `<li>${esc(g)}</li>`).join("")}</ul></section>` : "",
+  };
 
   const hero = `
 <section class="detail-band">
@@ -1256,35 +1296,28 @@ async function buildDetail(cat, item) {
   </header>
 </section>`;
   const body = `
-<article class="detail">
+<article class="detail detail--${cat.slug}">
   <figure class="detail-media" data-area="${esc(item.area)}">
     ${photoOrPlate(item, "hero", cat)}
     ${item.photo && item.photoCredit ? `<figcaption>${item.photoPage ? `<a href="${esc(item.photoPage)}" rel="noopener">${esc(item.photoCredit)}</a>` : esc(item.photoCredit)}</figcaption>` : ""}
   </figure>
   <div class="detail-body">
     <p class="detail-desc">${esc(item.description)}</p>
-    <dl class="facts">
-      ${item.address ? `<div><dt>Address</dt><dd>${esc(item.address)}</dd></div>` : ""}
-      ${item.phone ? `<div><dt>Phone</dt><dd><a href="${telHref(item.phone)}">${esc(item.phone)}</a></dd></div>` : ""}
-      ${item.price || item.priceLevel ? `<div><dt>Price</dt><dd>${esc(item.price || priceWords[item.priceLevel] || "")}${item.price && item.priceLevel ? ` <span class="price-level">${esc(item.priceLevel)}</span>` : ""}</dd></div>` : ""}
-      ${facts}
-    </dl>
     ${config.placesApiKey && placeIds[item.name] ? `<p class="g-rating" hidden data-pid="${esc(placeIds[item.name])}" data-key="${esc(config.placesApiKey)}"></p><script src="/assets/ratings.js" defer></script>` : ""}
-    ${socialHtml}
     ${conditionsHtml}
-    ${hoursBlock}
-    ${featuredHtml}
-    ${visitHtml}
-    ${item.goodToKnow.length ? `<section class="gtk"><h2>Good to know</h2><ul class="gtk-list">${item.goodToKnow.map((g) => `<li>${esc(g)}</li>`).join("")}</ul></section>` : ""}
+    ${shape.order.map((k) => blocks[k]).join("\n    ")}
     ${item.detailsChecked || item.detailsSource ? `<p class="checked">${item.week || item.price ? "Hours and prices" : "Details"}${item.detailsChecked ?` checked ${esc(fmtDate(item.detailsChecked))}` : ""}${item.detailsSource ? ` from <a href="${esc(item.detailsSource)}" target="_blank" rel="noopener">${esc(new URL(item.detailsSource).hostname.replace(/^www\./, ""))}</a>` : ""}. They can change, so check before you go.</p>` : ""}
+    ${socialHtml}
+    ${featuredHtml}
   </div>
   <aside class="detail-map" aria-label="Where it is on the Grand Strand">
-    ${coastline({ highlight: item.area, linkBase: "/areas/", id: "coast-detail" }).replace(/href="\/areas\/\?area=([a-z0-9-]+)"/g, 'href="/areas/$1/"')}
+    ${geo[item.name] ? "" : coastline({ highlight: item.area, linkBase: "/areas/", id: "coast-detail" }).replace(/href="\/areas\/\?area=([a-z0-9-]+)"/g, 'href="/areas/$1/"')}
     ${geo[item.name] ? `<div class="osm-map" role="img" aria-label="Map showing the location of ${esc(item.name)}" data-lat="${geo[item.name].lat}" data-lon="${geo[item.name].lon}" data-name="${esc(item.name)}"></div>
     <p class="foot-small">Approximate pin from the street address. <a href="/map/">See all places on one map</a>.</p>
+    ${item.area ? `<p class="foot-small"><a href="/areas/${slugify(item.area)}/">More in ${esc(areaLabel(item.area))}</a></p>` : ""}
     ${LEAFLET_TAGS}` : ""}
   </aside>
-  ${nearbyHtml}
+  ${compareHtml}
   ${aroundHtml}
 </article>`;
 
@@ -1311,7 +1344,7 @@ async function buildDetail(cat, item) {
   if (item.week) ld.openingHoursSpecification = openingSpec(item.week);
   if (item.priceLevel && item.priceLevel !== "Free") ld.priceRange = item.priceLevel;
   if (item.priceLevel === "Free") ld.isAccessibleForFree = true;
-  else ld.image = `${origin}/art/${cat.slug}/${item.slug}.svg`;
+  if (!item.photo) ld.image = `${origin}/art/${cat.slug}/${item.slug}.svg`;
   if (item.maps) ld.hasMap = item.maps;
   if (geo[item.name]) ld.geo = { "@type": "GeoCoordinates", latitude: geo[item.name].lat, longitude: geo[item.name].lon };
   ld.containedInPlace = { "@type": "Place", name: item.area ? `${item.area}, SC` : "Grand Strand, SC" };
