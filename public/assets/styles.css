@@ -532,3 +532,15 @@ body.themed .hero-wrap { --band-mid: color-mix(in srgb, var(--band-a) 45%, var(-
   .compare th[scope="row"], .compare td { display: block; width: auto; border: 0; padding: .15rem .7rem; white-space: normal; }
   .compare td:last-child::before { content: "Checked "; }
 }
+
+/* Plan my day */
+.plan-form { display: grid; grid-template-columns: repeat(auto-fit, minmax(13rem, 1fr)); gap: 1rem; margin: 1.5rem 0; align-items: end; }
+.plan-form label { display: grid; gap: .35rem; font-weight: 700; }
+.plan-form select, .plan-form input[type="date"] { font: inherit; font-weight: 400; min-height: 46px; padding: .5rem .7rem; border: 2px solid var(--line); border-radius: 10px; background: var(--white); color: var(--ink); }
+.plan-form label.plan-check { display: flex; align-items: center; gap: .6rem; min-height: 46px; }
+.plan-check input { width: 1.25rem; height: 1.25rem; }
+.plan-list { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr)); gap: 1rem; }
+.plan-card { background: var(--white); border: 1px solid var(--line); border-top: 5px solid var(--sun); border-radius: 14px; padding: 1.1rem; box-shadow: var(--shadow); }
+.plan-card p { margin: .4rem 0; }
+.plan-name { font-family: var(--display); font-size: 1.35rem; font-weight: 800; line-height: 1.15; }
+.plan-meta { color: var(--ink-soft); }

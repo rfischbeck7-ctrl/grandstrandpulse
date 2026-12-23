@@ -21,6 +21,8 @@ export default {
   adsensePublisherId: "ca-pub-6449115884515319",
   // Hand-written combination guides (content/combo-guides.mjs). Keep false until AdSense approves.
   showComboGuides: false,
+  // Keep listings with no hours or price out of Google until AdSense approves. Set false to bring them all back.
+  hideThinListings: true,
   // Shown in the footer for corrections. Leave empty to hide.
   contactEmail: "contact@myrtlebeachcompass.com",
 

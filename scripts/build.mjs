@@ -200,6 +200,14 @@ for (const cat of config.categories) {
   categories.push({ ...cat, items });
 }
 
+// A listing with no hours, price or useful hours note is kept off Google (noindex, not in the sitemap, no ad code)
+// until the business posts details or AdSense approves. Turn off with hideThinListings in site.config.mjs.
+const isThin = (cat, item) =>
+  config.hideThinListings === true &&
+  cat.slug !== "beaches" &&
+  !item.week && !item.price && !item.priceLevel &&
+  !/\d\s?[AP]M|open (daily|year-round)/i.test(item.hoursNote);
+
 // Version stamps so browsers fetch a fresh stylesheet/script after every change (no stale cached CSS).
 const assetVersion = async (rel) =>
   (await import("node:crypto")).createHash("sha1").update(await fs.readFile(path.join(root, "public", rel))).digest("hex").slice(0, 10);
@@ -252,7 +260,7 @@ ${hero ? `<div class="hero-wrap${heroClass ? " " + heroClass : ""}">` : ""}<head
     <svg class="brand-mark" viewBox="0 0 28 28" aria-hidden="true"><circle cx="14" cy="14" r="12" fill="none" stroke="currentColor" stroke-width="2.5"/><g transform="rotate(40 14 14)"><path d="M14 4.5 17.4 14H10.6Z" fill="#ffc93c" stroke="#0f3346" stroke-width="1.2" stroke-linejoin="round"/><path d="M10.6 14H17.4L14 23.5Z" fill="#0f3346"/></g></svg>
     <span>${esc(config.siteName)}</span>
   </a>
-  <nav class="site-nav" aria-label="Categories"><div class="site-nav-inner">${nav}<a class="nav-search" href="/search/"${active === "search" ? ' aria-current="page"' : ""}>Search</a></div></nav>
+  <nav class="site-nav" aria-label="Categories"><div class="site-nav-inner">${nav}<a href="/plan-my-day/"${active === "plan-my-day" ? ' aria-current="page"' : ""}>Plan my day</a><a class="nav-search" href="/search/"${active === "search" ? ' aria-current="page"' : ""}>Search</a></div></nav>
 </header>
 ${hero ? hero + "</div>" : ""}
 <main id="main">
@@ -709,7 +717,7 @@ ${coastline({ linkBase: "/areas/", id: "coast-areas" }).replace(/href="\/areas\/
     simplePage("Plan your trip", "Planning pages for visiting the Grand Strand: when to go, how to get around and where to park.", "/plan/",
       `<h1>Plan your trip</h1>
 <p>Practical notes for visiting Myrtle Beach and the Grand Strand, drawn from official city and visitor-bureau pages.</p>
-<ul class="hub-list"><li><a href="/conditions/"><strong>Tides and forecast</strong><span>Live tide times, water temperature and the weather forecast</span></a></li><li><a href="/plan/when-to-visit/"><strong>When to visit</strong><span>Seasons, crowds and what's open</span></a></li><li><a href="/plan/getting-around/"><strong>Getting around and parking</strong><span>Roads, buses and beach parking</span></a></li><li><a href="/compare/"><strong>Compare prices</strong><span>Mini golf, rainy days, water tours and attractions</span></a></li>${planPages.map((p) => `<li><a href="/plan/${p.slug}/"><strong>${esc(p.title)}</strong><span>${esc(p.summary || "")}</span></a></li>`).join("")}</ul>`)
+<ul class="hub-list"><li><a href="/plan-my-day/"><strong>Plan my day</strong><span>A morning, afternoon and evening picked for your area and date</span></a></li><li><a href="/conditions/"><strong>Tides and forecast</strong><span>Live tide times, water temperature and the weather forecast</span></a></li><li><a href="/plan/when-to-visit/"><strong>When to visit</strong><span>Seasons, crowds and what's open</span></a></li><li><a href="/plan/getting-around/"><strong>Getting around and parking</strong><span>Roads, buses and beach parking</span></a></li><li><a href="/compare/"><strong>Compare prices</strong><span>Mini golf, rainy days, water tours and attractions</span></a></li>${planPages.map((p) => `<li><a href="/plan/${p.slug}/"><strong>${esc(p.title)}</strong><span>${esc(p.summary || "")}</span></a></li>`).join("")}</ul>`)
   );
   for (const p of planPages) {
     const rows = (p.places || []).map((n) => allItems.find((r) => r.i.name === n)).filter(Boolean);
@@ -850,6 +858,52 @@ ${config.placesApiKey ? `<h2>Google ratings</h2>
 <p>This site is a guide for families and isn't directed at collecting information from children.</p>`)
   );
   {
+    const planJsV = await assetVersion("assets/plan.js");
+    const indoorOf = (c, i) => {
+      const tag = String(asList(i.raw["Indoor / Outdoor"]).join(" "));
+      if (tag) return /indoor/i.test(tag) ? "in" : "out";
+      if (/\b(tour|tours|cruise|cruises|pier|garden|gardens|park|zoo)\b/i.test(i.name)) return "out";
+      if (["family-indoor", "live-shows", "historic-cultural", "nightlife", "breweries-wineries"].includes(c.slug)) return "in";
+      return /wonderworks|trampoline|indoor/i.test(i.name) ? "in" : "out";
+    };
+    const areas = {};
+    for (const a of areaNames) {
+      const at = allItems.filter(({ i }) => i.area === a && geo[i.name]).map(({ i }) => geo[i.name]);
+      if (at.length) areas[a] = [at.reduce((s, p) => s + p.lat, 0) / at.length, at.reduce((s, p) => s + p.lon, 0) / at.length];
+    }
+    const items = allItems.map(({ c, i }) => ({ n: i.name, u: `/${c.slug}/${i.slug}/`, c: c.slug, t: c.title, a: i.area, ll: geo[i.name] ? [geo[i.name].lat, geo[i.name].lon] : null, w: i.week, p: c.slug === "beaches" ? "Free" : i.priceLevel, price: i.price, note: i.hoursNote, io: indoorOf(c, i) }));
+    await write("plan-data.json", JSON.stringify({ areas, items }));
+    const pick = (name, label, opts, chosen) => `<label>${label}<select name="${name}">${opts.map(([v, t]) => `<option value="${esc(v)}"${v === chosen ? " selected" : ""}>${esc(t)}</option>`).join("")}</select></label>`;
+    await write(
+      "plan-my-day/index.html",
+      layout({
+        title: `Plan my day in Myrtle Beach | ${config.siteName}`,
+        description: "Pick where you are staying, the date and your budget, and get a morning, afternoon and evening on the Grand Strand from places that are open.",
+        canonical: "/plan-my-day/",
+        active: "plan-my-day",
+        body: `<section class="page-text">
+<h1>Plan my day</h1>
+<p>Tell us where you are staying and when. We pick a morning, an afternoon and an evening from the ${allItems.length} places in this guide, keeping the stops close together and skipping places whose posted hours say they are closed. Swap any stop you don't like.</p>
+<form id="plan-form" class="plan-form">
+${pick("area", "Staying near", Object.keys(areas).map((a) => [a, a]), "Central Myrtle")}
+<label>Date<input type="date" name="date" required></label>
+${pick("who", "Who's going", [["family", "Family with kids"], ["adults", "Adults only"]], "family")}
+${pick("budget", "Budget per person", [["any", "Any budget"], ["mid", "Up to about $40"], ["low", "Up to about $15"], ["free", "Free only"]], "any")}
+<label class="plan-check"><input type="checkbox" name="rain"> Rainy day (indoor places only)</label>
+<button type="submit" class="btn btn-go">Make my plan</button>
+</form>
+<div id="plan-out" aria-live="polite"></div>
+<noscript><p>The planner needs JavaScript. You can browse by <a href="/areas/">area</a> instead.</p></noscript>
+<h2>How the picks work</h2>
+<p>The first stop is chosen from places near the middle of the area you picked. Each later stop is chosen from places near the one before it, so you spend less of the day on Highway 17. Distances are straight lines between street addresses, so the drive is usually longer, especially over the Waterway or in summer traffic.</p>
+<p>Hours come from what each business posts, and are checked against the weekday you chose. Holidays, weather and the off-season change them, so look at the business's own site or call before a long drive. A budget setting only shows places that publish a price, which leaves some good ones out. Picking "Any budget" includes them all.</p>
+<p>Nobody pays to be picked. The planner chooses at random among nearby places that fit.</p>
+</section>
+<script defer src="/assets/plan.js?v=${planJsV}"></script>`,
+      })
+    );
+  }
+  {
     const pts = allItems
       .filter(({ c, i }) => c.slug !== "beaches" && geo[i.name])
       .map(({ c, i }) => ({ n: i.name, u: `/${c.slug}/${i.slug}/`, c: c.slug, col: c.theme.a, t: `${c.title}${i.area ? " · " + i.area : ""}`, lat: geo[i.name].lat, lon: geo[i.name].lon }));
@@ -943,7 +997,7 @@ async function buildHome() {
   <div class="hero-text">
     <h1>Sixty miles of beach. <em>Here's what to do</em> between swims.</h1>
     <p>A local guide to the Grand Strand, from Little River down to Georgetown.</p>
-    <a class="btn btn-go" href="#categories">Browse ${total} places</a>
+    <a class="btn btn-go" href="/plan-my-day/">Plan my day</a> <a class="btn" href="#categories">Browse ${total} places</a>
   </div>
   <div class="hero-map"><p class="map-hint">Tap a city to see what's there.</p>
   ${coastline({ counts: areaTotals, linkBase: "/areas/", id: "coast-home" }).replace(/href="\/areas\/\?area=([a-z0-9-]+)"/g, 'href="/areas/$1/"')}</div>
@@ -1251,6 +1305,7 @@ async function buildDetail(cat, item) {
       ),
       description: detailDescription(cat, item),
       canonical: `/${cat.slug}/${item.slug}/`,
+      noindex: isThin(cat, item),
       body,
       hero,
       heroClass: "hero-detail",
@@ -1263,7 +1318,7 @@ async function buildDetail(cat, item) {
 
 let compareUrls = [];
 async function buildExtras() {
-  const urls = ["/", "/areas/", "/guides/", "/plan/", ...compareUrls, "/plan/when-to-visit/", "/plan/getting-around/", ...planPages.map((p) => `/plan/${p.slug}/`), "/about/", "/editorial-policy/", "/contact/", "/add-your-business/", "/privacy/", "/terms/", "/conditions/", "/map/", ...areaNames.filter((a) => allItems.some((r) => r.i.area === a)).map((a) => `/areas/${slugify(a)}/`), ...guides.filter((g) => allItems.some((r) => g.test(r.c, r.i))).map((g) => `/guides/${g.slug}/`), ...categories.flatMap((c) => [`/${c.slug}/`, ...c.items.map((i) => `/${c.slug}/${i.slug}/`)])];
+  const urls = ["/", "/areas/", "/guides/", "/plan/", ...compareUrls, "/plan/when-to-visit/", "/plan/getting-around/", ...planPages.map((p) => `/plan/${p.slug}/`), "/about/", "/editorial-policy/", "/contact/", "/add-your-business/", "/privacy/", "/terms/", "/conditions/", "/map/", "/plan-my-day/", ...areaNames.filter((a) => allItems.some((r) => r.i.area === a)).map((a) => `/areas/${slugify(a)}/`), ...guides.filter((g) => allItems.some((r) => g.test(r.c, r.i))).map((g) => `/guides/${g.slug}/`), ...categories.flatMap((c) => [`/${c.slug}/`, ...c.items.filter((i) => !isThin(c, i)).map((i) => `/${c.slug}/${i.slug}/`)])];
   await write(
     "sitemap.xml",
     `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls
