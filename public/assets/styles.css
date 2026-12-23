@@ -569,3 +569,26 @@ body.themed .hero-wrap { --band-mid: color-mix(in srgb, var(--band-a) 45%, var(-
 .detail--historic-cultural .story h2, .detail--nature-eco .story h2 { border-left: 4px solid currentColor; padding-left: .6rem; }
 .detail--golf .stat-tiles div, .detail--fishing .stat-tiles div { text-align: center; }
 .detail--beaches .gtk, .detail--historic-cultural .gtk { background: rgba(127, 127, 127, .08); border-radius: 14px; padding: 1rem 1.2rem; }
+
+/* "What a day costs" */
+.plan-form input[type="number"], .plan-form input[type="text"] { font: inherit; font-weight: 400; min-height: 46px; padding: .5rem .7rem; border: 2px solid var(--line); border-radius: 10px; background: var(--white); color: var(--ink); min-width: 0; }
+.cost-total { background: var(--white); border: 2px solid var(--line); border-radius: 14px; padding: .9rem 1rem; margin-bottom: 1.25rem; }
+.cost-total p { margin: 0; }
+.cost-total ul { list-style: none; margin: .6rem 0 0; padding: 0; }
+.cost-total li { border-top: 1px solid var(--line); padding: .45rem 0; }
+.cost-total li span { display: block; font-size: .85rem; color: var(--ink-soft); }
+.cost-sum { font-size: 1.9rem; font-weight: 800; }
+.cost-sum span { font-size: 1rem; font-weight: 400; color: var(--ink-soft); }
+.cost-group { border: 1px solid var(--line); border-radius: 12px; margin: 0 0 1rem; padding: .5rem .9rem .8rem; background: var(--white); display: grid; grid-template-columns: repeat(auto-fill, minmax(min(16rem, 100%), 1fr)); gap: .2rem 1rem; }
+.cost-group legend { font-weight: 800; padding: 0 .3rem; }
+.cost-group label { display: flex; gap: .6rem; align-items: flex-start; min-height: 44px; padding: .3rem 0; }
+.cost-group input { width: 1.2rem; height: 1.2rem; flex: none; margin-top: .15rem; }
+.cost-group small { display: block; color: var(--ink-soft); }
+
+/* Events */
+.event { background: var(--white); border: 1px solid var(--line); border-radius: 14px; padding: 1rem 1.1rem; margin: 0 0 1rem; }
+.event h3 { margin: 0 0 .5rem; }
+.event dl { display: grid; grid-template-columns: auto 1fr; gap: .2rem .8rem; margin: 0 0 .6rem; }
+.event dt { font-weight: 700; }
+.event dd { margin: 0; }
+.event-links { font-size: .9rem; margin-bottom: 0; }

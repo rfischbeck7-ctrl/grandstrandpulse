@@ -7,6 +7,8 @@ import config from "../site.config.mjs";
 import comboGuides from "../content/combo-guides.mjs";
 import { artSvg } from "./art.mjs";
 import { buildCompare } from "./compare.mjs";
+import { buildDayCost } from "./costs.mjs";
+import { buildEvents, upcomingEvents } from "./events.mjs";
 import { tileSvg } from "./tile.mjs";
 import { parseHours, weekRows, openingSpec } from "./hours.mjs";
 
@@ -317,7 +319,7 @@ ${hero ? `<div class="hero-wrap${heroClass ? " " + heroClass : ""}">` : ""}<head
     <svg class="brand-mark" viewBox="0 0 28 28" aria-hidden="true"><circle cx="14" cy="14" r="12" fill="none" stroke="currentColor" stroke-width="2.5"/><g transform="rotate(40 14 14)"><path d="M14 4.5 17.4 14H10.6Z" fill="#ffc93c" stroke="#0f3346" stroke-width="1.2" stroke-linejoin="round"/><path d="M10.6 14H17.4L14 23.5Z" fill="#0f3346"/></g></svg>
     <span>${esc(config.siteName)}</span>
   </a>
-  <nav class="site-nav" aria-label="Categories"><div class="site-nav-inner">${nav}<a href="/plan-my-day/"${active === "plan-my-day" ? ' aria-current="page"' : ""}>Plan my day</a><a class="nav-search" href="/search/"${active === "search" ? ' aria-current="page"' : ""}>Search</a></div></nav>
+  <nav class="site-nav" aria-label="Categories"><div class="site-nav-inner">${nav}<a href="/plan-my-day/"${active === "plan-my-day" ? ' aria-current="page"' : ""}>Plan my day</a><a href="/day-cost/">Costs</a><a href="/events/"${active === "events" ? ' aria-current="page"' : ""}>Events</a><a class="nav-search" href="/search/"${active === "search" ? ' aria-current="page"' : ""}>Search</a></div></nav>
 </header>
 ${hero ? hero + "</div>" : ""}
 <main id="main">
@@ -774,7 +776,7 @@ ${coastline({ linkBase: "/areas/", id: "coast-areas" }).replace(/href="\/areas\/
     simplePage("Plan your trip", "Planning pages for visiting the Grand Strand: when to go, how to get around and where to park.", "/plan/",
       `<h1>Plan your trip</h1>
 <p>Practical notes for visiting Myrtle Beach and the Grand Strand, drawn from official city and visitor-bureau pages.</p>
-<ul class="hub-list"><li><a href="/plan-my-day/"><strong>Plan my day</strong><span>A morning, afternoon and evening picked for your area and date</span></a></li><li><a href="/conditions/"><strong>Tides and forecast</strong><span>Live tide times, water temperature and the weather forecast</span></a></li><li><a href="/plan/when-to-visit/"><strong>When to visit</strong><span>Seasons, crowds and what's open</span></a></li><li><a href="/plan/getting-around/"><strong>Getting around and parking</strong><span>Roads, buses and beach parking</span></a></li><li><a href="/compare/"><strong>Compare prices</strong><span>Mini golf, rainy days, water tours and attractions</span></a></li>${planPages.map((p) => `<li><a href="/plan/${p.slug}/"><strong>${esc(p.title)}</strong><span>${esc(p.summary || "")}</span></a></li>`).join("")}</ul>`)
+<ul class="hub-list"><li><a href="/plan-my-day/"><strong>Plan my day</strong><span>A morning, afternoon and evening picked for your area and date</span></a></li><li><a href="/conditions/"><strong>Tides and forecast</strong><span>Live tide times, water temperature and the weather forecast</span></a></li><li><a href="/plan/when-to-visit/"><strong>When to visit</strong><span>Seasons, crowds and what's open</span></a></li><li><a href="/plan/getting-around/"><strong>Getting around and parking</strong><span>Roads, buses and beach parking</span></a></li><li><a href="/events/"><strong>What's coming up</strong><span>Holiday lights, festivals, races and baseball</span></a></li><li><a href="/day-cost/"><strong>What a day costs</strong><span>Add up admission for your own group</span></a></li><li><a href="/compare/"><strong>Compare prices</strong><span>Mini golf, rainy days, water tours and attractions</span></a></li>${planPages.map((p) => `<li><a href="/plan/${p.slug}/"><strong>${esc(p.title)}</strong><span>${esc(p.summary || "")}</span></a></li>`).join("")}</ul>`)
   );
   for (const p of planPages) {
     const rows = (p.places || []).map((n) => allItems.find((r) => r.i.name === n)).filter(Boolean);
@@ -1071,6 +1073,28 @@ async function buildHome() {
     .filter((x) => x.n)
     .map(({ a, n }) => `<li><a href="/areas/${slugify(a)}/"><strong>${esc(a)}</strong><span>${n} places</span></a></li>`)
     .join("");
+  const soonest = upcomingEvents().slice(0, 4);
+  const comingUp = soonest.length
+    ? `<section class="home-plan">
+  <h2>Coming up</h2>
+  <ul class="hub-list">${soonest.map((e) => `<li><a href="/events/"><strong>${esc(e.name)}</strong><span>${esc(e.when)} ${esc(e.where)}</span></a></li>`).join("")}</ul>
+  <p class="foot-small"><a href="/events/">All the dates we are tracking</a> · <a href="/day-cost/">What a day costs for your group</a></p>
+</section>`
+    : "";
+  // The six listings whose hours and prices were confirmed most recently, one per category.
+  const seenCat = new Set();
+  const fresh = allItems
+    .filter((r) => r.i.detailsChecked && (r.i.price || r.i.week))
+    .sort((a, b) => String(b.i.detailsChecked).localeCompare(String(a.i.detailsChecked)) || a.i.name.localeCompare(b.i.name))
+    .filter((r) => !seenCat.has(r.c.slug) && seenCat.add(r.c.slug))
+    .slice(0, 6);
+  const recentlyChecked = fresh.length
+    ? `<section class="home-plan">
+  <h2>Recently checked</h2>
+  <p>Listings whose hours or prices we last confirmed with the business's own site.</p>
+  <ul class="hub-list">${fresh.map(({ c, i }) => `<li><a href="/${c.slug}/${i.slug}/"><strong>${esc(i.name)}</strong><span>${esc(areaLabel(i.area))} · checked ${esc(fmtDate(i.detailsChecked))}</span></a></li>`).join("")}</ul>
+</section>`
+    : "";
   const body = `
 <section class="home-search">
   <form action="/search/" method="get" role="search">
@@ -1083,6 +1107,7 @@ async function buildHome() {
   <ul class="cat-grid">${cards}</ul>
 </section>
 ${sceneStrip("home")}
+${comingUp}
 <section class="home-plan home-intro">
   <h2>A local guide to the Grand Strand</h2>
   <p>The Grand Strand is about sixty miles of beach in South Carolina, from Little River in the north to Georgetown in the south, with Myrtle Beach in the middle. This guide gathers ${total} things to do in ${categories.length} categories, from mini golf, golf and boat tours to museums, state parks, live shows and craft breweries. Each page gives directions, hours and prices when the business publishes them, and a short description written for this site.</p>
@@ -1094,6 +1119,7 @@ ${sceneStrip("home")}
   <ul class="hub-list">${planPages.filter((p) => ["three-days-with-kids", "long-weekend-for-two", "rainy-weekend", "friends-weekend", "golf-weekend", "month-by-month"].includes(p.slug)).map((p) => `<li><a href="/plan/${p.slug}/"><strong>${esc(p.title)}</strong><span>${esc(p.summary || "")}</span></a></li>`).join("")}</ul>
   <p class="foot-small"><a href="/plan/">All ${planPages.length + 2} planning pages</a> · <a href="/compare/">Compare prices</a></p>
 </section>
+${recentlyChecked}
 <section class="home-hubs">
   <div><h2>Guides</h2><ul class="hub-list">${guideLinks}</ul></div>
   <div><h2>Browse by area</h2><ul class="hub-list">${areaHub}</ul></div>
@@ -1383,7 +1409,7 @@ async function buildDetail(cat, item) {
 
 let compareUrls = [];
 async function buildExtras() {
-  const urls = ["/", "/areas/", "/guides/", "/plan/", ...compareUrls, "/plan/when-to-visit/", "/plan/getting-around/", ...planPages.map((p) => `/plan/${p.slug}/`), "/about/", "/editorial-policy/", "/contact/", "/add-your-business/", "/privacy/", "/terms/", "/conditions/", "/map/", "/plan-my-day/", ...areaNames.filter((a) => allItems.some((r) => r.i.area === a)).map((a) => `/areas/${slugify(a)}/`), ...guides.filter((g) => allItems.some((r) => g.test(r.c, r.i))).map((g) => `/guides/${g.slug}/`), ...categories.flatMap((c) => [`/${c.slug}/`, ...c.items.filter((i) => !isThin(c, i)).map((i) => `/${c.slug}/${i.slug}/`)])];
+  const urls = ["/", "/areas/", "/guides/", "/plan/", ...compareUrls, "/plan/when-to-visit/", "/plan/getting-around/", ...planPages.map((p) => `/plan/${p.slug}/`), "/about/", "/editorial-policy/", "/contact/", "/add-your-business/", "/privacy/", "/terms/", "/conditions/", "/map/", "/plan-my-day/", "/day-cost/", ...(upcomingEvents().length ? ["/events/"] : []), ...areaNames.filter((a) => allItems.some((r) => r.i.area === a)).map((a) => `/areas/${slugify(a)}/`), ...guides.filter((g) => allItems.some((r) => g.test(r.c, r.i))).map((g) => `/guides/${g.slug}/`), ...categories.flatMap((c) => [`/${c.slug}/`, ...c.items.filter((i) => !isThin(c, i)).map((i) => `/${c.slug}/${i.slug}/`)])];
   await write(
     "sitemap.xml",
     `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls
@@ -1418,6 +1444,8 @@ for (const cat of categories) {
 }
 await buildExtraPages();
 compareUrls = await buildCompare({ categories, areas: areaNames, write, layout, esc, fmtDate, areaLabel, siteName: config.siteName });
+await buildEvents({ allItems, write, layout, esc, siteName: config.siteName });
+await buildDayCost({ allItems, write, layout, esc, areaLabel, siteName: config.siteName, assetVersion });
 await buildExtras();
 const total = categories.reduce((n, c) => n + c.items.length, 0);
 console.log(`Built ${total} listings across ${categories.length} categor${categories.length === 1 ? "y" : "ies"} into dist/`);
