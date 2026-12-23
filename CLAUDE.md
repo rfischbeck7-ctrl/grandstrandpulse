@@ -439,3 +439,4 @@ Read CLAUDE.md first (full project notes). This file is only the state of play a
 - Photo emails: no real replies yet on Dec 23, only auto-replies (Moorland Course back Dec 29, Sky Zone Dec 28) and 2 bounces.
 - Sources that could not be read today (leave alone): Surfside Pier page (bot check), Riddles Escape Room, reddragoncove.com, Fat Harold's, Wheels of Yesteryear.
 - Flickr photos: from a flickr.com tab, fetch `/search/?text=...&license=4,5,8,9,10,11,12` and view each picture; check it is the Myrtle Beach one (Hawaiian Rumble and PopStroke results from other cities turned up).
+- Dec 23 1:51 PM: replied to Susan (Tripster) from phischnetai with the site link. Nothing is waiting on Ryan for her; white-label offer still unanswered.
