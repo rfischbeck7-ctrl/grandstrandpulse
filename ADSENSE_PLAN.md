@@ -58,3 +58,9 @@ No one can guarantee approval. The site is about two months old with 6 Google cl
 3. `node scripts/build.mjs && node scripts/audit.mjs` (0 repeated sentences, 0 broken links), look at one page, commit, `git pull --rebase`, push, check live.
 - Dec 23: Kaminski House website had been taken over by casino posts; link removed. Check again for takeovers monthly. Black Pearl Mini Golf site returned 404 (recheck in a browser).
 - Scheduled: task mbc-adsense-work (Tue/Thu/Sat 1 PM) does the next items; mbc-adsense-jan18-review checks readiness on Jan 18.
+- Dec 23 (fifth batch): 5 more write-ups (Surf the Earth, Myrtle Beach Safari, Fat Harold's, Waites Island, Ripley's Mirror Maze). Outside-link check: 167 sites, no hijacked pages; Little River Fleet, Red Dragon Cove, Riddles, Fat Harold's and jet ski sites open in a browser (they only refuse scripts, so leave the 403 ones). Wheels of Yesteryear still does not load. 18 key live pages at phone width: no overflow, no broken images.
+
+## Waiting on Ryan (nothing here blocks the other work)
+- His own photos of places, if he has any.
+- Tripster's white-label site offer: not accepted or answered.
+- Google sign-in in the built-in browser, only if Search Console asks for it at the next indexing round.
