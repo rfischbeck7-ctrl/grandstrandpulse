@@ -17,5 +17,11 @@
 "OD Arcade & Lounge": {"stats": [["Signature dance", "The Shag"]], "sections": [
 {"h": "Where the dance lives", "p": ["The operator calls this corner of North Myrtle Beach the mecca of the Shag, the smooth partner dance of the Carolina coast. Watching the regulars is half the fun, and nobody will mind if you only tap your feet."]},
 {"h": "Eating between songs", "p": ["The kitchen turns out bar food such as wings, burgers and beer-battered mushrooms, plus lunch plates with southern sides. Come at midday for a quiet meal, or later when you want the floor busy."]}],
-"source": "https://odarcade.com/", "checked": "2026-12-23"}
+"source": "https://odarcade.com/", "checked": "2026-12-23"},
+
+"Fat Harold's Beach Club": {"stats": [["Club of the Year","13 times (CBMA)"],["DJs start","7 pm"]], "sections": [
+{"h":"Learning to shag here","p":["Monday is the lesson night with Charlie and Jackie, and Tuesday has a free State Dance lesson with Mandy and River. Weekends put dancers in both the front and back rooms, so there is space to watch before you join in."]},
+{"h":"Eating","p":["The Shag City Grill inside the club is known for cheeseburgers and bologna sandwiches, with a full bar beside it. It is a short walk from the rest of Main Street in Ocean Drive."]},
+{"h":"When the bands come","p":["Ordinary nights belong to the DJs. Live beach music bands are booked around the big weeks, such as the SOS gatherings, CBMA weekend and New Year's Eve, so check the club calendar if a band matters to you."]}],
+"source": "https://www.fatharolds.com/", "checked": "2026-12-23"}
 }
