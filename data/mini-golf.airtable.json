@@ -80,24 +80,30 @@
    "id": "rec1e0VMDkxoiwt3B",
    "createdTime": "2026-11-05T17:49:51.000Z",
    "fields": {
+    "Price": "$12.99 adults (11+), $10.99 ages 4-10, free for 3 and under; all-day pass $19.99",
     "Ice Cream On-Site": true,
     "Area": "North Myrtle Beach",
+    "Hours": "Sun-Thu 10:00-20:00\nFri-Sat 10:00-22:00",
     "Address": "614 Sea Mountain Hwy, Unit A, North Myrtle Beach, SC 29582",
     "Theme": "Pirates",
-    "Website": "https://www.blackpearlminigolf.com",
+    "Website": "https://blackpearlminigolf.com/north-myrtle-beach/",
     "Short Description": "A family-owned 18-hole pirate course built around a giant ship, with a waterfall and pond, bridges, boulders and a few tricky holes, steps from Cherry Grove. Afterward there is a game room, a candy store and ice cream on site.",
     "Name": "Black Pearl Mini Golf",
     "Phone": "(843) 249-8473",
+    "Price Level": "$",
     "Amenities": [
      "Arcade",
      "Ice Cream"
     ],
     "Arcade On-Site": true,
     "Photo Status": "Needed",
+    "Hours Note": "Closed Dec 24, 25 and 31, 2026 and Jan 1, 2027.",
     "Indoor / Outdoor": "Outdoor",
+    "Details Checked": "2026-12-23",
     "Call Link": "tel:8432498473",
     "Published": true,
-    "Google Maps Link": "https://www.google.com/maps/search/?api=1&query=Black+Pearl+Mini+Golf%2C+614+Sea+Mountain+Hwy%2C+Unit+A%2C+North+Myrtle+Beach%2C+SC+29582"
+    "Google Maps Link": "https://www.google.com/maps/search/?api=1&query=Black+Pearl+Mini+Golf%2C+614+Sea+Mountain+Hwy%2C+Unit+A%2C+North+Myrtle+Beach%2C+SC+29582",
+    "Details Source": "https://blackpearlminigolf.com/north-myrtle-beach/"
    }
   },
   {

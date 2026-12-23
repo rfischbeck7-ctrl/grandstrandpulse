@@ -18,9 +18,9 @@
     "Hours": "Daily 06:00-20:00",
     "Address": "4401 S Kings Hwy, Myrtle Beach, SC 29575",
     "Details Source": "https://southcarolinaparks.com/myrtle-beach",
-    "Hours Note": "Hours shown are for December through February; 6 AM–10 PM March through November. All park trails are closed November through January. Parking is limited; arrive before 10 AM or after 2 PM on busy days.",
+    "Hours Note": "Hours shown are for December through February; 6 AM–10 PM March through November. All park trails are closed November through January. The end of the fishing pier is closed due to damage; the rest is open. Parking is limited; arrive before 10 AM or after 2 PM on busy days.",
     "Price": "$8 adults, $5 SC seniors, $4 ages 6–15, 5 and under free; pier fishing extra",
-    "Details Checked": "2026-12-06",
+    "Details Checked": "2026-12-23",
     "Published": true
    }
   },
@@ -154,9 +154,9 @@
     "Hours": "Daily 06:00-18:00",
     "Address": "16148 Ocean Hwy, Murrells Inlet, SC 29576",
     "Details Source": "https://southcarolinaparks.com/huntington-beach",
-    "Hours Note": "Open until 9 PM during Daylight Saving Time. Parking can fill on weekends; arrive before 10 AM or after 2 PM.",
+    "Hours Note": "Open until 9 PM during Daylight Saving Time. The Nature Center marsh boardwalk is closed for construction. Parking can fill on weekends; arrive before 10 AM or after 2 PM.",
     "Price": "$8 adults, $5 SC seniors, $4 ages 6–15, 5 and under free",
-    "Details Checked": "2026-11-06",
+    "Details Checked": "2026-12-23",
     "Published": true
    }
   },
