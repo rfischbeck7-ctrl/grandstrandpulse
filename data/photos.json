@@ -225,5 +225,122 @@
   "credit": "Photo: Johnsonar2 / Wikimedia Commons, CC BY-SA 3.0",
   "page": "https://commons.wikimedia.org/wiki/File:ThePieratGardenCity.jpg",
   "caption": "The pier seen from the sand"
+ },
+ "Medieval Times": {
+  "src": "https://live.staticflickr.com/834/43282681621_60766dba3f_b.jpg",
+  "w": 1024,
+  "h": 662,
+  "credit": "Photo: Sergiy Galyonkin / Flickr, CC BY-SA 2.0",
+  "page": "https://www.flickr.com/photos/sergesegal/43282681621/",
+  "caption": "Knights in the arena"
+ },
+ "Murrells Inlet MarshWalk": {
+  "src": "https://live.staticflickr.com/171/477518566_72965717a1_b.jpg",
+  "w": 1024,
+  "h": 768,
+  "credit": "Photo: JanMB2 / Flickr, CC BY 2.0",
+  "page": "https://www.flickr.com/photos/ohiomb2lover/477518566/",
+  "caption": "The water beside the MarshWalk (2007)"
+ },
+ "Myrtle Beach Boardwalk": {
+  "src": "https://live.staticflickr.com/928/29788225888_f831e2d36f_b.jpg",
+  "w": 1024,
+  "h": 736,
+  "credit": "Photo: Gerry Dincher / Flickr, CC BY-SA 2.0",
+  "page": "https://www.flickr.com/photos/gerrydincher/29788225888/"
+ },
+ "La Belle Amie Vineyard": {
+  "src": "https://live.staticflickr.com/1813/30340304718_c5939c5423_b.jpg",
+  "w": 1024,
+  "h": 683,
+  "credit": "Photo: Michael Au Photography / Flickr, CC BY 2.0",
+  "page": "https://www.flickr.com/photos/mikndor3/30340304718/",
+  "caption": "The porch at La Belle Amie"
+ },
+ "Surfside Beach Pier": {
+  "src": "https://live.staticflickr.com/1365/4733860493_d5163d8b56_b.jpg",
+  "w": 1024,
+  "h": 683,
+  "credit": "Photo: designsbykari / Flickr, CC BY 2.0",
+  "page": "https://www.flickr.com/photos/designsbykari/4733860493/",
+  "caption": "Under the pier"
+ },
+ "Dead Dog Saloon": {
+  "src": "https://live.staticflickr.com/5220/5500737445_fdc901cfd8_b.jpg",
+  "w": 683,
+  "h": 1024,
+  "credit": "Photo: twbuckner / Flickr, CC BY 2.0",
+  "page": "https://www.flickr.com/photos/twbuckner/5500737445/",
+  "caption": "The sign out front (2011)"
+ },
+ "WonderWorks": {
+  "src": "https://live.staticflickr.com/2925/14413731248_a68e50748f_b.jpg",
+  "w": 964,
+  "h": 750,
+  "credit": "Photo: Forsaken Fotos / Flickr, CC BY 2.0",
+  "page": "https://www.flickr.com/photos/55229469@N07/14413731248/"
+ },
+ "Soar & Explore (WonderWorks)": {
+  "src": "https://live.staticflickr.com/65535/53876148225_c260d54c73_b.jpg",
+  "w": 1024,
+  "h": 693,
+  "credit": "Photo: Sergiy Galyonkin / Flickr, CC BY-SA 2.0",
+  "page": "https://www.flickr.com/photos/sergesegal/53876148225/",
+  "caption": "The WonderWorks building, where Soar & Explore is found"
+ },
+ "Mayday Miniature Golf": {
+  "src": "https://live.staticflickr.com/1355/643735083_16b26f4f06_b.jpg",
+  "w": 1024,
+  "h": 692,
+  "credit": "Photo: timmenzies / Flickr, CC BY-SA 2.0",
+  "page": "https://www.flickr.com/photos/timmenzies/643735083/",
+  "caption": "The crashed plane at Mayday Golf (2007)"
+ },
+ "Jurassic Golf": {
+  "src": "https://live.staticflickr.com/8/11410487_80e462632e_b.jpg",
+  "w": 768,
+  "h": 1024,
+  "credit": "Photo: A.M. Kuchling / Flickr, CC BY 2.0",
+  "page": "https://www.flickr.com/photos/akuchling/11410487/",
+  "caption": "Taken at Jurassic Golf (2005)"
+ },
+ "Captain Hook's Adventure Golf": {
+  "src": "https://live.staticflickr.com/1003/1062494379_c7687802cb_b.jpg",
+  "w": 768,
+  "h": 1024,
+  "credit": "Photo: allygirl520 / Flickr, CC BY 2.0",
+  "page": "https://www.flickr.com/photos/scrapstothefuture/1062494379/",
+  "caption": "Tiger Lily adrift on the course (2007)"
+ },
+ "New South Brewing": {
+  "src": "https://live.staticflickr.com/6218/6304259456_6f62dbf03d_b.jpg",
+  "w": 1024,
+  "h": 768,
+  "credit": "Photo: TheDigitel Myrtle Beach / Flickr, CC BY 2.0",
+  "page": "https://www.flickr.com/photos/thedigitelmyr/6304259456/",
+  "caption": "Tanks and kegs in the brewhouse (2011)"
+ },
+ "Shipwreck Island Adventure Golf": {
+  "src": "https://live.staticflickr.com/9/11410462_36b3de8032_b.jpg",
+  "w": 1024,
+  "h": 768,
+  "credit": "Photo: A.M. Kuchling / Flickr, CC BY 2.0",
+  "page": "https://www.flickr.com/photos/akuchling/11410462/",
+  "caption": "One of the waterfalls (2005)"
+ },
+ "Garden City Beach": {
+  "src": "https://live.staticflickr.com/8473/8131495165_0ea7f97544_b.jpg",
+  "w": 1023,
+  "h": 685,
+  "credit": "Photo: fran.trudeau / Flickr, CC BY-SA 2.0",
+  "page": "https://www.flickr.com/photos/papa-t/8131495165/",
+  "caption": "The Garden City pier at sunrise, with a halo around the sun"
+ },
+ "Strand Theater": {
+  "src": "https://live.staticflickr.com/3953/15528969981_a73d7935b1_c.jpg",
+  "w": 534,
+  "h": 800,
+  "credit": "Photo: dbking / Flickr, CC BY 2.0",
+  "page": "https://www.flickr.com/photos/bootbearwdc/15528969981/"
  }
 }
