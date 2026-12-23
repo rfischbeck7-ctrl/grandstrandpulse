@@ -209,8 +209,10 @@
     "Details Source": "https://pedalpub.com/locations/myrtle-beach-sc/",
     "Area": "Conway",
     "Name": "Pedal Pub Conway",
+    "Price": "Seats $25–$40; private rides from $349",
+    "Price Level": "$$",
     "Hours Note": "Book online; bring a valid ID",
-    "Details Checked": "2026-11-07",
+    "Details Checked": "2026-12-23",
     "Type": "Party bike"
    }
   },
@@ -274,6 +276,7 @@
    "id": "recTBrlw24LawCfE3",
    "createdTime": "2026-11-06T15:11:18.000Z",
    "fields": {
+    "Hours": "Mon-Sat 10:00-16:00\nSun Closed",
     "Website": "https://expresswatersports.com/",
     "Phone": "(843) 357-7777",
     "Address": "4042 Hwy 17 Business, Murrells Inlet, SC 29576",
@@ -282,12 +285,12 @@
     "Details Source": "https://expresswatersports.com/",
     "Area": "Murrells Inlet",
     "Name": "Express Watersports",
-    "Hours Note": "Office open Mon–Sat 10 AM–5 PM. Parasailing and jet skis run on a seasonal schedule; book online.",
+    "Hours Note": "Office hours. Parasailing and jet skis run on a seasonal schedule; book online.",
     "Good to Know": [
      "Tickets sold online",
      "Seasonal"
     ],
-    "Details Checked": "2026-11-06",
+    "Details Checked": "2026-12-23",
     "Type": "Parasailing / jet ski"
    }
   },
@@ -397,15 +400,17 @@
     "Short Description": "A locally owned MarshWalk marina with dolphin and eco tours, sunset and family pirate cruises, holiday fireworks and ghost-story trips, plus head-boat and private fishing charters. Rent pontoon boats, skiffs, kayaks and jet skis, or book a guided jet ski dolphin tour.",
     "Booking Link": "https://fareharbor.com/embeds/book/crazysister/?full-items=yes&ref=https%3A%2F%2Fcrazysistermarina.com&flow=956393",
     "Published": true,
-    "Details Source": "https://crazysistermarina.com/",
+    "Details Source": "https://crazysistermarina.com/fishing/",
     "Area": "Murrells Inlet",
     "Name": "Crazy Sister Marina",
+    "Price": "Fishing trips from about $49",
+    "Price Level": "$$$",
     "Hours Note": "Fishing trips, jet skis and cruises run on a seasonal schedule. Book online or call (843) 651-3676.",
     "Good to Know": [
      "Reservations recommended",
      "Tickets sold online"
     ],
-    "Details Checked": "2026-11-06",
+    "Details Checked": "2026-12-23",
     "Type": "Jet ski / boat rides"
    }
   },
@@ -502,8 +507,12 @@
     "Address": "Harbourgate Marina, 2100 Sea Mountain Hwy, North Myrtle Beach, SC 29582",
     "Short Description": "Guided jet ski dolphin tours of one or two hours, led by experienced guides, most of them private or semi-private. Tours leave from the company's North Myrtle Beach and Myrtle Beach locations, so check the booking page for the departure point. Riders born after July 1, 2008 must complete a boat rental course before operating a jet ski.",
     "Published": true,
+    "Details Source": "https://www.myrtlebeachwatersports.com/north-myrtle-beach/jet-ski-dolphin-watch-tour/",
     "Area": "North Myrtle Beach",
     "Name": "Myrtle Beach Watersports",
+    "Price": "Jet ski dolphin tours from about $125",
+    "Price Level": "$$$",
+    "Details Checked": "2026-12-23",
     "Type": "Jet ski"
    }
   },

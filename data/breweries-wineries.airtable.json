@@ -59,13 +59,16 @@
    "createdTime": "2026-11-06T14:50:44.000Z",
    "fields": {
     "Google Maps Link": "https://www.google.com/maps/search/?api=1&query=La+Belle+Amie+Vineyard%2C+1120+St+Joseph+Rd%2C+Little+River%2C+SC+29566",
+    "Details Checked": "2026-12-23",
     "Address": "1120 St Joseph Rd, Little River, SC 29566",
     "Type": "Winery",
     "Name": "La Belle Amie Vineyard",
     "Vibe": "Little River vineyard",
+    "Hours Note": "December 2026: open Saturdays only, 11 AM–4 PM. Closed in January 2027; hopes to reopen mid-February.",
     "Short Description": "A small vineyard in Little River, a few miles north of the beach and away from the Highway 17 traffic. It is known for muscadine wines sold under the Twisted Sisters label, with tastings among the vines and festivals through the year. Hours are seasonal, so call ahead before you drive out.",
     "Area": "Little River",
     "Published": true,
+    "Details Source": "https://www.labelleamie.com/",
     "Photo Status": "Needed"
    }
   },
@@ -186,7 +189,9 @@
    "id": "recXCoBviVGYSdFr7",
    "createdTime": "2026-11-06T14:50:44.000Z",
    "fields": {
+    "Hours": "Mon 16:00-21:00\nTue Closed\nWed-Fri 16:00-21:00\nSat 12:00-21:00\nSun 12:00-19:00",
     "Google Maps Link": "https://www.google.com/maps/search/?api=1&query=Winyah+Bay+Brewing+Company%2C+932+Front+St%2C+Georgetown%2C+SC+29440",
+    "Details Checked": "2026-12-23",
     "Address": "932 Front St, Georgetown, SC 29440",
     "Type": "Brewery",
     "Name": "Winyah Bay Brewing Company",
@@ -198,6 +203,7 @@
      "Outdoor Space"
     ],
     "Published": true,
+    "Details Source": "https://www.winyahbaybrewing.com/",
     "Website": "https://www.winyahbaybrewing.com/",
     "Photo Status": "Needed"
    }
@@ -304,14 +310,17 @@
    "createdTime": "2026-11-06T14:17:52.000Z",
    "fields": {
     "Google Maps Link": "https://www.google.com/maps/search/?api=1&query=Carolina+Vineyards+Winery%2C+4922+Hwy+17+S%2C+North+Myrtle+Beach%2C+SC+29582",
+    "Details Checked": "2026-12-23",
     "Address": "4720 Hwy 17 S, North Myrtle Beach, SC 29582",
     "Type": "Winery",
     "Name": "Carolina Vineyards Winery",
     "Vibe": "Wine tasting near Barefoot Landing",
+    "Hours Note": "Both locations are open by 11 AM year-round and do not close before 6 PM; seasonal hours run as late as 11 PM.",
     "Phone": "(843) 361-9181",
     "Short Description": "A wine-tasting stop at Barefoot Landing on Highway 17 in North Myrtle Beach, and a sister to Boardwalk Winery and Beach Winery. Stop in for wine tastings and frozen drinks. Call or check the website for current tasting hours before you go.",
     "Area": "North Myrtle Beach",
     "Published": true,
+    "Details Source": "https://carolinavineyards.com/",
     "Website": "http://www.carolinavineyards.com",
     "Photo Status": "Needed"
    }

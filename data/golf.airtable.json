@@ -57,7 +57,7 @@
    "id": "rec23gAtXfCEpIWLJ",
    "createdTime": "2026-11-06T20:17:45.000Z",
    "fields": {
-    "Details Source": "https://www.visitmyrtlebeach.com/listings/barefoot-resort-golf-dye-course",
+    "Details Source": "https://barefootgolf.com/barefoot-golf-courses/dye-course/",
     "Short Description": "Pete Dye's par-72 course at Barefoot Resort is the most challenging of the resort's four, with pitfall bunkers, water hazards and intimidating tee shots that reward smart target choices. Choose the right tees and any level can play. It borders the Carolina Bays and hosts a charity tournament each year the Monday after the Masters.",
     "Published": true,
     "Good to Know": [
@@ -68,7 +68,9 @@
     "Website": "https://barefootgolf.com/barefoot-golf-courses/dye-course/",
     "Area": "North Myrtle Beach",
     "Hours Note": "Kids 16 and under play free with a paying adult in June, July and August.",
-    "Details Checked": "2026-11-06",
+    "Price": "Posted green fees start at $109–$129 through Jan 3, 2027, and $95–$108 Jan 4–Feb 9; spring peak up to $235",
+    "Price Level": "$$$",
+    "Details Checked": "2026-12-23",
     "Type": "Resort course",
     "Phone": "(843) 399-7238"
    }
@@ -77,7 +79,7 @@
    "id": "rec5RMLugSxqdEaCH",
    "createdTime": "2026-11-06T20:17:45.000Z",
    "fields": {
-    "Details Source": "https://www.visitmyrtlebeach.com/listings/true-blue-golf-course",
+    "Details Source": "https://www.truebluegolf.com/",
     "Short Description": "Mike Strantz's Lowcountry design near Pawleys Island plays across rolling terrain with native vegetation, broad fairways and big elevation changes, among live oaks, pines, tidal creeks and salt marsh. It's part of the Waccamaw Golf Trail and ranked by Golf Digest as the top public course in the Myrtle Beach area.",
     "Published": true,
     "Good to Know": [
@@ -88,7 +90,9 @@
     "Website": "https://www.truebluegolf.com/",
     "Area": "Murrells Inlet",
     "Hours Note": "Kids 16 and under play free with a paying adult on summer afternoons.",
-    "Details Checked": "2026-11-06",
+    "Price": "Posted green fees run about $89–$129 by season and time of day; juniors $29 on summer afternoons",
+    "Price Level": "$$$",
+    "Details Checked": "2026-12-23",
     "Type": "Public course",
     "Phone": "(843) 235-0900"
    }
@@ -155,7 +159,7 @@
    "id": "recbxlWUVHMMNHB2b",
    "createdTime": "2026-11-06T20:17:45.000Z",
    "fields": {
-    "Details Source": "https://www.visitmyrtlebeach.com/listings/pine-lakes-country-club",
+    "Details Source": "https://pinelakes.com/",
     "Short Description": "Nicknamed \"The Granddaddy,\" Pine Lakes opened in 1927 as the first golf course in Myrtle Beach. Robert White, the first president of the PGA of America, designed the par-70 layout on rolling land less than half a mile from the ocean. It's known for tough par 4s, and the club also hosts weddings and events.",
     "Published": true,
     "Good to Know": [
@@ -166,9 +170,10 @@
     "Website": "https://pinelakes.com/",
     "Area": "Central Myrtle",
     "Hours Note": "Kids 16 and under play free with a paying adult in June, July and August.",
-    "Details Checked": "2026-11-06",
+    "Details Checked": "2026-12-23",
     "Type": "Public course",
-    "Phone": "(866) 694-2448"
+    "Phone": "(866) 694-2448",
+    "Hours": "Daily 07:00-18:00"
    }
   },
   {
@@ -191,14 +196,15 @@
    "id": "recg54LEKcINRQEiI",
    "createdTime": "2026-11-06T20:17:45.000Z",
    "fields": {
-    "Details Source": "https://www.visitmyrtlebeach.com/listings/arcadian-shores-golf-club",
+    "Details Source": "https://arcadianshoresgolf.com/",
     "Short Description": "A classic Rees Jones design from 1974 in the heart of Myrtle Beach, with a low-country feel of live oaks and well-placed lakes. Elevated greens are guarded by large bunkers, and about 6,800 yards from the back tees will test low handicappers while staying enjoyable from the forward tees.",
     "Published": true,
     "Address": "710 Hilton Road, Myrtle Beach, SC 29572",
     "Name": "Arcadian Shores Golf Club",
     "Website": "https://arcadianshoresgolf.com/",
     "Area": "Central Myrtle",
-    "Details Checked": "2026-11-06",
+    "Hours Note": "Hours follow daylight; in winter the course closes around 4:30 to 5:00 PM. Call the pro shop for tee times.",
+    "Details Checked": "2026-12-23",
     "Type": "Public course",
     "Phone": "(843) 449-5217"
    }
@@ -207,7 +213,7 @@
    "id": "recmQDWrtnjYCZa8P",
    "createdTime": "2026-11-06T20:17:45.000Z",
    "fields": {
-    "Details Source": "https://www.visitmyrtlebeach.com/listings/barefoot-resort-golf-norman-course",
+    "Details Source": "https://barefootgolf.com/barefoot-golf-courses/norman-course/",
     "Short Description": "The only public Greg Norman course on the Grand Strand, with seven holes along the Intracoastal Waterway. It is a par-72 layout of about 7,000 yards with generous fairways, open greens, sandy waste areas and bunkers with sloping white faces. It is described as the most golfer-friendly of Barefoot's four courses, so it suits many skill levels.",
     "Published": true,
     "Good to Know": [
@@ -218,7 +224,9 @@
     "Website": "https://barefootgolf.com/barefoot-golf-courses/norman-course/",
     "Area": "North Myrtle Beach",
     "Hours Note": "Kids 16 and under play free with a paying adult in June, July and August.",
-    "Details Checked": "2026-11-06",
+    "Price": "Posted green fees start at $109–$129 through Jan 3, 2027, and $95–$108 Jan 4–Feb 9; spring peak up to $235",
+    "Price Level": "$$$",
+    "Details Checked": "2026-12-23",
     "Type": "Resort course",
     "Phone": "(843) 390-3200"
    }
@@ -247,7 +255,7 @@
    "id": "recqDKmjnbRL9bTRp",
    "createdTime": "2026-11-06T20:17:45.000Z",
    "fields": {
-    "Details Source": "https://www.visitmyrtlebeach.com/listings/barefoot-resort-golf-love-course",
+    "Details Source": "https://barefootgolf.com/barefoot-golf-courses/love-course/",
     "Short Description": "Davis Love III's par-72 layout is the most balanced of Barefoot Resort's four courses, with generous fairways and sculpted, undulating greens that reward accurate approach shots. The design draws inspiration from Pinehurst No. 2 and stretches just over 7,000 yards from the back tees. Golf Digest has ranked it among Myrtle Beach's best.",
     "Published": true,
     "Good to Know": [
@@ -258,7 +266,9 @@
     "Website": "https://barefootgolf.com/barefoot-golf-courses/love-course/",
     "Area": "North Myrtle Beach",
     "Hours Note": "Kids 16 and under play free with a paying adult in June, July and August.",
-    "Details Checked": "2026-11-06",
+    "Price": "Posted green fees start at $109–$129 through Jan 3, 2027, and $95–$108 Jan 4–Feb 9; spring peak up to $235",
+    "Price Level": "$$$",
+    "Details Checked": "2026-12-23",
     "Type": "Resort course",
     "Phone": "(843) 390-3200"
    }
@@ -283,7 +293,7 @@
    "id": "recu718aoM2HgyGbI",
    "createdTime": "2026-11-06T20:17:45.000Z",
    "fields": {
-    "Details Source": "https://www.visitmyrtlebeach.com/listings/barefoot-resort-golf-fazio-course",
+    "Details Source": "https://barefootgolf.com/barefoot-golf-courses/fazio-course/",
     "Short Description": "Tom Fazio's par-71 course winds past live oaks, longleaf pines, wetlands and lakes, with dramatic elevation changes, steep-faced bunkers and big waste areas. The routing doesn't return to the clubhouse after the ninth, a European-inspired touch, and multiple tee options make it work for every level.",
     "Published": true,
     "Good to Know": [
@@ -294,7 +304,9 @@
     "Website": "https://barefootgolf.com/barefoot-golf-courses/fazio-course/",
     "Area": "North Myrtle Beach",
     "Hours Note": "Kids 16 and under play free with a paying adult in June, July and August.",
-    "Details Checked": "2026-11-06",
+    "Price": "Posted green fees start at $109–$129 through Jan 3, 2027, and $95–$108 Jan 4–Feb 9; spring peak up to $235",
+    "Price Level": "$$$",
+    "Details Checked": "2026-12-23",
     "Type": "Resort course",
     "Phone": "(843) 390-3200"
    }

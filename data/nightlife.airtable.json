@@ -9,8 +9,8 @@
     "Name": "Comedy Cabana",
     "Short Description": "Ticketed stand-up shows in a club-style comedy room on North Kings Highway, a favorite with locals and tourists since 1996. Touring headliners with TV and streaming credits appear throughout the month, and the club also hosts an open mic and group bookings, with a full bar.",
     "Area": "Central Myrtle",
-    "Hours Note": "Show times and tickets are listed on each show page.",
-    "Details Checked": "2026-11-06",
+    "Hours Note": "Shows Tue–Thu 7 PM, Fri–Sat 7 PM and 9 PM; doors open 5:30 PM.",
+    "Details Checked": "2026-12-23",
     "Website": "https://www.comedycabana.com/",
     "Phone": "(843) 449-4242",
     "Type": "Comedy",
@@ -38,12 +38,18 @@
    "id": "rec3wfKUeXpSeK6wp",
    "createdTime": "2026-11-06T15:11:17.000Z",
    "fields": {
+    "Price Level": "Free",
+    "Details Source": "https://pieratgardencity.com",
     "Published": true,
     "Name": "The Pier at Garden City Beach",
     "Short Description": "The Pier at Garden City extends 668 feet into the Atlantic at 110 S. Waccamaw Dr. Earlier piers here were lost to Hurricane Hazel in 1954 and Hurricane Hugo in 1989, and the current one opened in 1991. Fishing, a cafe and two bars share the deck, and a bandstand and dance floor in the rain shelter at the end host live music, line dancing and community events.",
     "Area": "Surfside",
+    "Hours Note": "Winter fishing hours run 6 AM–10 PM.",
+    "Details Checked": "2026-12-23",
     "Website": "https://pieratgardencity.com",
+    "Hours": "Daily 06:00-23:00",
     "Type": "Live music",
+    "Price": "Free to walk on; fishing pass extra",
     "Address": "110 S Waccamaw Dr, Garden City Beach, SC 29576"
    }
   },
@@ -96,10 +102,13 @@
    "id": "recYAfpjL6BvoFFqL",
    "createdTime": "2026-11-06T15:11:17.000Z",
    "fields": {
+    "Details Source": "https://odarcade.com/",
     "Published": true,
     "Name": "OD Arcade & Lounge",
     "Short Description": "A casual Ocean Drive lounge a short walk from the beach, with a bar and outdoor patio, a big hardwood dance floor, and a game room with pool tables, darts and arcade games. Live bands and karaoke show up some nights, and the music leans toward shag and beach favorites.",
     "Area": "North Myrtle Beach",
+    "Details Checked": "2026-12-23",
+    "Hours": "Daily 11:00-00:00",
     "Type": "Live music",
     "Address": "100 S Ocean Blvd, North Myrtle Beach, SC 29582"
    }

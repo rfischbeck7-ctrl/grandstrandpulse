@@ -97,12 +97,13 @@
    "createdTime": "2026-11-07T16:35:38.000Z",
    "fields": {
     "Phone": "(843) 248-3558",
-    "Details Source": "https://www.visitmyrtlebeach.com/article/your-guide-to-conway-sc",
+    "Details Source": "https://www.conwayglass.com/",
     "Area": "Conway",
     "Published": true,
-    "Hours Note": "Studio visits Wed-Fri; call ahead for workshops",
+    "Hours Note": "Gallery closes at noon Dec 24 and stays closed Dec 25–Jan 5, 2027. Call ahead for workshops.",
     "Address": "708 12th Ave, Conway, SC 29526",
-    "Details Checked": "2026-11-07",
+    "Hours": "Tue-Fri 10:00-15:00\nSat-Mon Closed",
+    "Details Checked": "2026-12-23",
     "Name": "Conway Glass",
     "Type": "Workshop",
     "Short Description": "Conway Glass is a downtown studio and gallery where visitors can watch glassblowers at work. Hands-on glassblowing and stained glass workshops let beginners make their own piece to take home, which makes it a good rainy-day activity for couples, friends and families with older kids."
@@ -253,12 +254,14 @@
     "Hours Note": "Call (843) 491-1444 for today's hours. Deals: 2 hours for $15 on Tuesdays, buy-one-get-one on Wednesdays.",
     "Address": "3820 S Kings Hwy, Myrtle Beach, SC 29577",
     "Website": "https://www.bigairusa.com/myrtle-beach",
-    "Details Checked": "2026-11-06",
+    "Details Checked": "2026-12-23",
     "Name": "Big Air Trampoline Park",
+    "Price": "90 minutes $23, 2 hours $27, unlimited $32; ages 2 and under $9; air socks $5",
     "Good to Know": [
      "Great for kids",
      "Tickets sold online"
     ],
+    "Price Level": "$$",
     "Type": "Trampoline park",
     "Short Description": "Trampolines for all ages, 40+ attractions, a Cosmic Nights session and a cafe. Attractions include trampoline courts, slam dunk courts, ninja-warrior courses, launch pads, freestyle courts, a zip line, a kids' Lil Ninja area and a mechanical shark. Jump passes come in several lengths, and memberships are available."
    }
@@ -297,10 +300,10 @@
     "Details Source": "http://riddlesescaperoom.com/",
     "Area": "Central Myrtle",
     "Published": true,
-    "Hours Note": "Book a game time online. Kids under 6 play free with their family.",
+    "Hours Note": "Open daily by reservation; book a game time online. Kids under 6 play free with their family.",
     "Address": "9713 N Kings Hwy, Myrtle Beach, SC 29577",
     "Website": "http://riddlesescaperoom.com/",
-    "Details Checked": "2026-11-06",
+    "Details Checked": "2026-12-23",
     "Name": "Riddles Escape Room",
     "Good to Know": [
      "Great for kids",
@@ -408,9 +411,13 @@
    "id": "recm2rnwhbIix0Xrc",
    "createdTime": "2026-11-06T15:12:09.000Z",
    "fields": {
+    "Details Source": "https://alleyoopsnmb.com/",
     "Area": "North Myrtle Beach",
     "Published": true,
+    "Hours Note": "Off-season hours may change.",
     "Address": "3607 Hwy 17 S, North Myrtle Beach, SC 29582",
+    "Hours": "Daily 11:00-00:00",
+    "Details Checked": "2026-12-23",
     "Name": "AlleyOops North Myrtle Beach",
     "Type": "Bowling",
     "Short Description": "A Highway 17 entertainment venue built around duckpin bowling, with a mini golf course, a golf simulator and a full restaurant under one roof, in the former Ryan's Buffet building near Barefoot Landing. It is a recent arrival, so check current opening details before you visit."
@@ -437,10 +444,14 @@
    "createdTime": "2026-11-06T15:12:09.000Z",
    "fields": {
     "Phone": "(843) 273-4123",
+    "Details Source": "https://www.jackaxethrowing.com/",
     "Area": "North Myrtle Beach",
     "Published": true,
     "Address": "3606 Hwy 17 S, North Myrtle Beach, SC 29582",
+    "Details Checked": "2026-12-23",
     "Name": "Jack Axe Throwing",
+    "Price": "$29.95 per person for 60 minutes; $49.95 per person for 2 hours",
+    "Price Level": "$$",
     "Type": "Axe throwing",
     "Short Description": "Coached axe throwing on Highway 17, about a quarter mile north of Barefoot Landing. A trainer teaches you the throw, then stays nearby with tips while your group plays. The venue also has golf simulators, a floor-is-lava style game and a beer and wine bar. Reservations recommended; guests under 18 need an adult."
    }

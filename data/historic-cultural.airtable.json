@@ -7,13 +7,14 @@
     "Short Description": "Guided boat tours out of Georgetown, narrated by a captain and a naturalist with history, wildlife and local legends. The Lighthouse Shell Island Tour lands on a barrier island reachable only by boat, the Plantation River Tour passes old rice plantations and moss-draped oaks, and sunset eco cruises and private charters are offered. Call to confirm the departure dock.",
     "Hours Note": "Book online. In summer, book about two weeks ahead. Tours leave from 701 Front St, Georgetown.",
     "Phone": "(843) 477-0287",
+    "Hours": "Daily 07:00-19:00",
     "Booking Link": "https://fareharbor.com/embeds/book/lowcountrytours/items/?flow=12854&full-items=yes",
     "Details Source": "http://lowcountrytours.com/",
     "Good to Know": [
      "Reservations recommended",
      "Tickets sold online"
     ],
-    "Details Checked": "2026-11-06",
+    "Details Checked": "2026-12-23",
     "Published": true,
     "Area": "Georgetown",
     "Type": "Boat tour",
@@ -81,11 +82,12 @@
    "fields": {
     "Short Description": "The Franklin G. Burroughs-Simeon B. Chapin Art Museum sits on South Ocean Boulevard across from the beach. Eleven galleries show rotating exhibitions of paintings, textiles, sculpture, photography, video, ceramics and collage. The museum also hosts artist receptions, tours, lectures, and workshops and classes for adults and children.",
     "Phone": "(843) 238-2510",
-    "Details Source": "https://myrtlebeachartmuseum.org/visit/myrtle-beach/",
+    "Hours": "Mon Closed\nTue-Sat 10:00-17:00\nSun 13:00-17:00",
+    "Details Source": "https://myrtlebeachartmuseum.org/",
     "Good to Know": [
      "Rain or shine"
     ],
-    "Details Checked": "2026-11-06",
+    "Details Checked": "2026-12-23",
     "Published": true,
     "Area": "Central Myrtle",
     "Type": "Museum",
@@ -121,6 +123,11 @@
    "createdTime": "2026-11-06T15:11:21.000Z",
    "fields": {
     "Short Description": "The Horry County Museum in Conway tells the history, prehistory and natural history of Horry County through local exhibits and a custom-built freshwater aquarium of area rivers and lakes that was featured on Animal Planet's Tanked. It is housed in the renovated 1905 Burroughs School, listed on the National Register of Historic Places, which the museum moved into in 2014. Admission is free. The museum was founded in 1979, opened to the public in 1981, and also runs the L.W. Paul Living History Farm.",
+    "Hours": "Tue-Sat 09:00-17:00\nSun-Mon Closed",
+    "Price": "Free admission",
+    "Details Source": "https://museum.horrycountysc.gov/",
+    "Price Level": "Free",
+    "Details Checked": "2026-12-23",
     "Published": true,
     "Area": "Conway",
     "Type": "Museum",

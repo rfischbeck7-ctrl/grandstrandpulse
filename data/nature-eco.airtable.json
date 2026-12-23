@@ -30,6 +30,7 @@
    "fields": {
     "Short Description": "Fast, narrated dolphin cruises of 1.5 to 2 hours from Little River. The boats run up the Intracoastal Waterway, past barrier islands and out through the jetty into the Atlantic to look for wild bottlenose dolphins. Sea Thunder boards at 1522 Watson Ave and Sea Screamer at 4499 Mineola Ave. The company offers a dolphin sighting guarantee; check its terms.",
     "Name": "Sea Thunder and Sea Screamer",
+    "Price Level": "$$",
     "Area": "Little River",
     "Good to Know": [
      "Great for kids",
@@ -44,7 +45,8 @@
     "Details Source": "https://www.myrtlebeachdolphincruises.com/",
     "Hours Note": "Cruising daily in season (2026 season began March 21). Book online up to an hour before departure.",
     "Affiliate URL": "https://www.viator.com/tours/South-Carolina/Are-You-Ready-To-See-Some-Dolphins-in-South-Carolina/d294-448946P2?pid=P00336500&mcid=42383&medium=link&campaign=sea-screamer",
-    "Details Checked": "2026-11-06",
+    "Price": "Adults and teens $33, seniors $28, ages 3–12 $23, under 2 $2",
+    "Details Checked": "2026-12-23",
     "Published": true
    }
   },
@@ -164,6 +166,7 @@
    "fields": {
     "Short Description": "An exotic petting farm on Dongola Highway in Conway, home to more than 200 animals grouped by world region: Africa, Asia, South America and Australia. Visitors can pet goats, llamas and other friendly animals, meet sloths, lemurs and servals, and kids can take pony rides. It is stroller-friendly and calm, a good fit for younger children. Visits are by appointment.",
     "Name": "Wild Woods Farm",
+    "Price Level": "$$",
     "Area": "Central Myrtle",
     "Good to Know": [
      "Reservations recommended",
@@ -173,8 +176,9 @@
     "Type": "Wildlife",
     "Phone": "(843) 503-0334",
     "Address": "5940 Dongola Hwy, Conway, SC 29527",
-    "Details Source": "https://www.visitmyrtlebeach.com/listings/wild-woods-farm",
-    "Details Checked": "2026-11-06",
+    "Details Source": "https://wildwoodsfarm.org/",
+    "Price": "Ages 12 and up $20; ages 3–11 $15; under 3 free",
+    "Details Checked": "2026-12-23",
     "Published": true
    }
   },
@@ -391,6 +395,7 @@
    "fields": {
     "Short Description": "Sea Racer runs dolphin-watching cruises from the Big M Casino boat dock in Little River on a 70-foot boat with a 360-degree viewing area and room for up to 128 passengers. Tours last about 1.5 to 2 hours along the Little River and Myrtle Beach coastline. Dolphin sightings are not guaranteed.",
     "Name": "Sea Racer Tours",
+    "Price Level": "$$",
     "Area": "Little River",
     "Website": "https://searacermyrtlebeach.com/",
     "Booking Link": "https://fareharbor.com/embeds/book/searacermyrtlebeach/items/calendar/",
@@ -400,7 +405,8 @@
     "Details Source": "https://searacermyrtlebeach.com/",
     "Hours Note": "Closed for the season; reopens March 15, 2027",
     "Affiliate URL": "https://www.viator.com/tours/South-Carolina/Dolphin-Cruise/d294-221949P3?pid=P00336500&mcid=42383&medium=link&campaign=sea-racer",
-    "Details Checked": "2026-11-07",
+    "Price": "Adults $30 plus fee; ages 2–12 $20 plus fee; under 2 $2",
+    "Details Checked": "2026-12-23",
     "Published": true
    }
   },
@@ -470,10 +476,14 @@
    "fields": {
     "Short Description": "Dolphin-watching cruises from the marina at 13th Avenue North in North Myrtle Beach, run by the Voyager fishing fleet. The trip lasts about two and a half hours, with a snack bar on board and room for a small personal cooler. Book ahead, since popular trips can sell out.",
     "Name": "Voyager Dolphin Cruises",
+    "Price Level": "$$",
     "Area": "North Myrtle Beach",
     "Website": "https://supervoyagerdeepseafishing.com/",
     "Type": "Dolphin tour",
     "Address": "1525 13th Ave N, North Myrtle Beach, SC 29582",
+    "Details Source": "https://supervoyagerdeepseafishing.com/",
+    "Price": "2.5-hour dolphin cruise $25–$30",
+    "Details Checked": "2026-12-23",
     "Published": true
    }
   },
@@ -543,13 +553,15 @@
    "fields": {
     "Short Description": "Plantation River Tours leaves from Wacca Wache Marina in Murrells Inlet on two river trips: the Waccamaw Lady, a 60-foot pontoon boat narrated by a local historian who covers the plantations' history, and the Waccamaw Cooter airboat tour of the Waccamaw, Black and Pee Dee rivers.",
     "Name": "Plantation River Tours",
+    "Price Level": "$$",
     "Area": "Murrells Inlet",
     "Website": "https://www.plantationrivertours.com/",
     "Type": "Eco tour",
     "Address": "Wacca Wache Marina, Murrells Inlet, SC",
     "Details Source": "https://www.plantationrivertours.com/",
     "Hours Note": "Check the website for tour times",
-    "Details Checked": "2026-11-07",
+    "Price": "Adults $39, children (1–10) $28; prices differ by tour",
+    "Details Checked": "2026-12-23",
     "Published": true
    }
   },

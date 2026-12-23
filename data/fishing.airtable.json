@@ -4,15 +4,16 @@
    "id": "rec4jFU9K0CuYDCeZ",
    "createdTime": "2026-11-06T20:01:20.000Z",
    "fields": {
-    "Details Source": "https://www.visitmyrtlebeach.com/listings/14th-avenue-pier",
+    "Details Source": "https://pier14.com",
     "Website": "https://pier14.com",
     "Address": "1306 N Ocean Blvd, Myrtle Beach, SC 29577",
     "Published": true,
     "Name": "Pier 14",
     "Short Description": "Built over the Atlantic at 1306 N Ocean Blvd, Pier 14 has been a Myrtle Beach landmark for decades. Besides fishing off the pier and ocean views, it has a seafood and steak restaurant and lounge with a bar, and a gift shop. The restaurant does not take reservations.",
     "Area": "Central Myrtle",
+    "Hours Note": "Restaurant posts 11:30 AM–9:30 PM daily, but the site also shows a seasonal closure; call before you go.",
     "Type": "Fishing pier",
-    "Details Checked": "2026-11-06"
+    "Details Checked": "2026-12-23"
    }
   },
   {
@@ -25,11 +26,13 @@
     "Published": true,
     "Name": "Salty Hooker Fishing Charters",
     "Short Description": "Salty Hooker offers offshore fishing trips out of Marlin Quay Marina in Murrells Inlet, seven days a week. Trips include a five-hour half day, an eight-hour three-quarter day, a ten-hour full day and a twelve-hour Gulf Stream trip, with half-day trips departing at 7 AM or 1 PM.",
+    "Price Level": "$$$",
     "Area": "Murrells Inlet",
     "Phone": "(843) 504-9667",
     "Hours Note": "Half-day trips depart 7 AM or 1 PM; open 7 days",
     "Type": "Fishing charter",
-    "Details Checked": "2026-11-07"
+    "Details Checked": "2026-12-23",
+    "Price": "Inlet trips from $325 (2 hours); offshore from $800 (5 hours, up to 4 people, $100 each for a 5th or 6th)"
    }
   },
   {
@@ -42,11 +45,13 @@
     "Published": true,
     "Name": "Little River Fishing Fleet",
     "Short Description": "Little River Fishing Fleet runs headboat trips from Little River Landing: an 11-hour Gulf Stream trip 35 to 50 miles offshore and a four-hour half-day trip. It also offers inshore charters, specialty and private charters, and scuba dives. The main office is at 1901 Hwy 17 S, but boats do not leave from there.",
+    "Price Level": "$$$",
     "Area": "Little River",
     "Phone": "(843) 361-3323",
     "Hours Note": "Call 843-361-3323 or see the online schedule",
     "Type": "Fishing charter",
-    "Details Checked": "2026-11-07"
+    "Details Checked": "2026-12-23",
+    "Price": "11-hour Gulf Stream trip $145; 4, 6 and 8-hour trips also run"
    }
   },
   {
