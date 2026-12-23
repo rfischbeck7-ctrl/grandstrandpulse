@@ -1,0 +1,32 @@
+{
+"Myrtle Beach": {"stats": [["Swim clearance from piers", "75 yards"], ["Deepest hole allowed", "2 ft"]], "sections": [
+{"h": "Dogs and shade follow the season", "p": ["From May through Labor Day, leashed dogs may be on the sand only early in the morning and again from late afternoon. The rest of the year they are welcome all day. Through the height of summer the city allows round umbrellas only, so leave the canopy for a spring or fall trip."]},
+{"h": "Flags, piers and fishing", "p": ["Lifeguard stands fly colored flags that describe the water, so read them before anyone wades in. Keep swimming and surfing well clear of the piers. Swimmers have the right of way over anglers. Alcohol and glass stay off the beach, and any hole you dig has to be filled before you go."]}],
+"source": "https://www.cityofmyrtlebeach.com/i_want_to/learn_about/beach_conditions.php", "checked": "2026-12-23"},
+
+"North Myrtle Beach & Cherry Grove": {"stats": [["Widest umbrella allowed", "9 ft"], ["Surfing near a pier", "300 ft clear"]], "sections": [
+{"h": "Pack an umbrella, not a tent", "p": ["From mid-May into September this city permits umbrellas for shade and bans tents, tarps, cabanas and pavilions. Big groups used to pop-up canopies should plan on several umbrellas."]},
+{"h": "Summer rules for dogs and boards", "p": ["Between May 15 and Labor Day dogs stay off the beach from mid-morning to late afternoon, and they need a leash at any time of year. Surfboards and skimboards are limited to designated areas during the middle of the day in summer. Fireworks, alcohol and glass are prohibited, and you should not park past the posted public beach access sign."]}],
+"source": "https://www.nmb.us/249/Beach-Laws", "checked": "2026-12-23"},
+
+"Surfside Beach": {"stats": [["Public access points", "36"], ["Parking lots", "12"]], "sections": [
+{"h": "Getting onto the sand", "p": ["The town spreads its access points along the whole shore and keeps parking lots near the beach, several of them right on the oceanfront. Seasonal parking charges lift for the winter months, although posted signs still apply."]},
+{"h": "What to leave at the rental", "p": ["Grills and bonfires are not allowed on the beach at any time, so eat in town or picnic cold. Dogs are kept off the sand during the middle of the day from May through Labor Day. Outside those hours they are welcome on a leash no longer than seven feet, and vehicles are never allowed on the beach."]}],
+"source": "https://www.surfsidebeach.org/200/Beaches", "checked": "2026-12-23"},
+
+"Garden City Beach": {"stats": [["Oceanfront access parking", "Free all year"], ["Lifeguard season", "May 15 to Sept 15"]], "sections": [
+{"h": "Parking without a fee", "p": ["Horry County says the oceanfront accesses here offer free parking in every season, with extra paid lots along Magnolia Drive off Waccamaw Drive and near Azalea Drive. That is a real saving on a week of beach days, so arrive early to claim a space."]},
+{"h": "County rules worth knowing", "p": ["Fires and grills are banned on the beach and the accesses, as is alcohol. Dogs and bicycles stay off during the middle of the day from May through Labor Day. Surfers must wear a leash, shade cannot have tie-down lines, and sleeping on the sand overnight is not allowed."]}],
+"source": "https://www.horrycountysc.gov/about-our-beaches/", "checked": "2026-12-23"},
+
+"Litchfield Beach": {"stats": [["Nothing within", "25 ft of emergency access"], ["Beach toys and tools", "About 12 in at most"]], "sections": [
+{"h": "Take everything home", "p": ["Georgetown County treats tents, cabanas and other gear left overnight as abandoned and may remove it, so pack up each evening. Sandcastle builders may dig with toys or small garden hand tools, not full-size shovels, and every hole gets filled."]},
+{"h": "Dogs and access hours", "p": ["Dogs must be leashed during the daytime. Early and late they may be off the leash only if they reliably obey your voice. The public accesses close at night and earlier in the colder months, and overnight parking is not permitted. Private areas may set rules of their own."]}],
+"source": "https://www.gtcounty.org/236/Beach-Information-Safety", "checked": "2026-12-23"},
+
+"Pawleys Island": {"stats": [["Public access points", "9"], ["Lifeguards", "None"]], "sections": [
+{"h": "You swim on your own watch", "p": ["The town posts no lifeguards at any time, though life rings are kept at several access points. Keep children within arm's reach and do not swim alone. Surfing is prohibited between sunset and sunrise."]},
+{"h": "Parking is the thing to plan", "p": ["The largest free public lot in Georgetown County sits at the south end, and the other accesses hold limited numbers of cars with strictly enforced rules. Accesses cannot be used for parking late at night. Motor vehicles, golf carts and electric bikes stay off the beach."]},
+{"h": "Turtles and dogs", "p": ["Take chairs and tent frames with you and fill in holes, since both get in the way of nesting sea turtles. Dogs need a leash during the daytime from May through September."]}],
+"source": "https://www.townofpawleysisland.com/beach-rules/", "checked": "2026-12-23"}
+}

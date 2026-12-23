@@ -1,0 +1,21 @@
+{
+"Comedy Cabana": {"stats": [["Open since", "1996"], ["Youngest guest", "15, with an adult"]], "sections": [
+{"h": "Who can get in", "p": ["Fifteen to seventeen year olds are admitted with a parent or other adult, anyone 18 or older can come alone, and you must be 21 to drink. The summer season can bring extra all-ages shows that suit younger children."]},
+{"h": "Booking and seating", "p": ["A credit card is needed to hold seats by phone or online. The doors open early for check-in and the showroom is seated about half an hour before showtime, so arriving ahead of the crowd gives you more say in where you sit. Extra nights are added from June to August."]}],
+"source": "https://www.comedycabana.com/", "checked": "2026-12-23"},
+
+"Tin Roof": {"stats": [["Levels", "2, plus a rooftop"], ["Bars", "4"]], "sections": [
+{"h": "Pick your floor", "p": ["Live bands and DJs play from more than one stage, so a group with mixed taste can split up and meet again without leaving the building. The open-air patio on top is the place to go when the dance floor gets too warm."]},
+{"h": "Over the Boardwalk", "p": ["The bar looks down on the oceanfront Boardwalk and out to the Atlantic, which makes it as good for a meal with a view in daylight as it is late at night. It serves food as well as drinks."]}],
+"source": "https://tinroofmyrtlebeach.com/", "checked": "2026-12-23"},
+
+"The Pier at Garden City Beach": {"stats": [["Length", "668 ft"], ["Fishing license", "Not needed"]], "sections": [
+{"h": "Music over the water", "p": ["After sunset, bands play at both ends of the pier when the weather allows, so you can choose between the crowd near land and the breeze farther out. Classic rock and country both turn up."]},
+{"h": "Wiped out and rebuilt", "p": ["Storms have taken earlier piers here, including Hurricane Hugo in 1989 with a surge the operator puts at 20 feet. The current structure dates from 1991, and the menu keeps the memory alive with a Hugo burger."]}],
+"source": "https://www.pieratgardencity.com/", "checked": "2026-12-23"},
+
+"OD Arcade & Lounge": {"stats": [["Signature dance", "The Shag"]], "sections": [
+{"h": "Where the dance lives", "p": ["The operator calls this corner of North Myrtle Beach the mecca of the Shag, the smooth partner dance of the Carolina coast. Watching the regulars is half the fun, and nobody will mind if you only tap your feet."]},
+{"h": "Eating between songs", "p": ["The kitchen turns out bar food such as wings, burgers and beer-battered mushrooms, plus lunch plates with southern sides. Come at midday for a quiet meal, or later when you want the floor busy."]}],
+"source": "https://odarcade.com/", "checked": "2026-12-23"}
+}

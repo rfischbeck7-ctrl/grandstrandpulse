@@ -153,5 +153,77 @@
   "h": 640,
   "credit": "Photo: JefferyGoldman / Wikimedia Commons, CC BY-SA 4.0",
   "page": "https://commons.wikimedia.org/wiki/File:North_Myrtle_Beach%2C_SC.jpg"
+ },
+ "Hobcaw Barony": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Bernard_M._Baruch%2C_Hobcaw_Plantation%2C_Georgetown%2C_South_Carolina._LOC_gsc.5a17792.jpg",
+  "w": 304,
+  "h": 420,
+  "credit": "Photo: Gottscho-Schleisner Collection / Wikimedia Commons, Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Bernard_M._Baruch%2C_Hobcaw_Plantation%2C_Georgetown%2C_South_Carolina._LOC_gsc.5a17792.jpg",
+  "caption": "Bernard Baruch at Hobcaw, in an archive photograph"
+ },
+ "Carolina Opry": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/1/10/CalvinGilmoreTCO.jpg",
+  "w": 319,
+  "h": 448,
+  "credit": "Photo: Gilmoreentertainment / Wikimedia Commons, CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:CalvinGilmoreTCO.jpg",
+  "caption": "Calvin Gilmore, founder of The Carolina Opry"
+ },
+ "Myrtle Beach Art Museum": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Drew_Brophy_at_Myrtle_Beach_Art_Museum_Exhibit_2018_photo_by_Scott_Smallin.jpg/960px-Drew_Brophy_at_Myrtle_Beach_Art_Museum_Exhibit_2018_photo_by_Scott_Smallin.jpg",
+  "w": 960,
+  "h": 640,
+  "credit": "Photo: MLB65 / Wikimedia Commons, CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Drew_Brophy_at_Myrtle_Beach_Art_Museum_Exhibit_2018_photo_by_Scott_Smallin.jpg",
+  "caption": "A 2018 Drew Brophy exhibit at the museum"
+ },
+ "Hopsewee Plantation": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Hopsewee_Plantation_-_north_facade.jpg/960px-Hopsewee_Plantation_-_north_facade.jpg",
+  "w": 960,
+  "h": 997,
+  "credit": "Photo: ProfReader / Wikimedia Commons, CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Hopsewee_Plantation_-_north_facade.jpg",
+  "caption": "The north front of the house at Hopsewee"
+ },
+ "House of Blues Myrtle Beach": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/House_of_Blues_Myrtle_Beach.JPG/960px-House_of_Blues_Myrtle_Beach.JPG",
+  "w": 960,
+  "h": 720,
+  "credit": "Photo: Aurora30 at English Wikipedia / Wikimedia Commons, Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:House_of_Blues_Myrtle_Beach.JPG",
+  "caption": "The House of Blues building"
+ },
+ "Second Avenue Pier": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Myrtle_Beach_-_Second_Avenue_Pier.jpg/960px-Myrtle_Beach_-_Second_Avenue_Pier.jpg",
+  "w": 960,
+  "h": 593,
+  "credit": "Photo: Tichnor Brothers, Boston / Wikimedia Commons, Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Myrtle_Beach_-_Second_Avenue_Pier.jpg",
+  "caption": "An old postcard view of the pier"
+ },
+ "Ripley's Believe It or Not!": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Ripleysmbeach.JPG",
+  "w": 640,
+  "h": 480,
+  "credit": "Photo: unknown author / Wikimedia Commons, Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Ripleysmbeach.JPG",
+  "caption": "The museum sign lit up at night"
+ },
+ "Myrtle Beach National – King's North": {
+  "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Statue_of_Arnold_Palmer_at_Myrtle_Beach_National.jpg/960px-Statue_of_Arnold_Palmer_at_Myrtle_Beach_National.jpg",
+  "w": 960,
+  "h": 1344,
+  "credit": "Photo: Bernard Gagnon / Wikimedia Commons, CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Statue_of_Arnold_Palmer_at_Myrtle_Beach_National.jpg",
+  "caption": "The Arnold Palmer statue at Myrtle Beach National"
+ },
+ "The Pier at Garden City Beach": {
+  "src": "https://upload.wikimedia.org/wikipedia/commons/3/3b/ThePieratGardenCity.jpg",
+  "w": 273,
+  "h": 261,
+  "credit": "Photo: Johnsonar2 / Wikimedia Commons, CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:ThePieratGardenCity.jpg",
+  "caption": "The pier seen from the sand"
  }
 }

@@ -232,6 +232,7 @@ for (const cat of config.categories) {
         photo: photo?.localPath ? { src: photo.localPath, w: photo.width, h: photo.height } : sharedPhotos[x[f.name]] ? { src: sharedPhotos[x[f.name]].src, w: sharedPhotos[x[f.name]].w, h: sharedPhotos[x[f.name]].h } : null,
         photoCredit: x[f.photoCredit] || sharedPhotos[x[f.name]]?.credit || "",
         photoPage: photo?.localPath ? "" : sharedPhotos[x[f.name]]?.page || "",
+        photoCaption: photo?.localPath ? "" : sharedPhotos[x[f.name]]?.caption || "",
         // Visitor details (same field names in every table).
         week: (() => {
           try {
@@ -1299,7 +1300,7 @@ async function buildDetail(cat, item) {
 <article class="detail detail--${cat.slug}">
   <figure class="detail-media" data-area="${esc(item.area)}">
     ${photoOrPlate(item, "hero", cat)}
-    ${item.photo && item.photoCredit ? `<figcaption>${item.photoPage ? `<a href="${esc(item.photoPage)}" rel="noopener">${esc(item.photoCredit)}</a>` : esc(item.photoCredit)}</figcaption>` : ""}
+    ${item.photo && item.photoCredit ? `<figcaption>${item.photoCaption ? `${esc(item.photoCaption)}. ` : ""}${item.photoPage ? `<a href="${esc(item.photoPage)}" rel="noopener">${esc(item.photoCredit)}</a>` : esc(item.photoCredit)}</figcaption>` : ""}
   </figure>
   <div class="detail-body">
     <p class="detail-desc">${esc(item.description)}</p>
