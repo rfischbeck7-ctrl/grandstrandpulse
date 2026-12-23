@@ -47,3 +47,4 @@ No one can guarantee approval. The site is about two months old with 6 Google cl
 2. Write `data/details/<category>.json` in your own words, different headings and angles per place, facts only from that text or the Airtable record. No padding.
 3. `node scripts/build.mjs && node scripts/audit.mjs` (0 repeated sentences, 0 broken links), look at one page, commit, `git pull --rebase`, push, check live.
 - Dec 23: Kaminski House website had been taken over by casino posts; link removed. Check again for takeovers monthly. Black Pearl Mini Golf site returned 404 (recheck in a browser).
+- Scheduled: task mbc-adsense-work (Tue/Thu/Sat 1 PM) does the next items; mbc-adsense-jan18-review checks readiness on Jan 18.
