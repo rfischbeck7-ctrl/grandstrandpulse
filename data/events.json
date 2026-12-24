@@ -8,7 +8,12 @@
     "cost": "$25 for a standard vehicle now that Santa's Village is open. Larger vehicles pay more.",
     "about": "A drive-through light display run by the City of North Myrtle Beach. You can stay in the car or stop at Santa's Village, open every night but Christmas, with free visits with Santa, a tree show and a lighted boardwalk. The little train is $3 a rider, so bring some cash or a card for extras.",
     "source": "https://www.nmb.us/433/The-Great-Christmas-Light-Show",
-    "links": [["North Myrtle Beach Park & Sports Complex", "North Myrtle Beach Park & Sports Complex"]]
+    "links": [
+      [
+        "North Myrtle Beach Park & Sports Complex",
+        "North Myrtle Beach Park & Sports Complex"
+      ]
+    ]
   },
   {
     "name": "Winter Wonderland at the Beach",
@@ -19,7 +24,16 @@
     "cost": "Free to walk.",
     "about": "The city strings holiday lights and sets up displays along the oceanfront boardwalk. Dress warmer than you think: the wind off the water makes a December evening feel colder than the forecast. It pairs well with a ride on the SkyWheel, which is a few steps away.",
     "source": "https://www.cityofmyrtlebeach.com/news_detail_T6_R1411.php",
-    "links": [["Myrtle Beach Boardwalk", "Myrtle Beach Boardwalk"], ["Myrtle Beach SkyWheel", "SkyWheel"]]
+    "links": [
+      [
+        "Myrtle Beach Boardwalk",
+        "Myrtle Beach Boardwalk"
+      ],
+      [
+        "Myrtle Beach SkyWheel",
+        "SkyWheel"
+      ]
+    ]
   },
   {
     "name": "Nights of a Thousand Candles",
@@ -30,7 +44,12 @@
     "cost": "Adults $35 or $40 and ages 4 to 12 $15 or $20, depending on the night.",
     "about": "The sculpture gardens are lit with thousands of hand-set candles, with music along the paths. This is a separate ticket from daytime admission, and popular nights sell out, so buy from Brookgreen's own site before you drive down.",
     "source": "https://www.brookgreen.org/events/nights-thousand-candles",
-    "links": [["Brookgreen Gardens", "Brookgreen Gardens"]]
+    "links": [
+      [
+        "Brookgreen Gardens",
+        "Brookgreen Gardens"
+      ]
+    ]
   },
   {
     "name": "SOS Mid-Winter Break",
@@ -41,7 +60,16 @@
     "cost": "Membership-based; see the Society of Stranders.",
     "about": "The smallest of the yearly gatherings of the Society of Stranders, the shag dancing association. If you have never seen the South Carolina state dance done well, this weekend is a good chance, and the clubs are far easier to move around than during the spring and fall gatherings.",
     "source": "https://www.shagdance.com/sosmidwinter.htm",
-    "links": [["Spanish Galleon Night Club", "Spanish Galleon"], ["Duck's Beach Club", "Duck's Beach Club"]]
+    "links": [
+      [
+        "Spanish Galleon Night Club",
+        "Spanish Galleon"
+      ],
+      [
+        "Duck's Beach Club",
+        "Duck's Beach Club"
+      ]
+    ]
   },
   {
     "name": "Myrtle Beach Polar Plunge",
@@ -52,6 +80,17 @@
     "cost": "Plungers raise a minimum amount for Special Olympics South Carolina.",
     "about": "A charity dash into the January ocean, with plunge times through the day. Watching costs nothing. Going in means a towel, dry clothes and shoes you don't mind soaking.",
     "source": "https://so-sc.org/event/myrtle-beach-polar-plunge",
+    "links": []
+  },
+  {
+    "name": "North Myrtle Beach Elvis Festival",
+    "start": "2027-02-10",
+    "end": "2027-02-13",
+    "when": "February 10 to 13",
+    "where": "Greg Rowles Legacy Theatre, North Myrtle Beach",
+    "cost": "Ticketed, by the show or as a 3-day pass. Contest rounds are sold separately.",
+    "about": "Tribute artists compete on Wednesday, and the winner goes on to represent the festival during Elvis Week in Memphis. Thursday through Saturday are afternoon and evening concerts, each with its own theme, from the beach movie songs to the early rock and roll hits. It is an indoor theater event, which makes it an easy pick for a cold February day.",
+    "source": "https://www.myrtlebeachelvisfest.com/",
     "links": []
   },
   {
@@ -96,7 +135,16 @@
     "cost": "$70 for one day, $130 for two.",
     "about": "Private homes, gardens and plantation sites that are usually closed to visitors open for two days, organized by Prince George Winyah Church. It is self-guided and you drive between stops, so wear flat shoes and plan the route the night before.",
     "source": "https://www.princegeorgeplantationtours.com/tour-events",
-    "links": [["Hopsewee Plantation", "Hopsewee Plantation"], ["Rice Museum", "Rice Museum"]]
+    "links": [
+      [
+        "Hopsewee Plantation",
+        "Hopsewee Plantation"
+      ],
+      [
+        "Rice Museum",
+        "Rice Museum"
+      ]
+    ]
   },
   {
     "name": "Myrtle Beach Pelicans home opener",
@@ -107,7 +155,12 @@
     "cost": "Single-game tickets start at $10.",
     "about": "The Chicago Cubs' Single-A team opens against the Hickory Crawdads. A weeknight game is one of the cheaper evenings out on the Grand Strand, and April nights can still be cool.",
     "source": "https://www.milb.com/news/2027-schedule-announced",
-    "links": [["Myrtle Beach Pelicans", "Myrtle Beach Pelicans"]]
+    "links": [
+      [
+        "Myrtle Beach Pelicans",
+        "Myrtle Beach Pelicans"
+      ]
+    ]
   },
   {
     "name": "World Famous Blue Crab Festival",
