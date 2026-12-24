@@ -66,3 +66,4 @@ No one can guarantee approval. The site is about two months old with 6 Google cl
 - Google sign-in in the built-in browser, only if Search Console asks for it at the next indexing round.
 - Dec 24: photos from Salty Hooker (2) and Fine Catch (6) live with credit; Salty Hooker limit 6 per boat. All 10 Tripster links land correctly; Tripster's WonderWorks pages redirect home, so no link there. Pier bounce: try info@pieratgardencity.com; Grand Prix: contact form (both need Ryan's OK).
 - Dec 24 6:19 AM: sent the WonderWorks reply to Susan and the pier request to info@pieratgardencity.com (no bounce yet). Grand Prix form not sent: it requires a phone number; waiting on Ryan.
+- Every mail check (Ryan, Dec 24): look in Spam too. In junk, read sender and subject first; never open links or attachments unless it is clearly a reply from a business we wrote to, and never run or download anything executable. Grand Prix form: skipped (Ryan's choice).
