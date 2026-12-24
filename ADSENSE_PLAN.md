@@ -64,3 +64,4 @@ No one can guarantee approval. The site is about two months old with 6 Google cl
 - His own photos of places, if he has any.
 - Tripster's white-label site offer: not accepted or answered.
 - Google sign-in in the built-in browser, only if Search Console asks for it at the next indexing round.
+- Dec 24: photos from Salty Hooker (2) and Fine Catch (6) live with credit; Salty Hooker limit 6 per boat. All 10 Tripster links land correctly; Tripster's WonderWorks pages redirect home, so no link there. Pier bounce: try info@pieratgardencity.com; Grand Prix: contact form (both need Ryan's OK).
