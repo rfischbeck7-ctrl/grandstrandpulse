@@ -235,6 +235,7 @@ for (const cat of config.categories) {
         photoCredit: x[f.photoCredit] || sharedPhotos[x[f.name]]?.credit || "",
         photoPage: photo?.localPath ? "" : sharedPhotos[x[f.name]]?.page || "",
         photoCaption: photo?.localPath ? "" : sharedPhotos[x[f.name]]?.caption || "",
+        morePhotos: photo?.localPath ? [] : sharedPhotos[x[f.name]]?.more || [],
         // Visitor details (same field names in every table).
         week: (() => {
           try {
@@ -1388,6 +1389,7 @@ async function buildDetail(cat, item) {
     ${photoOrPlate(item, "hero", cat)}
     ${item.photo && item.photoCredit ? `<figcaption>${item.photoCaption ? `${esc(item.photoCaption)}. ` : ""}${item.photoPage ? `<a href="${esc(item.photoPage)}" rel="noopener">${esc(item.photoCredit)}</a>` : esc(item.photoCredit)}</figcaption>` : ""}
   </figure>
+  ${item.morePhotos.length ? `<div class="scenes">${item.morePhotos.map((p) => `<figure><img src="${esc(p.src)}" alt="Photo from ${esc(item.name)}" width="${p.w}" height="${p.h}" loading="lazy"><figcaption>${esc(item.photoCredit)}</figcaption></figure>`).join("")}</div>` : ""}
   <div class="detail-body">
     <p class="detail-desc">${esc(item.description)}</p>
     ${config.placesApiKey && placeIds[item.name] ? `<p class="g-rating" hidden data-pid="${esc(placeIds[item.name])}" data-key="${esc(config.placesApiKey)}"></p><script src="/assets/ratings.js" defer></script>` : ""}

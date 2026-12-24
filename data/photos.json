@@ -390,5 +390,7 @@
   "credit": "Image: Boston Public Library / Flickr, CC BY 2.0",
   "page": "https://www.flickr.com/photos/boston_public_library/6725697885/",
   "caption": "A vintage postcard of the club"
- }
+ },
+ "Salty Hooker Fishing Charters": {"src": "/photos/salty-hooker-1.jpg", "w": 960, "h": 720, "credit": "Photo: Salty Hooker Fishing Charters", "page": "https://saltyhookerfishingcharters.com", "more": [{"src": "/photos/salty-hooker-2.jpg", "w": 720, "h": 720}]},
+ "Fine Catch Fishing Charters": {"src": "/photos/fine-catch-1.jpg", "w": 1200, "h": 836, "credit": "Photo: Fine Catch Fishing Charters", "page": "https://finecatchfishingcharters.com/", "more": [{"src": "/photos/fine-catch-2.jpg", "w": 1200, "h": 900}, {"src": "/photos/fine-catch-3.jpg", "w": 900, "h": 1200}, {"src": "/photos/fine-catch-4.jpg", "w": 900, "h": 1200}, {"src": "/photos/fine-catch-5.jpg", "w": 788, "h": 1078}, {"src": "/photos/fine-catch-6.jpg", "w": 675, "h": 1200}]}
 }
