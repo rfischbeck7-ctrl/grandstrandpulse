@@ -52,6 +52,20 @@
     ]
   },
   {
+    "name": "Grand Strand Boat and Sportsman Expo",
+    "start": "2027-01-08",
+    "end": "2027-01-10",
+    "when": "Jan 8 to 10, 2027: Friday 10 am to 7 pm, Saturday 9 am to 7 pm, Sunday 10 am to 5 pm",
+    "where": "Myrtle Beach Convention Center, 2101 N. Oak Street",
+    "cost": "Adults $10, 65 and over $8, under 12 $5, under 3 free; car parking $5 a day",
+    "about": [
+      "A winter boat show with dealers, vendors and fishing seminars led by local captains, which the organizers say has been running for 43 years.",
+      "Children under 12 who attend with a parent or guardian can get a free life vest in their size, handed out with help from the US Coast Guard Auxiliary."
+    ],
+    "source": "https://grandstrandboatandsportsmanexpo.com/",
+    "links": []
+  },
+  {
     "name": "SOS Mid-Winter Break",
     "start": "2027-01-14",
     "end": "2027-01-17",
@@ -70,6 +84,20 @@
         "Duck's Beach Club"
       ]
     ]
+  },
+  {
+    "name": "Martin Luther King Jr. Parade and Grand Strand Freedom Week",
+    "start": "2027-01-15",
+    "end": "2027-01-18",
+    "when": "Jan 15 to 18, 2027; parade Saturday, Jan 16",
+    "where": "Ocean Boulevard from 15th Avenue North, plus other Myrtle Beach venues",
+    "cost": "Parade is along a public street; some events are ticketed",
+    "about": [
+      "The Carolina African American Heritage Foundation marks the King holiday with several days of events, led by the Saturday parade on Ocean Boulevard.",
+      "Expect traffic changes near the route. The foundation's page lists the reception, Sunday service and Monday breakfast, with registration and ticket links."
+    ],
+    "source": "https://www.caahf.org/",
+    "links": []
   },
   {
     "name": "Myrtle Beach Polar Plunge",
