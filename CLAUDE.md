@@ -440,3 +440,11 @@ Read CLAUDE.md first (full project notes). This file is only the state of play a
 - Sources that could not be read today (leave alone): Surfside Pier page (bot check), Riddles Escape Room, reddragoncove.com, Fat Harold's, Wheels of Yesteryear.
 - Flickr photos: from a flickr.com tab, fetch `/search/?text=...&license=4,5,8,9,10,11,12` and view each picture; check it is the Myrtle Beach one (Hawaiian Rumble and PopStroke results from other cities turned up).
 - Dec 23 1:51 PM: replied to Susan (Tripster) from phischnetai with the site link. Nothing is waiting on Ryan for her; white-label offer still unanswered.
+
+## Weekly upkeep 2026-12-28
+- Deploys: last 7 runs succeeded. Live home, /map/, /conditions/, /ads.txt (correct), sitemap (224 URLs; thin listings hidden) and sample pages all 200. No code changes.
+- Search Console (updated 12/24): **284 indexed, 16 not** (baseline 12/21: 272/20). 10 canonical, 2 noindex, 2 redirect, 1 old 404, 1 discovered (/live-shows/topgolf-myrtle-beach/), 0 crawled-not-indexed.
+- Indexing requested (10, then quota): topgolf; categories nature-eco, live-shows, thrill-action, family-indoor, fishing, beaches, breweries-wineries, nightlife; guide indoor-mini-golf. **Still to request:** /guides/sunset-and-views/, /guides/after-dark/.
+- AdSense: "Needs attention: Low value content" (Dec 22), ads.txt Authorized. Request review not clicked (not before Jan 18).
+- Mail: no new AdSense or Tripster mail. **True Blue Golf Club (Bart Romano) sent 2 photos Dec 28, 9:15 AM** (thread "A photo for True Blue Golf Club"); not yet downloaded or added to the site, no reply sent.
+- Link check: 25 of 167 flagged, all bot blocks or known errors. Date-specific refresh due on the first run on or after Jan 1.
