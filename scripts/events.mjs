@@ -40,7 +40,7 @@ export async function buildEvents({ allItems, write, layout, esc, siteName }) {
 <dt>Where</dt><dd>${esc(e.where)}</dd>
 <dt>Cost</dt><dd>${esc(e.cost)}</dd>
 </dl>
-<p>${esc(e.about)}</p>
+${[].concat(e.about).map((p) => `<p>${esc(p)}</p>`).join("")}
 <p class="event-links"><a href="${esc(e.source)}" rel="noopener nofollow" target="_blank">Organizer's page</a>${near.length ? ` · In this guide: ${near.join(", ")}` : ""}</p>
 </article>`;
   };
