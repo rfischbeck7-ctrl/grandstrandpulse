@@ -73,3 +73,9 @@ No one can guarantee approval. The site is about two months old with 6 Google cl
 - Dec 26 (later): no new photo replies (inbox/spam search, last 4 days). Indexing accepted for events and the fishing, mini-golf, beaches, live-shows, nature-eco, thrill-action, family-indoor, breweries-wineries category pages (9); then quota. Nightlife category still to request. In the narrow pane, don't use wait until_text for the confirmation.
 - Dec 26: mail (incl. Spam) checked: no new business replies since Dec 24, only a Viator newsletter. Indexing: /mini-golf/ accepted, then Quota Exceeded. Still to request: category pages nature-eco, live-shows, thrill-action, family-indoor, fishing, beaches, breweries-wineries, nightlife; guides indoor-mini-golf, sunset-and-views, after-dark. A request takes up to 2 minutes ("Testing live URL"): wait for the result before navigating.
 - Dec 29: weekly usage 79% (stop line 80), light run only. Indexing requested for guides sunset-and-views, after-dark and /golf/true-blue-golf-club/: the request list from Dec 26-28 is now empty. Mail (in:anywhere, last 2 days): no new replies. Next: Jan 1 refresh (holiday notes, winter fees), new events, then phone read-through Jan 14-18.
+
+## Handoff Dec 29 (manager chat)
+- Team: Codex, Grok Build (free limit, small jobs), Gemini `agy`; how to run them is in the codex-helper skill; log every job in its SCORECARD.md.
+- Published and checked live today: events comma bug, wrong alligator photo removed, 3 write-ups (810 Billiards, Captain Myrtle, Action Water Sportz).
+- Next: verify the rest of `research/GEMINI-REVIEW-dec29.md` (local file, unverified claims): 19 write-ups without source/date, weak or mismatched photos, isThin() misses, AlleyOops and Grand Prix duplicates, piers under nightlife, `http://` links, 2026-only wording; and whether Jan 18 is too early to request review (tell Ryan honestly).
+- `AGENTS.md` is untracked on purpose (Codex's role file).
