@@ -79,3 +79,7 @@ No one can guarantee approval. The site is about two months old with 6 Google cl
 - Published and checked live today: events comma bug, wrong alligator photo removed, 3 write-ups (810 Billiards, Captain Myrtle, Action Water Sportz).
 - Next: verify the rest of `research/GEMINI-REVIEW-dec29.md` (local file, unverified claims): 19 write-ups without source/date, weak or mismatched photos, isThin() misses, AlleyOops and Grand Prix duplicates, piers under nightlife, `http://` links, 2026-only wording; and whether Jan 18 is too early to request review (tell Ryan honestly).
 - `AGENTS.md` is untracked on purpose (Codex's role file).
+
+## Dec 29 (later): employee fixes published
+- Done: thrill-action duplicates rewritten (Gemini); prices/hours/phones taken out of historic detail text; Express Watersports and Sea Racer sourced; nightlife write-ups for Apache Pier, Ocean Annie's, Spanish Galleon, The Bowery (Codex, claims checked); 3001 description fixed (Club Rewind no longer on its site). The events comma bug was already fixed.
+- Left: 17 entries in data/details still lack source/checked (list in research/CODEX-CITE-dec29.md); prices may remain in other prose; 3001, Dead Dog, Duck's, Senor Frog's have no write-up (Dead Dog's site returns 403 to us); Surfside and Second Avenue pier write-ups; AlleyOops overlap check; isThin() judgment call.
