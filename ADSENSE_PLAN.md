@@ -27,7 +27,7 @@ Sites must "provide substantial unique value, establish a consistent presence on
 - [x] (Dec 23) `/events/` from `data/events.json` (organizer/city pages; past events drop off by themselves). Each run: add new events, recheck dates
 - [x] (Dec 23) "Recently checked" and "Coming up" on the home page
 ### D. User interest [all the way through]
-- [ ] Share queue keeps running (scheduled task mbc-sharing-queue); refill when empty
+- [ ] Share queue keeps running (scheduled task mbc-combined); refill when empty
 - [x] (Dec 23) `/day-cost/` from `data/costs.json`. An entry drops off when the listing Price text changes: recheck and update `was`
 - [x] (Dec 23) Link-back invitation included in the photo email
 - [ ] Search Console: request indexing for new and changed key pages (about 10 a day)
@@ -57,7 +57,7 @@ No one can guarantee approval. The site is about two months old with 6 Google cl
 2. Write `data/details/<category>.json` in your own words, different headings and angles per place, facts only from that text or the Airtable record. No padding.
 3. `node scripts/build.mjs && node scripts/audit.mjs` (0 repeated sentences, 0 broken links), look at one page, commit, `git pull --rebase`, push, check live.
 - Dec 23: Kaminski House website had been taken over by casino posts; link removed. Check again for takeovers monthly. Black Pearl Mini Golf site returned 404 (recheck in a browser).
-- Scheduled: task mbc-adsense-work (Tue/Thu/Sat 1 PM) does the next items; mbc-adsense-jan18-review checks readiness on Jan 18.
+- Scheduled (Dec 29): one task, mbc-combined (Mon/Wed/Fri 10:30 AM), does this plan, the share queue, Monday upkeep and the Jan 18 check. "Next runs" above applies to it. The four older mbc tasks are switched off.
 - Dec 23 (fifth batch): 5 more write-ups (Surf the Earth, Myrtle Beach Safari, Fat Harold's, Waites Island, Ripley's Mirror Maze). Outside-link check: 167 sites, no hijacked pages; Little River Fleet, Red Dragon Cove, Riddles, Fat Harold's and jet ski sites open in a browser (they only refuse scripts, so leave the 403 ones). Wheels of Yesteryear still does not load. 18 key live pages at phone width: no overflow, no broken images.
 
 ## Waiting on Ryan (nothing here blocks the other work)

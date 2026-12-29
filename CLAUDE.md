@@ -450,3 +450,6 @@ Read CLAUDE.md first (full project notes). This file is only the state of play a
 - Link check: 25 of 167 flagged, all bot blocks or known errors. Date-specific refresh due on the first run on or after Jan 1.
 - Dec 28 (later, Ryan said add them and do what's needed for AdSense): True Blue's 2 photos are live (public/business-photos/true-blue-*.jpg). Phone-width (375px) check of all 224 sitemap pages: no sideways overflow, no broken images. All photo replies to date are used (True Blue, Salty Hooker, Fine Catch). No thank-you sent to Bart (needs Ryan's yes). Next: request indexing for /golf/true-blue-golf-club/ with the two guides; Jan 1 refresh also covers passed holiday notes (Duplin, Pinball Museum, Topgolf).
 - Dec 28 2:27 PM: thank-you with the page link sent to Bart (True Blue) from phischnetai (Ryan said send). Nothing further owed.
+
+## Dec 29: schedules combined
+- One task, `mbc-combined` (Mon/Wed/Fri 10:30 AM), replaces the weekly upkeep, sharing queue, AdSense work and Jan 18 review tasks (switched off, not deleted). Older mentions of those task names are history.
