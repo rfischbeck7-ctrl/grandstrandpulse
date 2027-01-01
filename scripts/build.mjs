@@ -542,7 +542,7 @@ const allItems = categories.flatMap((c) => c.items.map((i) => ({ c, i })));
 if (config.showComboGuides) guides.push(...comboGuides.filter((g) => allItems.filter((r) => g.test(r.c, r.i)).length >= 4));
 // Partner-link wording on the policy pages only appears once some listing actually has one.
 const hasAffiliate = allItems.some(({ i }) => i.affiliateUrl);
-const ticketTag = (item) => (item.affiliateUrl ? `<p class="listing-tickets">Tickets online</p>` : "");
+const ticketTag = (item) => (item.affiliateUrl ? `<p class="listing-tickets"><a href="${esc(item.affiliateUrl)}" target="_blank" rel="sponsored nofollow noopener">Check tickets (partner link)</a></p>` : "");
 const itemCards = (rows) =>
   `<ul class="listings">${rows
     .map(
@@ -955,7 +955,7 @@ ${mail ? `<p><a class="btn btn-go" href="mailto:${mail}?subject=${encodeURICompo
     "privacy/index.html",
     simplePage("Privacy policy", `How ${config.siteName} handles your information.`, "/privacy/",
       `<h1>Privacy policy</h1>
-<p>Last updated ${hasAffiliate ? "December 7, 2026" : "November 30, 2026"}.</p>
+<p>Last updated ${hasAffiliate ? "January 1, 2027" : "November 30, 2026"}.</p>
 <p>${esc(config.siteName)} is a free directory. It has no accounts, no sign-ups and no forms that collect personal information.</p>
 <h2>Advertising</h2>
 <p>We may show ads served by Google AdSense. Google and its partners may use cookies to show ads based on your visits to this and other sites. You can manage ad personalization at <a href="https://adssettings.google.com" rel="noopener">Google Ad Settings</a> or learn more at <a href="https://policies.google.com/technologies/partner-sites" rel="noopener">how Google uses information from sites that use its services</a>.</p>
@@ -969,7 +969,7 @@ ${mail ? `<p><a class="btn btn-go" href="mailto:${mail}?subject=${encodeURICompo
 ${config.placesApiKey ? `<h2>Google ratings</h2>
 <p>Some listing pages show a star rating loaded live from Google when you open the page. That request goes from your browser to Google, which receives your IP address and browser details under its own privacy policy. We do not store or copy Google ratings or reviews.</p>
 ` : ""}${hasAffiliate ? `<h2>Partner links</h2>
-<p>Some listing pages have a “Check Ticket Availability” button that goes to a ticket or tour seller. If you book through it we may earn a commission, at no extra cost to you. The seller may use cookies to record that you came from this site, under its own privacy policy.</p>
+<p>Some pages have a partner link or button (such as “Check tickets”) that goes to a ticket or tour seller. If you book through it we may earn a commission, at no extra cost to you. The seller may use cookies to record that you came from this site, under its own privacy policy.</p>
 ` : ""}<h2>Saved places</h2>
 <p>The heart buttons store your saved places in your own browser (local storage on your device). That list is never sent to us.</p>
 <h2>Photos</h2>

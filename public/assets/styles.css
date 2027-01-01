@@ -600,3 +600,4 @@ body.themed .hero-wrap { --band-mid: color-mix(in srgb, var(--band-a) 45%, var(-
 .compare.sums td:last-child { white-space: normal; }
 .compare.sums td:last-child::before { content: none; }
 .compare.sums td:nth-child(2) { font-weight: 800; white-space: nowrap; }
+.listing-tickets a { color: inherit; text-decoration: underline; position: relative; z-index: 1; }
